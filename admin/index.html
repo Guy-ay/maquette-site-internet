@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Espace d'administration — SODEXAM (démo)</title>
+<link rel="icon" href="../images/logo-sodexam.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/phosphor/style.css">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<div class="demo-ribbon" role="note">
+  <i class="ph-bold ph-flask" aria-hidden="true"></i>
+  Maquette de démonstration : les données restent dans ce navigateur. Le back-office de production sera développé en Django.
+</div>
+
+<!-- ===================== CONNEXION ===================== -->
+<section class="login-screen" id="loginScreen" hidden>
+  <div class="login-visual">
+    <img src="../images/logo-sodexam.webp" alt="SODEXAM">
+    <div>
+      <h1>Espace d'administration du site SODEXAM</h1>
+      <p>Gérez les actualités, les documents officiels, les alertes météo et le comité de direction depuis un seul endroit.</p>
+      <ul>
+        <li><i class="ph-bold ph-newspaper" aria-hidden="true"></i> Rédaction, relecture et publication des articles</li>
+        <li><i class="ph-bold ph-file-pdf" aria-hidden="true"></i> Bulletins et publications PDF</li>
+        <li><i class="ph-bold ph-warning" aria-hidden="true"></i> Bandeau flash et vigilance météo</li>
+        <li><i class="ph-bold ph-users-three" aria-hidden="true"></i> Comptes et rôles des contributeurs</li>
+      </ul>
+    </div>
+    <p class="small" style="color:#A8A29E">Maquette de démonstration — DASI</p>
+  </div>
+  <div class="login-panel">
+    <form class="login-card" id="loginForm" novalidate>
+      <h2>Connexion</h2>
+      <p class="muted">Choisissez un profil de démonstration pour voir ce que chaque rôle peut faire.</p>
+      <div class="profile-pick" id="profilePick" role="group" aria-label="Profil de démonstration"></div>
+      <div class="stack">
+        <div class="field">
+          <label for="loginEmail">Adresse e-mail</label>
+          <input class="input" type="email" id="loginEmail" autocomplete="username" required>
+        </div>
+        <div class="field">
+          <label for="loginPassword">Mot de passe</label>
+          <input class="input" type="password" id="loginPassword" autocomplete="current-password" value="demo" required>
+          <span class="hint">Mot de passe de démonstration : <strong>demo</strong></span>
+        </div>
+        <p class="small" id="loginError" style="color:var(--red);margin:0" role="alert"></p>
+        <button class="btn btn-primary" type="submit" style="width:100%;height:42px"><i class="ph-bold ph-sign-in" aria-hidden="true"></i> Se connecter</button>
+        <a class="btn btn-ghost" href="../index.html"><i class="ph-bold ph-arrow-left" aria-hidden="true"></i> Retour au site</a>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- ===================== APPLICATION ===================== -->
+<div class="app" id="app" hidden>
+  <aside class="sidebar" id="sidebar" aria-label="Menu de l'administration">
+    <div class="sidebar-brand">
+      <img src="../images/logo-sodexam.webp" alt="">
+      <span>Administration</span>
+    </div>
+    <nav id="sideNav"></nav>
+    <div class="sidebar-foot">
+      <a class="btn btn-ghost" href="../index.html" target="_blank" rel="noopener"><i class="ph-bold ph-globe" aria-hidden="true"></i> Voir le site public</a>
+      <button class="btn btn-ghost" type="button" id="logoutBtn"><i class="ph-bold ph-sign-out" aria-hidden="true"></i> Se déconnecter</button>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <button class="btn btn-secondary btn-icon menu-toggle" type="button" id="menuToggle" aria-label="Ouvrir le menu" aria-controls="sidebar"><i class="ph-bold ph-list"></i></button>
+      <h1 id="pageTitle">Tableau de bord</h1>
+      <div class="spacer"></div>
+      <div class="user-chip" id="userChip"></div>
+    </header>
+    <main class="content" id="view" tabindex="-1"></main>
+  </div>
+</div>
+
+<div id="drawerRoot"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"><i class="ph-bold ph-check-circle" aria-hidden="true"></i><span id="toastMsg"></span></div>
+
+<script src="../assets/demo-seed.js"></script>
+<script src="../assets/demo-store.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>

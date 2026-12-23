@@ -4,13 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Comité de Direction (CODIR) — SODEXAM Côte d'Ivoire</title>
-<meta name="description" content="Découvrez le Comité de Direction de la SODEXAM : Directeur Général M. Abdul Adam Sylla, directeurs des départements opérationnels (Aérodromes, Météorologie, CERMA, Administration).">
+<meta name="description" content="Découvrez les membres du Comité de Direction (CODIR) de la SODEXAM avec leurs portraits officiels : Direction Générale, DGAs, Directeurs opérationnels et Chefs de Départements.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/phosphor/style.css" />
 <style>
-
 /* ============================================================
    DESIGN SYSTEM & CHARTE GRAPHIQUE UNIFORME — SODEXAM
    ============================================================ */
@@ -23,368 +22,29 @@
   --green-subtle: rgba(30, 122, 60, 0.08);
   --blue-sky: #E8631C;
   --blue-navy: #1C1917;
-  
+
   --bg-page: #FAF8F5;
   --bg-surface: #FFFFFF;
+  --surface: #FFFFFF;
   --bg-subtle: #F3EFEA;
-  
+
   --text-main: #1C1917;
   --text-muted: #57534E;
   --text-light: #A8A29E;
-  
+
   --border-light: rgba(231, 229, 228, 0.85);
+  --border: rgba(231, 229, 228, 0.9);
   --border-focus: rgba(242, 106, 33, 0.4);
-  
+
   --ease-spring: cubic-bezier(0.16, 1, 0.3, 1);
   --ease-smooth: cubic-bezier(0.32, 0.72, 0, 1);
   --dur-fast: 220ms;
   --dur-base: 360ms;
-  
+
   --shadow-bezel: 0 16px 36px -12px rgba(28, 25, 23, 0.08), 0 0 0 1px rgba(255, 255, 255, 0.8);
   --shadow-card: 0 10px 30px -10px rgba(28, 25, 23, 0.06);
   --shadow-hover: 0 20px 40px -10px rgba(242, 106, 33, 0.16);
 }
-
-/* ============================================================
-   FLASH BAR UNIFORME
-   ============================================================ */
-.flash-bar {
-  background: #18181B;
-  color: white;
-  height: 42px;
-  display: flex;
-  align-items: center;
-  overflow: hidden;
-  position: relative;
-  z-index: 1002;
-  border-bottom: 2px solid #EF4444;
-}
-.flash-label {
-  background: #EF4444;
-  color: white;
-  font-weight: 800;
-  font-size: 11px;
-  padding: 0 16px;
-  height: 100%;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  letter-spacing: 1px;
-  flex-shrink: 0;
-  z-index: 2;
-  box-shadow: 4px 0 12px rgba(0,0,0,0.25);
-}
-.flash-pulse {
-  width: 8px;
-  height: 8px;
-  background: white;
-  border-radius: 50%;
-  animation: flashDot 1.4s infinite ease-in-out;
-}
-@keyframes flashDot {
-  0%, 100% { opacity: 1; transform: scale(1); }
-  50% { opacity: 0.3; transform: scale(0.7); }
-}
-.flash-track {
-  display: flex;
-  white-space: nowrap;
-  animation: flashTicker 42s linear infinite;
-  font-size: 12.5px;
-  font-weight: 500;
-  color: #F4F4F5;
-}
-.flash-track:hover { animation-play-state: paused; }
-.flash-track span {
-  display: inline-flex;
-  align-items: center;
-  margin-right: 48px;
-}
-.flash-track span::before {
-  content: "•";
-  color: var(--orange);
-  font-size: 18px;
-  margin-right: 12px;
-}
-@keyframes flashTicker {
-  0% { transform: translateX(0); }
-  100% { transform: translateX(-50%); }
-}
-
-/* ============================================================
-   HEADER & NAVIGATION UNIFORME
-   ============================================================ */
-.main-header {
-  background: rgba(255, 255, 255, 0.94);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
-  position: sticky;
-  top: 0;
-  z-index: 1000;
-  border-bottom: 1px solid var(--border-light);
-  box-shadow: 0 4px 20px -4px rgba(28, 25, 23, 0.05);
-}
-.header-inner {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  height: 68px !important;
-  gap: 20px;
-}
-.logo-wrap {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  flex-shrink: 0;
-}
-.header-logo-img {
-  height: 30px !important;
-  max-width: 164px !important;
-  width: auto !important;
-  object-fit: contain;
-  display: block;
-}
-.main-nav {
-  display: flex;
-  align-items: center;
-  gap: 4px;
-}
-.nav-link {
-  font-size: 13.5px;
-  font-weight: 600;
-  color: var(--text-main);
-  padding: 8px 12px;
-  border-radius: 8px;
-  transition: all var(--dur-fast) var(--ease-spring);
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  white-space: nowrap;
-}
-.nav-link:hover, .nav-link.active {
-  color: var(--orange);
-  background: var(--orange-subtle);
-}
-.nav-item-dropdown {
-  position: relative;
-}
-.nav-item-dropdown:hover .dropdown-panel {
-  opacity: 1;
-  visibility: visible;
-  transform: translateY(0);
-}
-.dropdown-panel {
-  position: absolute;
-  top: 100%;
-  left: 0;
-  background: white;
-  min-width: 260px;
-  border-radius: 14px;
-  border: 1px solid var(--border-light);
-  box-shadow: 0 20px 40px -10px rgba(28, 25, 23, 0.12);
-  padding: 8px;
-  opacity: 0;
-  visibility: hidden;
-  transform: translateY(8px);
-  transition: all var(--dur-fast) var(--ease-spring);
-  z-index: 1001;
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-}
-.dropdown-panel a {
-  padding: 9px 14px;
-  border-radius: 8px;
-  font-size: 13px;
-  font-weight: 600;
-  color: var(--text-muted);
-  transition: all var(--dur-fast) var(--ease-spring);
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-}
-.dropdown-panel a:hover, .dropdown-panel a.active-item {
-  background: var(--orange-subtle);
-  color: var(--orange);
-  transform: translateX(3px);
-}
-.chev {
-  font-size: 9px;
-  transition: transform var(--dur-fast);
-  opacity: 0.6;
-}
-.nav-item-dropdown:hover .chev {
-  transform: rotate(180deg);
-}
-
-.header-actions {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-}
-.burger-btn {
-  display: none;
-  flex-direction: column;
-  justify-content: center;
-  gap: 5px;
-  width: 38px;
-  height: 38px;
-  border: 1px solid var(--border-light);
-  border-radius: 8px;
-  background: white;
-  cursor: pointer;
-  padding: 8px;
-}
-.burger-btn span {
-  display: block;
-  height: 2px;
-  width: 100%;
-  background: var(--text-main);
-  border-radius: 2px;
-  transition: all var(--dur-fast);
-}
-
-/* ============================================================
-   MOBILE DRAWER
-   ============================================================ */
-.mobile-drawer {
-  position: fixed;
-  top: 0;
-  right: -100%;
-  width: min(85vw, 360px);
-  height: 100vh;
-  background: white;
-  z-index: 2000;
-  box-shadow: -10px 0 30px rgba(0,0,0,0.15);
-  display: flex;
-  flex-direction: column;
-  transition: right 0.35s var(--ease-spring);
-  padding: 24px;
-  overflow-y: auto;
-}
-.mobile-drawer.open {
-  right: 0;
-}
-.drawer-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  margin-bottom: 24px;
-  padding-bottom: 16px;
-  border-bottom: 1px solid var(--border-light);
-}
-.drawer-close {
-  background: var(--bg-subtle);
-  border: none;
-  width: 38px;
-  height: 38px;
-  border-radius: 50%;
-  font-size: 16px;
-  color: var(--text-main);
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-.drawer-links {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-}
-.drawer-links a {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  padding: 10px 14px;
-  border-radius: 10px;
-  font-size: 14px;
-  font-weight: 600;
-  color: var(--text-main);
-  background: var(--bg-subtle);
-  transition: all var(--dur-fast) var(--ease-spring);
-}
-.drawer-links a.active, .drawer-links a:hover {
-  background: var(--orange-subtle);
-  color: var(--orange);
-}
-
-/* ============================================================
-   FOOTER UNIFORME
-   ============================================================ */
-.footer {
-  background: #18181B;
-  color: #A8A29E;
-  padding: 64px 0 28px;
-  font-size: 14px;
-  border-top: 3px solid var(--orange);
-}
-.footer-grid {
-  display: grid;
-  grid-template-columns: 1.5fr 1fr 1fr 1fr;
-  gap: 40px;
-  margin-bottom: 48px;
-}
-.footer-col-title {
-  color: white;
-  font-size: 16px;
-  font-weight: 700;
-  margin-bottom: 20px;
-  position: relative;
-  padding-bottom: 8px;
-}
-.footer-col-title::after {
-  content: "";
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  width: 30px;
-  height: 2px;
-  background: var(--orange);
-}
-.footer-links {
-  list-style: none;
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  padding: 0;
-  margin: 0;
-}
-.footer-links a {
-  color: #A8A29E;
-  transition: all var(--dur-fast) var(--ease-spring);
-  display: inline-block;
-}
-.footer-links a:hover {
-  color: var(--orange);
-  transform: translateX(4px);
-}
-.footer-bottom {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding-top: 28px;
-  border-top: 1px solid rgba(255,255,255,0.08);
-  font-size: 13px;
-  flex-wrap: wrap;
-  gap: 16px;
-  color: #57534E;
-}
-.footer-bottom a {
-  color: #A8A29E;
-  transition: color var(--dur-fast);
-}
-.footer-bottom a:hover {
-  color: var(--orange);
-}
-
-@media (max-width: 991px) {
-  .main-nav { display: none; }
-  .burger-btn { display: flex; }
-  .footer-grid { grid-template-columns: 1fr 1fr; }
-}
-@media (max-width: 640px) {
-  .footer-grid { grid-template-columns: 1fr; }
-}
-
 
 *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
 body {
@@ -394,14 +54,16 @@ body {
   line-height: 1.6;
   overflow-x: hidden;
 }
+a { text-decoration: none; color: inherit; }
+img { max-width: 100%; }
 .container { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
 
 /* Hero CODIR */
 .codir-hero {
-  background: linear-gradient(135deg, #18181B 0%, #2A1F1B 60%, #1C1917 100%);
+  background: linear-gradient(#18181B, #18181B);
   color: white;
-  padding: 46px 0 38px;
-  border-bottom: 3px solid var(--orange);
+  padding: 48px 0 40px;
+  border-bottom: 3px solid var(--action);
   position: relative;
   overflow: hidden;
 }
@@ -410,29 +72,30 @@ body {
   position: absolute;
   top: -50px; right: -50px;
   width: 440px; height: 440px;
-  background: radial-gradient(circle, rgba(242,106,33,0.18) 0%, transparent 70%);
+  background: linear-gradient(transparent, transparent);
   border-radius: 50%;
   pointer-events: none;
 }
 .codir-breadcrumb {
   display: flex;
   align-items: center;
+  flex-wrap: wrap;
   gap: 8px;
-  font-size: 13px;
+  font-size: 14px;
   color: #A1A1AA;
-  margin-bottom: 14px;
+  margin-bottom: 12px;
 }
-.codir-breadcrumb a { color: #D4D4D8; text-decoration: none; transition: color 0.2s; }
-.codir-breadcrumb a:hover { color: var(--orange); }
+.codir-breadcrumb a { color: #D4D4D8; transition: color 0.2s; }
+.codir-breadcrumb a:hover { color: var(--orange-text); }
 .codir-hero-badge {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  padding: 5px 12px;
+  padding: 4px 12px;
   background: rgba(242,106,33,0.15);
   border: 1px solid rgba(242,106,33,0.3);
-  color: var(--orange);
-  border-radius: 20px;
+  color: var(--orange-text);
+  border-radius: 16px;
   font-size: 12px;
   font-weight: 700;
   text-transform: uppercase;
@@ -440,217 +103,312 @@ body {
   margin-bottom: 12px;
 }
 .codir-hero-title {
-  font-family: 'Playfair Display', Georgia, serif;
-  font-size: 34px;
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  font-size: clamp(30px, 3.2vw, 36px);
   font-weight: 700;
   line-height: 1.25;
   margin-bottom: 12px;
   color: #FFFFFF;
 }
-.codir-hero-title span { color: var(--orange); }
+.codir-hero-title span { color: var(--orange-text); }
 .codir-hero-subtitle {
   color: #D4D4D8;
-  font-size: 15px;
-  max-width: 820px;
-  line-height: 1.6;
+  font-size: 16px;
+  max-width: 840px;
+  line-height: 1.65;
 }
 
 /* DG Spotlight Card */
 .dg-spotlight-card {
-  background: var(--surface);
-  border: 1px solid var(--border);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-light);
   border-radius: 16px;
-  padding: 36px;
+  padding: 32px;
   display: grid;
-  grid-template-columns: 280px 1fr;
-  gap: 36px;
+  grid-template-columns: 290px 1fr;
+  gap: 32px;
   align-items: center;
   margin-top: 40px;
-  box-shadow: 0 10px 30px rgba(0,0,0,0.04);
+  box-shadow: var(--shadow-bezel);
   position: relative;
   overflow: hidden;
-  border-left: 6px solid var(--orange);
+  border: 1px solid var(--action);
 }
 .dg-photo-wrap {
   position: relative;
-  border-radius: 14px;
+  border-radius: 16px;
   overflow: hidden;
-  box-shadow: 0 8px 24px rgba(0,0,0,0.12);
-  height: 320px;
+  box-shadow: 0 12px 28px rgba(0,0,0,0.14);
+  aspect-ratio: 4 / 5;
   background: #27201C;
 }
 .dg-photo-wrap img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: top center;
+  object-position: 50% 15%;
+  display: block;
 }
 .dg-info-badge {
-  display: inline-block;
-  font-size: 11px;
-  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 1.5px;
-  color: var(--orange);
+  letter-spacing: 1.3px;
+  color: var(--orange-text);
   background: rgba(242,106,33,0.1);
   padding: 4px 12px;
-  border-radius: 20px;
-  margin-bottom: 10px;
+  border-radius: 9999px;
+  margin-bottom: 8px;
 }
 .dg-name {
-  font-family: 'Playfair Display', Georgia, serif;
-  font-size: 28px;
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  font-size: clamp(24px, 2.5vw, 30px);
   font-weight: 700;
   color: var(--text-main);
   line-height: 1.2;
-  margin-bottom: 6px;
+  margin-bottom: 4px;
 }
 .dg-role {
-  font-size: 15px;
-  font-weight: 600;
-  color: var(--text-muted);
-  margin-bottom: 18px;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--orange-text);
+  margin-bottom: 16px;
 }
 .dg-bio {
-  font-size: 14.5px;
+  font-size: 14px;
   color: var(--text-muted);
-  line-height: 1.7;
-  margin-bottom: 22px;
+  line-height: 1.75;
+  margin-bottom: 24px;
 }
 .dg-actions {
   display: flex;
+  flex-wrap: wrap;
   gap: 12px;
 }
+.codir-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 24px;
+  border-radius: 9999px;
+  background: var(--action);
+  color: #FFFFFF;
+  font-size: 14px;
+  font-weight: 700;
+  transition: all 0.2s var(--ease-spring);
+  box-shadow: 0 8px 20px rgba(242,106,33,0.24);
+}
+.codir-btn-primary:hover { background: var(--action-hover); transform: translateY(-2px); }
+.codir-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 16px;
+  border-radius: 9999px;
+  background: var(--bg-subtle);
+  color: var(--text-main);
+  border: 1px solid var(--border-light);
+  font-size: 14px;
+  font-weight: 700;
+  transition: all 0.2s var(--ease-spring);
+}
+.codir-btn-secondary:hover {
+  background: var(--orange-subtle);
+  border-color: var(--action);
+  color: var(--orange-text);
+}
 
-/* CODIR Grid */
+/* Filter Bar */
 .codir-section {
-  padding: 50px 0 70px;
+  padding: 48px 0 64px;
 }
 .codir-section-header {
   text-align: center;
-  max-width: 760px;
-  margin: 0 auto 38px;
+  max-width: 780px;
+  margin: 0 auto 24px;
 }
 .codir-section-tag {
-  font-size: 11px;
-  font-weight: 800;
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 1px;
-  color: var(--orange);
+  letter-spacing: 1.2px;
+  color: var(--orange-text);
+  background: var(--orange-subtle);
+  padding: 4px 12px;
+  border-radius: 9999px;
+  margin-bottom: 8px;
 }
 .codir-section-title {
-  font-family: 'Playfair Display', Georgia, serif;
-  font-size: 28px;
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  font-size: clamp(24px, 2.5vw, 30px);
   font-weight: 700;
-  margin-top: 4px;
   color: var(--text-main);
 }
+.codir-filter-bar {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 32px;
+}
+.codir-filter-btn {
+  padding: 8px 16px;
+  border-radius: 9999px;
+  border: 1px solid var(--border-light);
+  background: #FFFFFF;
+  color: var(--text-muted);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s var(--ease-spring);
+  font-family: inherit;
+}
+.codir-filter-btn:hover {
+  border-color: var(--action);
+  color: var(--orange-text);
+}
+.codir-filter-btn.active {
+  background: var(--action);
+  border-color: var(--action);
+  color: #FFFFFF;
+  box-shadow: 0 6px 16px rgba(242, 106, 33, 0.25);
+}
 
+/* CODIR Grid */
 .codir-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 24px;
 }
 .codir-member-card {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 14px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-light);
+  border-radius: 16px;
   overflow: hidden;
-  transition: all 0.25s ease;
+  transition: all 0.28s var(--ease-spring);
   display: flex;
   flex-direction: column;
+  box-shadow: var(--shadow-card);
 }
+.codir-member-card.hidden { display: none; }
 .codir-member-card:hover {
-  transform: translateY(-4px);
-  border-color: var(--orange);
-  box-shadow: 0 14px 30px rgba(0,0,0,0.06);
+  transform: translateY(-5px);
+  border-color: var(--action);
+  box-shadow: var(--shadow-hover);
 }
 .codir-photo-box {
-  height: 240px;
-  background: linear-gradient(135deg, #27201C 0%, #18181B 100%);
+  height: 300px;
+  background: linear-gradient(#27201C, #27201C);
   position: relative;
   overflow: hidden;
-  display: flex;
-  align-items: center;
-  justify-content: center;
 }
-.codir-avatar-placeholder {
-  width: 90px;
-  height: 90px;
-  border-radius: 50%;
-  background: rgba(242,106,33,0.15);
-  border: 2px solid rgba(242,106,33,0.4);
-  color: var(--orange);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 38px;
+.codir-photo-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 18%;
+  display: block;
+  transition: transform 0.55s var(--ease-spring);
+}
+.codir-member-card:hover .codir-photo-box img {
+  transform: scale(1.04);
+}
+.codir-acronym-pill {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: rgba(24, 24, 27, 0.80);
+  backdrop-filter: blur(8px);
+  color: #FFFFFF;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.7px;
+  padding: 4px 8px;
+  border-radius: 8px;
+  border: 1px solid rgba(255,255,255,0.16);
 }
 .codir-card-body {
-  padding: 22px;
+  padding: 16px 24px 24px;
   display: flex;
   flex-direction: column;
   flex-grow: 1;
 }
 .codir-dept-badge {
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.5px;
-  padding: 3px 8px;
-  border-radius: 4px;
+  letter-spacing: 0.6px;
+  padding: 4px 8px;
+  border-radius: 9999px;
   width: fit-content;
-  margin-bottom: 10px;
+  margin-bottom: 8px;
 }
+.dept-dga { background: rgba(242,106,33,0.14); color: var(--orange-text); }
 .dept-aerodromes { background: rgba(30,122,60,0.12); color: #1E7A3C; }
-.dept-meteo { background: rgba(242,106,33,0.12); color: var(--orange); }
+.dept-meteo { background: rgba(242,106,33,0.12); color: var(--orange-text); }
 .dept-cerma { background: rgba(225,29,72,0.12); color: #E11D48; }
 .dept-admin { background: rgba(107,114,128,0.12); color: #4B5563; }
 .dept-finance { background: rgba(13,148,136,0.12); color: #0D9488; }
 .dept-tech { background: rgba(124,58,237,0.12); color: #7C3AED; }
+.dept-comm { background: rgba(2,132,199,0.12); color: #0369A1; }
 
 .codir-member-name {
-  font-size: 17px;
+  font-size: 18px;
   font-weight: 700;
   color: var(--text-main);
   line-height: 1.3;
   margin-bottom: 4px;
 }
 .codir-member-title {
-  font-size: 13px;
-  font-weight: 600;
-  color: var(--orange);
-  margin-bottom: 12px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--orange-text);
+  margin-bottom: 8px;
+  line-height: 1.4;
 }
 .codir-member-desc {
-  font-size: 13px;
+  font-size: 14px;
   color: var(--text-muted);
-  line-height: 1.55;
+  line-height: 1.58;
   flex-grow: 1;
 }
 .codir-card-footer {
-  padding-top: 14px;
-  margin-top: 14px;
-  border-top: 1px solid var(--border);
+  padding-top: 12px;
+  margin-top: 12px;
+  border-top: 1px solid var(--border-light);
   font-size: 12px;
+  font-weight: 600;
   color: var(--text-muted);
   display: flex;
   align-items: center;
   gap: 8px;
 }
+.codir-card-footer i { color: var(--orange-text); }
 
-@media (max-width: 992px) {
-  .dg-spotlight-card { grid-template-columns: 1fr; }
-  .codir-grid { grid-template-columns: repeat(2, 1fr); }
+@media (max-width: 991px) {
+  .dg-spotlight-card { grid-template-columns: 1fr; padding: 24px; gap: 24px; }
+  .dg-photo-wrap { max-width: 300px; margin: 0 auto; width: 100%; }
+  .codir-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  .codir-photo-box { height: 270px; }
 }
-@media (max-width: 600px) {
+@media (max-width: 640px) {
+  .container { padding: 0 16px; }
+  .codir-hero { padding: 32px 0 24px; }
+  .dg-spotlight-card { padding: 16px; margin-top: 24px; }
   .codir-grid { grid-template-columns: 1fr; }
+  .codir-photo-box { height: 290px; }
 }
 </style>
+<link rel="stylesheet" href="assets/uniform-site.css">
+<script src="assets/demo-store.js"></script>
 </head>
 <body>
 
-<!-- Top Bar Alertes Flash -->
+<!-- Top Bar Alertes Flash Uniforme -->
 <div class="flash-bar">
   <div class="flash-label">
     <span class="flash-pulse"></span>
@@ -659,46 +417,44 @@ body {
   <div class="flash-track">
     <span>Monsieur Abdul Adam SYLLA officiellement confirmé Directeur Général de la SODEXAM par le Conseil d'Administration</span>
     <span>Inauguration du nouveau siège « Général Abdoulaye Coulibaly » : 28 ans d'excellence aéroportuaire et météorologique</span>
-    <span>Avis de fortes pluies orageuses sur le Littoral et le Sud-Forestier — Suivez les bulletins météo quotidiens</span>
-    <span>Modernisation des plates-formes aéroportuaires régionales : focus sur l'Aéroport de San Pedro et de Kong</span>
+    <span>Avis météorologique national — Suivez les bulletins météo quotidiens et la vigilance VIGICLIM</span>
+    <span>Modernisation des plates-formes aéroportuaires régionales : focus sur San Pedro, Bouaké, Korhogo et Kong</span>
     <span>Programme de bourses Dominique Ouattara : la SODEXAM accompagne 20 nouvelles bachelières vers l'aviation civile</span>
   </div>
 </div>
 
-<!-- Header Principal -->
+<!-- Header Principal Uniforme -->
 <header class="main-header">
   <div class="container header-inner">
     <a href="index.html" class="logo-wrap" title="SODEXAM — Retour à l'accueil">
-      <img src="images/logo-sodexam.png" alt="SODEXAM Logo Officiel" class="header-logo-img">
+      <img src="images/logo-sodexam.webp" alt="SODEXAM Logo Officiel" class="header-logo-img">
     </a>
 
-    <nav class="main-nav">
+    <nav class="main-nav" aria-label="Navigation principale">
       <a href="index.html" class="nav-link">
-        <i class="fa-solid fa-house" style="font-size:12px;"></i> Accueil
+        <i class="ph-bold ph-house" style="font-size:12px;"></i> Accueil
       </a>
-      
-      <!-- Qui sommes-nous -->
+
       <div class="nav-item-dropdown">
-        <a href="presentation.html" class="nav-link">
-          Qui sommes-nous <span class="chev"><i class="fa-solid fa-chevron-down"></i></span>
+        <a href="presentation.html" class="nav-link active">
+          Qui sommes-nous <span class="chev"><i class="ph-bold ph-caret-down"></i></span>
         </a>
         <div class="dropdown-panel">
           <a href="presentation.html">Présentation de la SODEXAM</a>
+          <a href="video-presentation.html"><i class="ph-bold ph-play" style="font-size:12px; color:var(--orange-text);"></i> Vidéo Officielle (30s)</a>
           <a href="mot-du-dg.html">Mot du Directeur Général</a>
           <a href="gouvernance.html">Conseil d'Administration</a>
-          <a href="comite-direction.html">Comité de Direction</a>
+          <a href="comite-direction.html" class="active-item">Comité de Direction</a>
         </div>
       </div>
 
-      <!-- Aéroports -->
       <a href="navigation-aeroports.html" class="nav-link">
         Aéroports
       </a>
 
-      <!-- Météorologie -->
       <div class="nav-item-dropdown">
         <a href="meteo.html" class="nav-link">
-          Météorologie <span class="chev"><i class="fa-solid fa-chevron-down"></i></span>
+          Météorologie <span class="chev"><i class="ph-bold ph-caret-down"></i></span>
         </a>
         <div class="dropdown-panel">
           <a href="meteo.html">Météo (Prévisions &amp; Vigilance)</a>
@@ -707,10 +463,9 @@ body {
         </div>
       </div>
 
-      <!-- Médecine (ex-CERMA) -->
       <div class="nav-item-dropdown">
         <a href="presentation-cerma.html" class="nav-link">
-          Médecine <span class="chev"><i class="fa-solid fa-chevron-down"></i></span>
+          Médecine <span class="chev"><i class="ph-bold ph-caret-down"></i></span>
         </a>
         <div class="dropdown-panel">
           <a href="presentation-cerma.html">Présentation du CERMA</a>
@@ -718,10 +473,9 @@ body {
         </div>
       </div>
 
-      <!-- Actualités -->
       <div class="nav-item-dropdown">
         <a href="actualites.html" class="nav-link">
-          Actualités <span class="chev"><i class="fa-solid fa-chevron-down"></i></span>
+          Actualités <span class="chev"><i class="ph-bold ph-caret-down"></i></span>
         </a>
         <div class="dropdown-panel">
           <a href="actualites.html">Toutes les actualités (15)</a>
@@ -729,93 +483,94 @@ body {
         </div>
       </div>
 
-      <!-- Contact -->
       <a href="contact.html" class="nav-link">
         Contact
       </a>
     </nav>
 
     <div class="header-actions">
-      <button class="burger-btn" id="burgerToggle" aria-label="Menu Mobile">
+      <button type="button" class="burger-btn" id="burgerToggle" aria-label="Ouvrir le menu mobile" aria-controls="mobileDrawer" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
     </div>
   </div>
 </header>
 
-<!-- Mobile Drawer Overlay -->
-<div class="mobile-drawer" id="mobileDrawer">
+<!-- Mobile Drawer Backdrop & Menu Uniforme -->
+<div class="mobile-drawer-backdrop" id="mobileDrawerBackdrop"></div>
+<aside class="mobile-drawer" id="mobileDrawer" aria-label="Menu mobile" aria-hidden="true">
   <div class="drawer-header">
-    <img src="images/logo-sodexam.png" alt="SODEXAM" class="header-logo-img">
-    <button class="drawer-close" id="drawerClose" aria-label="Fermer le menu"><i class="fa-solid fa-xmark"></i></button>
+    <a href="index.html" title="SODEXAM"><img src="images/logo-sodexam.webp" alt="SODEXAM" class="header-logo-img"></a>
+    <button type="button" class="drawer-close" id="drawerClose" aria-label="Fermer le menu"><i class="ph-bold ph-x"></i></button>
   </div>
-  <div class="drawer-links">
-    <a href="index.html"><i class="fa-solid fa-house"></i> Accueil</a>
-    <div style="padding: 8px 16px; font-size:11px; font-weight:800; text-transform:uppercase; color:var(--orange); letter-spacing:1px;">Qui sommes-nous</div>
-    <a href="presentation.html" style="padding-left:28px;"><i class="fa-solid fa-building"></i> Présentation de la SODEXAM</a>
-    <a href="mot-du-dg.html" style="padding-left:28px;"><i class="fa-solid fa-user-tie"></i> Mot du Directeur Général</a>
-    <a href="gouvernance.html" style="padding-left:28px;"><i class="fa-solid fa-users-gear"></i> Conseil d'Administration</a>
-    <a href="comite-direction.html" style="padding-left:28px;"><i class="fa-solid fa-sitemap"></i> Comité de Direction</a>
+  <nav class="drawer-links" aria-label="Navigation mobile">
+    <a href="index.html"><i class="ph-bold ph-house"></i> Accueil</a>
 
-    <div style="padding: 8px 16px; font-size:11px; font-weight:800; text-transform:uppercase; color:var(--orange); letter-spacing:1px;">Aviation &amp; Navigation</div>
-    <a href="navigation-aeroports.html"><i class="fa-solid fa-plane-departure"></i> Aéroports de Côte d'Ivoire</a>
+    <div class="drawer-section-label">Qui sommes-nous</div>
+    <a href="presentation.html" class="sub-link"><i class="ph-bold ph-buildings"></i> Présentation de la SODEXAM</a>
+    <a href="video-presentation.html" class="sub-link"><i class="ph-bold ph-play"></i> Vidéo Officielle (30s)</a>
+    <a href="mot-du-dg.html" class="sub-link"><i class="ph-bold ph-user"></i> Mot du Directeur Général</a>
+    <a href="gouvernance.html" class="sub-link"><i class="ph-bold ph-users-three"></i> Conseil d'Administration</a>
+    <a href="comite-direction.html" class="sub-link active"><i class="ph-bold ph-tree-structure"></i> Comité de Direction</a>
 
-    <div style="padding: 8px 16px; font-size:11px; font-weight:800; text-transform:uppercase; color:var(--orange); letter-spacing:1px;">Météorologie</div>
-    <a href="meteo.html" style="padding-left:28px;"><i class="fa-solid fa-cloud-sun-rain"></i> Météo (Prévisions &amp; Vigilance)</a>
-    <a href="nos-stations.html" style="padding-left:28px;"><i class="fa-solid fa-tower-broadcast"></i> Nos stations</a>
-    <a href="documentation.html" style="padding-left:28px;"><i class="fa-solid fa-book"></i> Notre documentation</a>
+    <div class="drawer-section-label">Aviation &amp; Navigation</div>
+    <a href="navigation-aeroports.html"><i class="ph-bold ph-airplane-takeoff"></i> Aéroports de Côte d'Ivoire</a>
 
-    <div style="padding: 8px 16px; font-size:11px; font-weight:800; text-transform:uppercase; color:var(--orange); letter-spacing:1px;">Médecine (CERMA)</div>
-    <a href="presentation-cerma.html" style="padding-left:28px;"><i class="fa-solid fa-heart-pulse"></i> Présentation du CERMA</a>
-    <a href="prestations-cerma.html" style="padding-left:28px;"><i class="fa-solid fa-stethoscope"></i> Nos prestations</a>
+    <div class="drawer-section-label">Météorologie</div>
+    <a href="meteo.html" class="sub-link"><i class="ph-bold ph-cloud-rain"></i> Météo (Prévisions &amp; Vigilance)</a>
+    <a href="nos-stations.html" class="sub-link"><i class="ph-bold ph-broadcast"></i> Nos stations</a>
+    <a href="documentation.html" class="sub-link"><i class="ph-bold ph-book"></i> Notre documentation</a>
 
-    <div style="padding: 8px 16px; font-size:11px; font-weight:800; text-transform:uppercase; color:var(--orange); letter-spacing:1px;">Actualités &amp; Médias</div>
-    <a href="actualites.html" style="padding-left:28px;"><i class="fa-regular fa-newspaper"></i> Toutes les actualités</a>
-    <a href="magazine-aerien.html" style="padding-left:28px;"><i class="fa-solid fa-video"></i> Magazine L'Aérien (Presse &amp; Vidéo)</a>
+    <div class="drawer-section-label">Médecine (CERMA)</div>
+    <a href="presentation-cerma.html" class="sub-link"><i class="ph-bold ph-heartbeat"></i> Présentation du CERMA</a>
+    <a href="prestations-cerma.html" class="sub-link"><i class="ph-bold ph-stethoscope"></i> Nos prestations</a>
 
-    <a href="contact.html"><i class="fa-solid fa-envelope"></i> Contact</a>
-  </div>
-</div>
+    <div class="drawer-section-label">Actualités &amp; Médias</div>
+    <a href="actualites.html" class="sub-link"><i class="ph-bold ph-newspaper"></i> Toutes les actualités (15)</a>
+    <a href="magazine-aerien.html" class="sub-link"><i class="ph-bold ph-video-camera"></i> Magazine L'Aérien (Presse &amp; Vidéo)</a>
 
+    <a href="contact.html"><i class="ph-bold ph-envelope-simple"></i> Contact</a>
+  </nav>
+</aside>
 
 <!-- Hero CODIR -->
 <section class="codir-hero">
   <div class="container">
     <div class="codir-breadcrumb">
-      <a href="index.html"><i class="fa-solid fa-house"></i> Accueil</a>
-      <span><i class="fa-solid fa-chevron-right" style="font-size:10px;"></i></span>
+      <a href="index.html"><i class="ph-bold ph-house"></i> Accueil</a>
+      <span><i class="ph-bold ph-caret-right" style="font-size:12px;"></i></span>
       <span style="color:#D4D4D8;">Qui sommes-nous</span>
-      <span><i class="fa-solid fa-chevron-right" style="font-size:10px;"></i></span>
+      <span><i class="ph-bold ph-caret-right" style="font-size:12px;"></i></span>
       <span style="color:#FFFFFF; font-weight:600;">Comité de Direction</span>
     </div>
-    <div class="codir-hero-badge"><i class="fa-solid fa-users-gear"></i> Organe Exécutif — SODEXAM</div>
-    <h1 class="codir-hero-title">Le Comité de <span>Direction</span></h1>
+    <div class="codir-hero-badge"><i class="ph-bold ph-users-three"></i> Organe Exécutif — SODEXAM</div>
+    <h1 class="codir-hero-title">Le Comité de <span>direction (CODIR)</span></h1>
     <p class="codir-hero-subtitle">
-      Placé sous l'autorité du Directeur Général, le Comité de Direction (CODIR) réunit les directeurs opérationnels et fonctionnels chargés de mettre en œuvre les orientations stratégiques, de piloter les plateformes aéroportuaires, la météorologie et le CERMA.
+      Placé sous l'autorité du Directeur Général, le Comité de Direction réunit les Directeurs Généraux Adjoints, les Directeurs centraux et les Chefs de Départements chargés de mettre en œuvre les orientations stratégiques, de piloter les plateformes aéroportuaires, la météorologie nationale et le CERMA.
     </p>
   </div>
 </section>
 
 <!-- DG Spotlight -->
-<section style="padding: 20px 0 10px;">
+<section style="padding: 16px 0 8px;">
   <div class="container">
     <div class="dg-spotlight-card">
       <div class="dg-photo-wrap">
-        <img src="images/dg_abdul_adam_sylla.jpeg" alt="M. Abdul Adam SYLLA, Directeur Général SODEXAM">
+        <img src="images/codir/dg_abdul_adam_sylla.webp" alt="M. Abdul Adam SYLLA — Directeur Général de la SODEXAM" loading="eager" decoding="async">
       </div>
       <div>
-        <span class="dg-info-badge"><i class="fa-solid fa-star"></i> Direction Générale</span>
+        <span class="dg-info-badge"><i class="ph-bold ph-star"></i> Direction Générale</span>
         <h2 class="dg-name">M. Abdul Adam SYLLA</h2>
         <div class="dg-role">Directeur Général de la SODEXAM</div>
         <p class="dg-bio">
-          Cadre dirigeant confirmé, M. Abdul Adam SYLLA préside aux destinées exécutives de la SODEXAM. Sous son impulsion, la société d'État poursuit la modernisation intégrale des infrastructures aéroportuaires régionales (Bouaké, Korhogo, San Pedro, Kong), le déploiement des stations météorologiques de haute précision et le renforcement des capacités d'expertise du CERMA.
+          Confirmé à l'unanimité par le Conseil d'Administration le 15 septembre 2026, Monsieur Abdul Adam SYLLA préside aux destinées exécutives de la SODEXAM. Sous son impulsion, la société d'État accélère la modernisation intégrale des plateformes aéroportuaires régionales (San Pedro, Bouaké, Korhogo, Kong), le déploiement du radar météorologique Doppler et du réseau de stations automatiques, ainsi que le rayonnement régional du CERMA.
         </p>
         <div class="dg-actions">
-          <a href="mot-du-dg.html" class="doc-btn doc-btn-download" style="width:auto; text-decoration:none; padding:10px 22px;">
-            <i class="fa-solid fa-book-open"></i> Lire le Mot du Directeur Général
+          <a href="mot-du-dg.html" class="codir-btn-primary">
+            <i class="ph-bold ph-book-open"></i> Lire le Mot du Directeur Général
           </a>
-          <a href="gouvernance.html" class="doc-btn doc-btn-preview" style="width:auto; text-decoration:none; padding:10px 20px;">
-            <i class="fa-solid fa-building-columns"></i> Conseil d'Administration
+          <a href="gouvernance.html" class="codir-btn-secondary">
+            <i class="ph-bold ph-bank"></i> Conseil d'Administration
           </a>
         </div>
       </div>
@@ -823,123 +578,345 @@ body {
   </div>
 </section>
 
-<!-- Members of CODIR -->
+<!-- Members of CODIR with Official Portraits -->
 <section class="codir-section">
   <div class="container">
     <div class="codir-section-header">
-      <span class="codir-section-tag">Directeurs des Pôles Opérationnels & Fonctionnels</span>
-      <h2 class="codir-section-title">Les Membres du Comité de Direction</h2>
-      <p style="font-size:14.5px; color:var(--text-muted); margin-top:8px;">
-        Des professionnels expérimentés veillant quotidiennement à la sécurité, à la conformité réglementaire et à la performance économique des services de la SODEXAM.
+<h2 class="codir-section-title">Les membres du Comité de direction</h2>
+      <p style="font-size:14px; color:var(--text-muted); margin-top:8px;">
+        Des cadres dirigeants expérimentés veillant quotidiennement à la sécurité aérienne, à la fiabilité météorologique, à la santé aéronautique et à la performance de la SODEXAM.
       </p>
     </div>
 
-    <div class="codir-grid">
-      
+    <!-- Filtres par catégorie -->
+    <div class="codir-filter-bar" role="tablist" aria-label="Filtrer les membres du CODIR">
+      <button type="button" class="codir-filter-btn active" onclick="filterCodir('all', this)">Tout le CODIR (17)</button>
+      <button type="button" class="codir-filter-btn" onclick="filterCodir('dga', this)">Direction Générale Adjointe (2)</button>
+      <button type="button" class="codir-filter-btn" onclick="filterCodir('directions', this)">Directeurs Centraux (8)</button>
+      <button type="button" class="codir-filter-btn" onclick="filterCodir('departements', this)">Départements &amp; Cellules (7)</button>
+    </div>
+
+    <div class="codir-grid" id="codirGrid">
+
       <!-- 1. DGAEOT -->
-      <article class="codir-member-card">
+      <article class="codir-member-card" data-group="dga">
         <div class="codir-photo-box">
-          <div class="codir-avatar-placeholder"><i class="fa-solid fa-plane-up"></i></div>
+          <img src="images/codir/dgaeot_rodrigue_tah.webp" alt="M. Rodrigue TAH — DGAEOT SODEXAM" loading="lazy" decoding="async">
+          <span class="codir-acronym-pill">DGAEOT</span>
         </div>
         <div class="codir-card-body">
-          <span class="codir-dept-badge dept-aerodromes">Exploitation Technique</span>
+          <span class="codir-dept-badge dept-dga">Direction Générale Adjointe</span>
           <h3 class="codir-member-name">M. Rodrigue TAH</h3>
-          <div class="codir-member-title">Directeur Général Adjoint chargé de l'Exploitation & Opérations Techniques (DGAEOT)</div>
+          <div class="codir-member-title">Directeur Général Adjoint chargé de l'Exploitation &amp; des Opérations Techniques</div>
           <p class="codir-member-desc">
-            Supervise l'ensemble des opérations aéroportuaires sur le réseau intérieur ivoirien, la sécurité des pistes, la maintenance des installations terminales et la coordination avec les compagnies aériennes.
+            Supervise l'ensemble des opérations aéroportuaires sur le réseau intérieur ivoirien, la navigation aérienne, la météorologie nationale, les infrastructures et la conformité technique OACI.
           </p>
           <div class="codir-card-footer">
-            <i class="fa-solid fa-building"></i> Pôle Exploitation Aéroportuaire
+            <i class="ph-bold ph-airplane-tilt"></i> Pôle Exploitation &amp; Opérations Techniques
           </div>
         </div>
       </article>
 
-      <!-- 2. DMN Daouda Konaté -->
-      <article class="codir-member-card">
+      <!-- 2. DGAOS -->
+      <article class="codir-member-card" data-group="dga">
         <div class="codir-photo-box">
-          <div class="codir-avatar-placeholder"><i class="fa-solid fa-cloud-sun"></i></div>
+          <img src="images/codir/dgaos_esther_bene_hoane.webp" alt="Mme Esther COULIBALY épse BÉNÉ-HOANE — DGAOS SODEXAM" loading="lazy" decoding="async">
+          <span class="codir-acronym-pill">DGAOS</span>
+        </div>
+        <div class="codir-card-body">
+          <span class="codir-dept-badge dept-dga">Direction Générale Adjointe</span>
+          <h3 class="codir-member-name">Mme Esther COULIBALY épse BÉNÉ-HOANE</h3>
+          <div class="codir-member-title">Directrice Générale Adjointe chargée des Opérations Supports</div>
+          <p class="codir-member-desc">
+            Coordonne les directions fonctionnelles et supports (finances, administration, ressources humaines, affaires juridiques et commerciales) au service de la performance globale de l'entreprise.
+          </p>
+          <div class="codir-card-footer">
+            <i class="ph-bold ph-briefcase"></i> Pôle Opérations Supports
+          </div>
+        </div>
+      </article>
+
+      <!-- 3. DMN -->
+      <article class="codir-member-card" data-group="directions">
+        <div class="codir-photo-box">
+          <img src="images/codir/dmn_daouda_konate.webp" alt="M. Daouda KONATÉ — Directeur de la Météorologie Nationale" loading="lazy" decoding="async">
+          <span class="codir-acronym-pill">DMN</span>
         </div>
         <div class="codir-card-body">
           <span class="codir-dept-badge dept-meteo">Météorologie Nationale</span>
           <h3 class="codir-member-name">M. Daouda KONATÉ</h3>
-          <div class="codir-member-title">Directeur de la Météorologie Nationale (DMN) & 1er Vice-Président de l'OMM</div>
+          <div class="codir-member-title">Directeur de la Météorologie Nationale (DMN) &amp; 1er Vice-Président de l'OMM</div>
           <p class="codir-member-desc">
-            Dirige le réseau d'observation synoptique national, les prévisions numériques, les modèles agrométéorologiques et représente la Côte d'Ivoire au sein de l'Organisation Météorologique Mondiale.
+            Dirige le réseau d'observation synoptique national, le radar Doppler, les prévisions numériques VIGICLIM et représente la Côte d'Ivoire au sein de l'Organisation Météorologique Mondiale.
           </p>
           <div class="codir-card-footer">
-            <i class="fa-solid fa-globe"></i> Direction de la Météorologie Nationale
+            <i class="ph-bold ph-cloud-sun"></i> Direction de la Météorologie Nationale
           </div>
         </div>
       </article>
 
-      <!-- 3. CERMA Dr Hermann Ollo -->
-      <article class="codir-member-card">
+      <!-- 4. DNA -->
+      <article class="codir-member-card" data-group="directions">
         <div class="codir-photo-box">
-          <div class="codir-avatar-placeholder"><i class="fa-solid fa-heart-pulse"></i></div>
+          <img src="images/codir/dna_firmin_attro.webp" alt="M. Firmin ATTRO — Directeur de la Navigation Aérienne" loading="lazy" decoding="async">
+          <span class="codir-acronym-pill">DNA</span>
+        </div>
+        <div class="codir-card-body">
+          <span class="codir-dept-badge dept-aerodromes">Navigation Aérienne</span>
+          <h3 class="codir-member-name">M. Firmin ATTRO</h3>
+          <div class="codir-member-title">Directeur de la Navigation Aérienne (DNA)</div>
+          <p class="codir-member-desc">
+            Pilote les services de circulation aérienne (ATS/AFIS), l'information aéronautique (AIM), la sécurité incendie SSLIA et la coordination opérationnelle sur l'ensemble des aérodromes domestiques.
+          </p>
+          <div class="codir-card-footer">
+            <i class="ph-bold ph-broadcast"></i> Direction de la Navigation Aérienne
+          </div>
+        </div>
+      </article>
+
+      <!-- 5. DIAA -->
+      <article class="codir-member-card" data-group="directions">
+        <div class="codir-photo-box">
+          <img src="images/codir/diaa_kinafo_silue.webp" alt="M. Kinafo SILUÉ — Directeur des Infrastructures Aéroportuaires" loading="lazy" decoding="async">
+          <span class="codir-acronym-pill">DIAA</span>
+        </div>
+        <div class="codir-card-body">
+          <span class="codir-dept-badge dept-aerodromes">Infrastructures Aéroportuaires</span>
+          <h3 class="codir-member-name">M. Kinafo SILUÉ</h3>
+          <div class="codir-member-title">Directeur des Infrastructures Aéroportuaires et Aéronautiques (DIAA)</div>
+          <p class="codir-member-desc">
+            Supervise la construction, la réhabilitation, la maintenance des pistes, des balisages lumineux, des aérogares régionales et des équipements techniques aéronautiques.
+          </p>
+          <div class="codir-card-footer">
+            <i class="ph-bold ph-road-horizon"></i> Direction des Infrastructures (DIAA)
+          </div>
+        </div>
+      </article>
+
+      <!-- 6. CERMA -->
+      <article class="codir-member-card" data-group="directions">
+        <div class="codir-photo-box">
+          <img src="images/codir/dcerma_hermann_ollo.webp" alt="Dr Hermann OLLO — Directeur du CERMA SODEXAM" loading="lazy" decoding="async">
+          <span class="codir-acronym-pill">CERMA</span>
         </div>
         <div class="codir-card-body">
           <span class="codir-dept-badge dept-cerma">Médecine Aéronautique</span>
           <h3 class="codir-member-name">Dr Hermann OLLO</h3>
-          <div class="codir-member-title">Directeur du Centre de Médecine Aéronautique & Aéroportuaire (DCERMA)</div>
+          <div class="codir-member-title">Directeur du Centre Régional de Médecine Aéronautique &amp; Aéroportuaire (CERMA)</div>
           <p class="codir-member-desc">
-            Médecin examinateur en chef, garant de l'aptitude médicale aéronautique OACI (Classes 1, 2, 3 et PNC), de la médecine du travail et de la régulation sanitaire de la plateforme de Port-Bouët.
+            Médecin examinateur en chef, garant de l'aptitude médicale aéronautique OACI (Classes 1, 2, 3 et PNC), de la médecine du travail et du laboratoire d'analyses médicales de la plateforme.
           </p>
           <div class="codir-card-footer">
-            <i class="fa-solid fa-hospital"></i> Direction du CERMA
+            <i class="ph-bold ph-heartbeat"></i> Direction du CERMA
           </div>
         </div>
       </article>
 
-      <!-- 4. DAF -->
-      <article class="codir-member-card">
+      <!-- 7. DFC -->
+      <article class="codir-member-card" data-group="directions">
         <div class="codir-photo-box">
-          <div class="codir-avatar-placeholder"><i class="fa-solid fa-chart-line"></i></div>
+          <img src="images/codir/dfc_niamke_serge.webp" alt="M. Ackah Serge Émile NIAMKÉ — Directeur des Finances et de la Comptabilité" loading="lazy" decoding="async">
+          <span class="codir-acronym-pill">DFC</span>
         </div>
         <div class="codir-card-body">
-          <span class="codir-dept-badge dept-finance">Administration & Finance</span>
-          <h3 class="codir-member-name">Direction Administrative et Financière</h3>
-          <div class="codir-member-title">Directeur Administratif et Financier (DAF)</div>
+          <span class="codir-dept-badge dept-finance">Finances &amp; Comptabilité</span>
+          <h3 class="codir-member-name">M. Ackah Serge Émile NIAMKÉ</h3>
+          <div class="codir-member-title">Directeur des Finances et de la Comptabilité (DFC)</div>
           <p class="codir-member-desc">
-            Pilote la gestion budgétaire, la comptabilité générale, la trésorerie et la conformité financière auprès du Ministère du Budget et du Portefeuille de l'État.
+            Pilote l'élaboration budgétaire, la comptabilité générale, la gestion de trésorerie et la conformité financière auprès des tutelles économiques et du Portefeuille de l'État.
           </p>
           <div class="codir-card-footer">
-            <i class="fa-solid fa-calculator"></i> Pôle Finances & Budget
+            <i class="ph-bold ph-calculator"></i> Direction des Finances &amp; Comptabilité
           </div>
         </div>
       </article>
 
-      <!-- 5. DRH -->
-      <article class="codir-member-card">
+      <!-- 8. DARH -->
+      <article class="codir-member-card" data-group="directions">
         <div class="codir-photo-box">
-          <div class="codir-avatar-placeholder"><i class="fa-solid fa-user-group"></i></div>
+          <img src="images/codir/darh_laurence_attoh.webp" alt="Mme Laurence ATTOH — Directrice de l'Administration et des Ressources Humaines" loading="lazy" decoding="async">
+          <span class="codir-acronym-pill">DARH</span>
         </div>
         <div class="codir-card-body">
           <span class="codir-dept-badge dept-admin">Ressources Humaines</span>
-          <h3 class="codir-member-name">Direction des Ressources Humaines</h3>
-          <div class="codir-member-title">Directeur des Ressources Humaines (DRH)</div>
+          <h3 class="codir-member-name">Mme Laurence ATTOH</h3>
+          <div class="codir-member-title">Directrice de l'Administration et des Ressources Humaines (DARH)</div>
           <p class="codir-member-desc">
-            Responsable du recrutement, de la gestion des carrières, de la formation continue aéronautique et météorologique et du dialogue social au sein de l'entreprise.
+            Responsable du développement du capital humain, du recrutement, de la formation continue aéronautique et météorologique, ainsi que du dialogue social au sein de la SODEXAM.
           </p>
           <div class="codir-card-footer">
-            <i class="fa-solid fa-briefcase"></i> Capital Humain
+            <i class="ph-bold ph-users"></i> Administration &amp; Capital Humain
           </div>
         </div>
       </article>
 
-      <!-- 6. DSSQ -->
-      <article class="codir-member-card">
+      <!-- 9. DAJC -->
+      <article class="codir-member-card" data-group="directions">
         <div class="codir-photo-box">
-          <div class="codir-avatar-placeholder"><i class="fa-solid fa-shield-halved"></i></div>
+          <img src="images/codir/dajc_yao_henry.webp" alt="M. Kouassi Henry YAO — Directeur des Affaires Juridiques et du Contentieux" loading="lazy" decoding="async">
+          <span class="codir-acronym-pill">DAJC</span>
         </div>
         <div class="codir-card-body">
-          <span class="codir-dept-badge dept-tech">Qualité & Sûreté</span>
-          <h3 class="codir-member-name">Direction de la Sécurité, Sûreté & Qualité</h3>
-          <div class="codir-member-title">Directeur DSSQ</div>
+          <span class="codir-dept-badge dept-admin">Affaires Juridiques</span>
+          <h3 class="codir-member-name">M. Kouassi Henry YAO</h3>
+          <div class="codir-member-title">Directeur des Affaires Juridiques et du Contentieux (DAJC)</div>
           <p class="codir-member-desc">
-            Garant de la conformité aux normes internationales OACI, du Système de Gestion de la Sécurité (SGS) et du maintien de la certification ISO 9001:2015.
+            Assure la sécurisation juridique des actes, conventions internationales, marchés publics et la veille réglementaire nationale et aéronautique.
           </p>
           <div class="codir-card-footer">
-            <i class="fa-solid fa-certificate"></i> SMI & Normes OACI
+            <i class="ph-bold ph-scales"></i> Affaires Juridiques &amp; Contentieux
+          </div>
+        </div>
+      </article>
+
+      <!-- 10. DCM -->
+      <article class="codir-member-card" data-group="directions">
+        <div class="codir-photo-box">
+          <img src="images/codir/dcm_teba_fiacre.webp" alt="M. Kodjo Jean Fiacre TEBA — Directeur Commercial et Marketing" loading="lazy" decoding="async">
+          <span class="codir-acronym-pill">DCM</span>
+        </div>
+        <div class="codir-card-body">
+          <span class="codir-dept-badge dept-comm">Commercial &amp; Marketing</span>
+          <h3 class="codir-member-name">M. Kodjo Jean Fiacre TEBA</h3>
+          <div class="codir-member-title">Directeur Commercial et Marketing (DCM)</div>
+          <p class="codir-member-desc">
+            Développe les offres commerciales de données climatologiques certifiées, la valorisation des espaces aéroportuaires et la relation clientèle institutionnelle et sectorielle.
+          </p>
+          <div class="codir-card-footer">
+            <i class="ph-bold ph-chart-line"></i> Direction Commerciale &amp; Marketing
+          </div>
+        </div>
+      </article>
+
+      <!-- 11. DQAL -->
+      <article class="codir-member-card" data-group="departements">
+        <div class="codir-photo-box">
+          <img src="images/codir/dqal_ebakpole_bitomo.webp" alt="Mme Azia Audrey Sylvianne EBAKPOLE épse BITOMO — Cheffe du Département Qualité" loading="lazy" decoding="async">
+          <span class="codir-acronym-pill">DQAL</span>
+        </div>
+        <div class="codir-card-body">
+          <span class="codir-dept-badge dept-tech">Qualité &amp; Certification</span>
+          <h3 class="codir-member-name">Mme Azia Audrey EBAKPOLE épse BITOMO</h3>
+          <div class="codir-member-title">Cheffe du Département Qualité (DQAL)</div>
+          <p class="codir-member-desc">
+            Pilote le Système de Management de la Qualité (SMQ) et veille au maintien et au renouvellement de la certification internationale ISO 9001:2015 sur l'ensemble des processus.
+          </p>
+          <div class="codir-card-footer">
+            <i class="ph-bold ph-certificate"></i> SMQ &amp; Certification ISO 9001:2015
+          </div>
+        </div>
+      </article>
+
+      <!-- 12. DCRP -->
+      <article class="codir-member-card" data-group="departements">
+        <div class="codir-photo-box">
+          <img src="images/codir/dcrp_kone_pekele.webp" alt="Mme Bintou G. Pekele KONÉ — Cheffe du Département Communication et Relations Publiques" loading="lazy" decoding="async">
+          <span class="codir-acronym-pill">DCRP</span>
+        </div>
+        <div class="codir-card-body">
+          <span class="codir-dept-badge dept-comm">Communication &amp; RP</span>
+          <h3 class="codir-member-name">Mme Bintou G. Pekele KONÉ</h3>
+          <div class="codir-member-title">Cheffe du Département Communication et Relations Publiques (DCRP)</div>
+          <p class="codir-member-desc">
+            Pilote la stratégie de communication institutionnelle, les relations presse, le magazine L'Aérien, la présence digitale et les actions citoyennes et RSE de la SODEXAM.
+          </p>
+          <div class="codir-card-footer">
+            <i class="ph-bold ph-megaphone"></i> Communication &amp; Relations Publiques
+          </div>
+        </div>
+      </article>
+
+      <!-- 13. DSI -->
+      <article class="codir-member-card" data-group="departements">
+        <div class="codir-photo-box">
+          <img src="images/codir/dsi_diabate_mamadou.webp" alt="M. Mamadou DIABATÉ — Chef du Département des Systèmes d'Information" loading="lazy" decoding="async">
+          <span class="codir-acronym-pill">DSI</span>
+        </div>
+        <div class="codir-card-body">
+          <span class="codir-dept-badge dept-tech">Systèmes d'Information</span>
+          <h3 class="codir-member-name">M. Mamadou DIABATÉ</h3>
+          <div class="codir-member-title">Chef du Département des Systèmes d'Information (DSI)</div>
+          <p class="codir-member-desc">
+            Conduit la transformation numérique, la cybersécurité, les réseaux d'interconnexion des plateformes aéroportuaires et le déploiement des applications métiers.
+          </p>
+          <div class="codir-card-footer">
+            <i class="ph-bold ph-hard-drives"></i> Systèmes d'Information &amp; Digital
+          </div>
+        </div>
+      </article>
+
+      <!-- 14. DSA -->
+      <article class="codir-member-card" data-group="departements">
+        <div class="codir-photo-box">
+          <img src="images/codir/dsa_konan_privat.webp" alt="M. N'Guessan Privat KONAN — Chef du Département de la Sûreté Aéroportuaire" loading="lazy" decoding="async">
+          <span class="codir-acronym-pill">DSA</span>
+        </div>
+        <div class="codir-card-body">
+          <span class="codir-dept-badge dept-aerodromes">Sûreté Aéroportuaire</span>
+          <h3 class="codir-member-name">M. N'Guessan Privat KONAN</h3>
+          <div class="codir-member-title">Chef du Département de la Sûreté Aéroportuaire (DSA)</div>
+          <p class="codir-member-desc">
+            Garant de la sûreté de l'aviation civile (Annexe 17 OACI), de l'inspection-filtrage, du contrôle d'accès et des exercices de gestion de crise sur les aéroports domestiques.
+          </p>
+          <div class="codir-card-footer">
+            <i class="ph-bold ph-shield"></i> Sûreté Aéroportuaire OACI
+          </div>
+        </div>
+      </article>
+
+      <!-- 15. DAI -->
+      <article class="codir-member-card" data-group="departements">
+        <div class="codir-photo-box">
+          <img src="images/codir/dai_djikpa_celestin.webp" alt="M. Gogo Célestin DJIKPA — Chef du Département de l'Audit Interne" loading="lazy" decoding="async">
+          <span class="codir-acronym-pill">DAI</span>
+        </div>
+        <div class="codir-card-body">
+          <span class="codir-dept-badge dept-finance">Audit &amp; Contrôle</span>
+          <h3 class="codir-member-name">M. Gogo Célestin DJIKPA</h3>
+          <div class="codir-member-title">Chef du Département de l'Audit Interne (DAI)</div>
+          <p class="codir-member-desc">
+            Évalue l'efficacité des dispositifs de contrôle interne, la maîtrise des risques opérationnels et financiers et la conformité des procédures de gestion.
+          </p>
+          <div class="codir-card-footer">
+            <i class="ph-bold ph-chart-line-up"></i> Audit Interne &amp; Risques
+          </div>
+        </div>
+      </article>
+
+      <!-- 16. DMG -->
+      <article class="codir-member-card" data-group="departements">
+        <div class="codir-photo-box">
+          <img src="images/codir/dmg_amon_albert.webp" alt="M. Akré Albert AMON — Chef du Département des Moyens Généraux" loading="lazy" decoding="async">
+          <span class="codir-acronym-pill">DMG</span>
+        </div>
+        <div class="codir-card-body">
+          <span class="codir-dept-badge dept-admin">Logistique &amp; Patrimoine</span>
+          <h3 class="codir-member-name">M. Akré Albert AMON</h3>
+          <div class="codir-member-title">Chef du Département des Moyens Généraux (DMG)</div>
+          <p class="codir-member-desc">
+            Gère le patrimoine immobilier, le parc automobile opérationnel, les approvisionnements logistiques et la maintenance quotidienne du Siège Social et des sites déconcentrés.
+          </p>
+          <div class="codir-card-footer">
+            <i class="ph-bold ph-buildings"></i> Moyens Généraux &amp; Patrimoine
+          </div>
+        </div>
+      </article>
+
+      <!-- 17. SSI -->
+      <article class="codir-member-card" data-group="departements">
+        <div class="codir-photo-box">
+          <img src="images/codir/ssi_bonzo_francis.webp" alt="M. Aka Francis BONZO — Chef de la Cellule Sécurité des Sites et Installations" loading="lazy" decoding="async">
+          <span class="codir-acronym-pill">SSI</span>
+        </div>
+        <div class="codir-card-body">
+          <span class="codir-dept-badge dept-tech">Sécurité des Sites</span>
+          <h3 class="codir-member-name">M. Aka Francis BONZO</h3>
+          <div class="codir-member-title">Chef de la Cellule Sécurité des Sites et Installations (SSI)</div>
+          <p class="codir-member-desc">
+            Veille à la protection physique des installations sensibles, des parcs météorologiques, du siège social et à la prévention des risques sur les sites techniques.
+          </p>
+          <div class="codir-card-footer">
+            <i class="ph-bold ph-lock"></i> Sécurité des Sites &amp; Installations
           </div>
         </div>
       </article>
@@ -953,63 +930,65 @@ body {
   <div class="container">
     <div class="footer-grid">
       <div>
-        <div style="margin-bottom:20px;">
+        <div style="margin-bottom:16px;">
           <a href="index.html" title="SODEXAM — Retour à l'accueil">
-            <img src="images/logo-sodexam.png" alt="SODEXAM" style="height: 48px; width: auto; display: block; filter: brightness(0) invert(1);">
+            <img src="images/logo-sodexam.webp" alt="SODEXAM" style="height: 46px; width: auto; display: block; filter: brightness(0) invert(1);">
           </a>
         </div>
-        <p style="line-height:1.7; margin-bottom:20px; color:#A8A29E; font-size:14px;">
+        <p style="line-height:1.7; margin-bottom:16px; color:var(--text-subtle); font-size:14px;">
           Société d'Exploitation et de Développement Aéroportuaire, Aéronautique et Météorologique de Côte d'Ivoire (Décret n°97-228 du 16 avril 1997). Établissement public garant de la sécurité aérienne et de la prévision météorologique nationale.
         </p>
-        <div style="display:flex; gap:12px; font-size:15px;">
-          <a href="https://www.facebook.com/sodexam.ci" target="_blank" rel="noopener" style="width:36px; height:36px; border-radius:50%; background:rgba(255,255,255,0.08); display:flex; align-items:center; justify-content:center; color:#CBD5E1; transition:all 0.2s;" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-          <a href="https://x.com/sodexam" target="_blank" rel="noopener" style="width:36px; height:36px; border-radius:50%; background:rgba(255,255,255,0.08); display:flex; align-items:center; justify-content:center; color:#CBD5E1; transition:all 0.2s;" title="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
-          <a href="https://www.linkedin.com/company/sodexam" target="_blank" rel="noopener" style="width:36px; height:36px; border-radius:50%; background:rgba(255,255,255,0.08); display:flex; align-items:center; justify-content:center; color:#CBD5E1; transition:all 0.2s;" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-          <a href="https://www.youtube.com/@sodexamci7057" target="_blank" rel="noopener" style="width:36px; height:36px; border-radius:50%; background:rgba(255,255,255,0.08); display:flex; align-items:center; justify-content:center; color:#CBD5E1; transition:all 0.2s;" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        <div style="display:flex; gap:12px; font-size:16px;">
+          <a href="https://www.facebook.com/sodexam.ci" target="_blank" rel="noopener" style="width:36px; height:36px; border-radius:50%; background:rgba(255,255,255,0.08); display:flex; align-items:center; justify-content:center; color:#CBD5E1; transition:all 0.2s;" title="Facebook"><i class="ph-bold ph-facebook-logo"></i></a>
+          <a href="https://x.com/sodexam" target="_blank" rel="noopener" style="width:36px; height:36px; border-radius:50%; background:rgba(255,255,255,0.08); display:flex; align-items:center; justify-content:center; color:#CBD5E1; transition:all 0.2s;" title="X (Twitter)"><i class="ph-bold ph-x-logo"></i></a>
+          <a href="https://www.linkedin.com/company/sodexam" target="_blank" rel="noopener" style="width:36px; height:36px; border-radius:50%; background:rgba(255,255,255,0.08); display:flex; align-items:center; justify-content:center; color:#CBD5E1; transition:all 0.2s;" title="LinkedIn"><i class="ph-bold ph-linkedin-logo"></i></a>
+          <a href="https://www.youtube.com/@sodexamci7057" target="_blank" rel="noopener" style="width:36px; height:36px; border-radius:50%; background:rgba(255,255,255,0.08); display:flex; align-items:center; justify-content:center; color:#CBD5E1; transition:all 0.2s;" title="YouTube"><i class="ph-bold ph-youtube-logo"></i></a>
         </div>
       </div>
 
       <div>
         <div class="footer-col-title">Navigation Institutionnelle</div>
         <ul class="footer-links">
-          <li><a href="index.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Accueil</a></li>
-          <li><a href="presentation.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Présentation &amp; Film SODEXAM</a></li>
-          <li><a href="mot-du-dg.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Mot du Directeur Général</a></li>
-          <li><a href="gouvernance.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Conseil d'Administration</a></li>
-          <li><a href="comite-direction.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Comité de Direction (CODIR)</a></li>
-          <li><a href="navigation-aeroports.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Aéroports de Côte d'Ivoire</a></li>
+          <li><a href="index.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Accueil</a></li>
+          <li><a href="presentation.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Présentation &amp; Film SODEXAM</a></li>
+          <li><a href="video-presentation.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Vidéo Officielle (30s)</a></li>
+          <li><a href="mot-du-dg.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Mot du Directeur Général</a></li>
+          <li><a href="gouvernance.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Conseil d'Administration</a></li>
+          <li><a href="comite-direction.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Comité de Direction (CODIR)</a></li>
+          <li><a href="navigation-aeroports.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Aéroports de Côte d'Ivoire</a></li>
         </ul>
       </div>
 
       <div>
         <div class="footer-col-title">Météorologie &amp; Médecine</div>
         <ul class="footer-links">
-          <li><a href="meteo.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Météo Prévisions &amp; Vigilance</a></li>
-          <li><a href="nos-stations.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Nos stations d'observation</a></li>
-          <li><a href="documentation.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Notre documentation officielle</a></li>
-          <li><a href="presentation-cerma.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Présentation du CERMA</a></li>
-          <li><a href="prestations-cerma.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Prestations médicales navigants</a></li>
-          <li><a href="documentation.html#iso9001"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Certification ISO 9001:2015</a></li>
+          <li><a href="meteo.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Météo Prévisions &amp; Vigilance</a></li>
+          <li><a href="nos-stations.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Nos stations d'observation</a></li>
+          <li><a href="documentation.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Notre documentation officielle</a></li>
+          <li><a href="presentation-cerma.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Présentation du CERMA</a></li>
+          <li><a href="prestations-cerma.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Prestations médicales navigants</a></li>
+          <li><a href="documentation.html#iso9001"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Certification ISO 9001:2015</a></li>
         </ul>
       </div>
 
       <div>
         <div class="footer-col-title">Actualités &amp; Contacts</div>
         <ul class="footer-links">
-          <li><a href="actualites.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Dernières Actualités</a></li>
-          <li><a href="magazine-aerien.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Magazine L'Aérien (Presse &amp; Vidéo)</a></li>
-          <li><a href="documentation.html#feux"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Bulletins Feux de Brousse</a></li>
-          <li><a href="documentation.html#decades"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Bulletins Décadaires Agrométéo</a></li>
-          <li><a href="contact.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Contact &amp; Service Presse</a></li>
-          <li><a href="contact.html#urgence"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Urgences Aéronautiques SSLIA</a></li>
+          <li><a href="actualites.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Dernières Actualités</a></li>
+          <li><a href="magazine-aerien.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Magazine L'Aérien (Presse &amp; Vidéo)</a></li>
+          <li><a href="documentation.html#feux"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Bulletins Feux de Brousse</a></li>
+          <li><a href="documentation.html#decades"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Bulletins Décadaires Agrométéo</a></li>
+          <li><a href="contact.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Contact &amp; Service Presse</a></li>
+          <li><a href="contact.html#urgence"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Urgences Aéronautiques SSLIA</a></li>
         </ul>
       </div>
     </div>
 
     <div class="footer-bottom">
       <div>&copy; 2026 SODEXAM — Tous droits réservés. République de Côte d'Ivoire.</div>
-      <div style="display:flex; gap:20px;">
+      <div style="display:flex; gap:16px; flex-wrap:wrap;">
         <a href="presentation.html">Mentions Légales</a>
+        <a href="admin/index.html" rel="nofollow">Espace administration</a>
         <a href="documentation.html">Réglementation &amp; Qualité</a>
         <a href="contact.html">Plan d'Accès</a>
       </div>
@@ -1017,24 +996,20 @@ body {
   </div>
 </footer>
 
-
-
-// Mobile drawer toggle
-const burgerToggle = document.getElementById('burgerToggle');
-const mobileDrawer = document.getElementById('mobileDrawer');
-const drawerClose = document.getElementById('drawerClose');
-
-if (burgerToggle && mobileDrawer) {
-  burgerToggle.addEventListener('click', () => {
-    mobileDrawer.classList.add('open');
+<script>
+function filterCodir(group, btnEl) {
+  document.querySelectorAll('.codir-filter-btn').forEach(b => b.classList.remove('active'));
+  if (btnEl) btnEl.classList.add('active');
+  document.querySelectorAll('.codir-member-card').forEach(card => {
+    const g = card.getAttribute('data-group');
+    if (group === 'all' || g === group) {
+      card.classList.remove('hidden');
+    } else {
+      card.classList.add('hidden');
+    }
   });
 }
-if (drawerClose && mobileDrawer) {
-  drawerClose.addEventListener('click', () => {
-    mobileDrawer.classList.remove('open');
-  });
-}
-
-
+</script>
+<script src="assets/uniform-site.js"></script>
 </body>
 </html>

@@ -1,0 +1,1482 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Article — SODEXAM Actualités</title>
+<meta name="description" content="Actualité publiée par la SODEXAM.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/phosphor/style.css" />
+<style>
+
+/* ============================================================
+   DESIGN SYSTEM & CHARTE GRAPHIQUE UNIFORME — SODEXAM
+   ============================================================ */
+:root {
+  --orange: #F26A21;
+  --orange-hover: #D4551A;
+  --orange-subtle: rgba(242, 106, 33, 0.08);
+  --green: #1E7A3C;
+  --green-light: #2FA95B;
+  --green-subtle: rgba(30, 122, 60, 0.08);
+  --blue-sky: #E8631C;
+  --blue-navy: #1C1917;
+  
+  --bg-page: #FAF8F5;
+  --bg-surface: #FFFFFF;
+  --bg-subtle: #F3EFEA;
+  
+  --text-main: #1C1917;
+  --text-muted: #57534E;
+  --text-light: #A8A29E;
+  
+  --border-light: rgba(231, 229, 228, 0.85);
+  --border-focus: rgba(242, 106, 33, 0.4);
+  
+  --ease-spring: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-smooth: cubic-bezier(0.32, 0.72, 0, 1);
+  --dur-fast: 220ms;
+  --dur-base: 360ms;
+  
+  --shadow-bezel: 0 16px 36px -12px rgba(28, 25, 23, 0.08), 0 0 0 1px rgba(255, 255, 255, 0.8);
+  --shadow-card: 0 10px 30px -10px rgba(28, 25, 23, 0.06);
+  --shadow-hover: 0 20px 40px -10px rgba(242, 106, 33, 0.16);
+}
+
+/* ============================================================
+   FLASH BAR UNIFORME
+   ============================================================ */
+.flash-bar {
+  background: #18181B;
+  color: white;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  position: relative;
+  z-index: 1002;
+  border-bottom: 2px solid #EF4444;
+}
+.flash-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #DC2626;
+  color: white;
+  padding: 0 24px;
+  height: 100%;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  flex-shrink: 0;
+  z-index: 10;
+  box-shadow: 4px 0 12px rgba(0,0,0,0.3);
+}
+.flash-pulse {
+  width: 7px; height: 7px;
+  background: white;
+  border-radius: 50%;
+  animation: flashPulse 1.4s infinite;
+}
+@keyframes flashPulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.3; transform: scale(0.7); }
+}
+.flash-track {
+  display: flex;
+  align-items: center;
+  gap: 64px;
+  white-space: nowrap;
+  animation: flashMarquee 48s linear infinite;
+  flex: 1;
+  padding-left: 16px;
+  font-size: 14px;
+  color: #E7E5E4;
+}
+.flash-track:hover { animation-play-state: paused; }
+@keyframes flashMarquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* ============================================================
+   MAIN HEADER UNIFORME (SANS BOUTON VIGICLIM, SANS ICONES AUTRES)
+   ============================================================ */
+.main-header {
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  border-bottom: 1px solid var(--border-light);
+  box-shadow: 0 4px 20px -8px rgba(28, 25, 23, 0.05);
+}
+.header-inner {
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.header-logo-img {
+  height: 48px;
+  width: auto;
+  display: block;
+  transition: transform var(--dur-fast) var(--ease-spring);
+}
+.header-logo-img:hover {
+  transform: scale(1.02);
+}
+
+.main-nav {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+.nav-link {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-main);
+  padding: 8px 16px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  transition: all var(--dur-fast) var(--ease-spring);
+}
+.nav-link:hover, .nav-link.active {
+  color: var(--orange-text);
+  background: var(--orange-subtle);
+}
+.nav-link .chev {
+  font-size: 12px;
+  opacity: 0.6;
+  transition: transform var(--dur-fast) var(--ease-spring);
+}
+.nav-item-dropdown:hover .chev {
+  transform: rotate(180deg);
+}
+
+.nav-item-dropdown {
+  position: relative;
+}
+.nav-item-dropdown:hover .dropdown-panel {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+.dropdown-panel {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 260px;
+  background: white;
+  border-radius: 12px;
+  padding: 8px;
+  border: 1px solid var(--border-light);
+  box-shadow: 0 18px 40px -10px rgba(0,0,0,0.12);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(12px);
+  transition: all var(--dur-base) var(--ease-spring);
+  z-index: 1010;
+}
+.dropdown-panel a {
+  display: block;
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-main);
+  border-radius: 8px;
+  transition: all var(--dur-fast) var(--ease-spring);
+}
+.dropdown-panel a:hover, .dropdown-panel a.active-item {
+  background: var(--orange-subtle);
+  color: var(--orange-text);
+  transform: translateX(4px);
+  font-weight: 600;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.burger-btn {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 32px;
+  height: 22px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+.burger-btn span {
+  display: block;
+  height: 3px;
+  width: 100%;
+  background: var(--blue-navy);
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+/* ============================================================
+   MOBILE DRAWER
+   ============================================================ */
+.mobile-drawer {
+  position: fixed;
+  top: 0;
+  right: -100%;
+  width: 320px;
+  height: 100vh;
+  background: white;
+  box-shadow: -10px 0 30px rgba(0,0,0,0.15);
+  z-index: 2000;
+  display: flex;
+  flex-direction: column;
+  transition: right 0.35s var(--ease-spring);
+  padding: 24px;
+  overflow-y: auto;
+}
+.mobile-drawer.open {
+  right: 0;
+}
+.drawer-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border-light);
+}
+.drawer-close {
+  background: var(--bg-subtle);
+  border: none;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  font-size: 16px;
+  color: var(--text-main);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.drawer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.drawer-links a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-main);
+  background: var(--bg-subtle);
+  transition: all var(--dur-fast) var(--ease-spring);
+}
+.drawer-links a.active, .drawer-links a:hover {
+  background: var(--orange-subtle);
+  color: var(--orange-text);
+}
+
+/* ============================================================
+   FOOTER UNIFORME
+   ============================================================ */
+.footer {
+  background: #18181B;
+  color: var(--text-subtle);
+  padding: 64px 0 24px;
+  font-size: 14px;
+  border-top: 3px solid var(--action);
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: 40px;
+  margin-bottom: 48px;
+}
+.footer-col-title {
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  position: relative;
+  padding-bottom: 8px;
+}
+.footer-col-title::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 30px;
+  height: 2px;
+  background: var(--action);
+}
+.footer-links {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 0;
+  margin: 0;
+}
+.footer-links a {
+  color: var(--text-subtle);
+  transition: all var(--dur-fast) var(--ease-spring);
+  display: inline-block;
+}
+.footer-links a:hover {
+  color: var(--orange-text);
+  transform: translateX(4px);
+}
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 24px;
+  border-top: 1px solid rgba(255,255,255,0.08);
+  font-size: 14px;
+  flex-wrap: wrap;
+  gap: 16px;
+  color: #57534E;
+}
+.footer-bottom a {
+  color: var(--text-subtle);
+  transition: color var(--dur-fast);
+}
+.footer-bottom a:hover {
+  color: var(--orange-text);
+}
+
+@media (max-width: 991px) {
+  .main-nav { display: none; }
+  .burger-btn { display: flex; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 640px) {
+  .footer-grid { grid-template-columns: 1fr; }
+}
+
+
+/* ============================================================
+   STYLES COMMUNS PAGES INTERNES & ARTICLES — SODEXAM
+   ============================================================ */
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  color: var(--text-main);
+  background: var(--bg-page);
+  line-height: 1.65;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+a { text-decoration: none; color: inherit; transition: all var(--dur-fast) var(--ease-spring); }
+img { max-width: 100%; display: block; }
+.container { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+
+.page-hero-banner {
+  background: linear-gradient(#18181B, #18181B);
+  color: white;
+  padding: 48px 0 48px;
+  position: relative;
+  overflow: hidden;
+  border-bottom: 3px solid var(--action);
+}
+.page-hero-banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(transparent, transparent),
+              linear-gradient(transparent, transparent);
+  pointer-events: none;
+}
+.breadcrumb-nav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 14px;
+  color: var(--text-subtle);
+  margin-bottom: 16px;
+  position: relative;
+  z-index: 2;
+}
+.breadcrumb-nav a:hover { color: var(--orange-text); }
+.breadcrumb-sep { font-size: 12px; opacity: 0.6; }
+.hero-tag-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 12px;
+  border-radius: 9999px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  background: rgba(242, 106, 33, 0.22);
+  border: 1px solid rgba(242, 106, 33, 0.45);
+  color: #FDBA74;
+  margin-bottom: 12px;
+  position: relative;
+  z-index: 2;
+}
+.page-hero-title {
+  font-size: clamp(30px, 3.2vw, 48px);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.6px;
+  color: white;
+  max-width: 920px;
+  margin-bottom: 16px;
+  position: relative;
+  z-index: 2;
+}
+.page-hero-sub {
+  font-size: 16px;
+  color: #D6D3D1;
+  max-width: 760px;
+  line-height: 1.6;
+  position: relative;
+  z-index: 2;
+}
+
+/* Layout Article Détail */
+.article-layout-grid {
+  display: grid;
+  grid-template-columns: 1fr 360px;
+  gap: 40px;
+  padding: 48px 0 64px;
+  align-items: start;
+}
+.article-main-card {
+  background: white;
+  border-radius: 24px;
+  border: 1px solid var(--border-light);
+  box-shadow: var(--shadow-bezel);
+  overflow: hidden;
+}
+.article-cover-hero {
+  width: 100%;
+  max-height: 480px;
+  object-fit: cover;
+  border-bottom: 1px solid var(--border-light);
+}
+.article-body-pad {
+  padding: 40px 40px;
+}
+.article-meta-bar {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding-bottom: 24px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid var(--border-light);
+  font-size: 14px;
+  color: var(--text-muted);
+}
+.article-meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+}
+.article-lead-p {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--blue-navy);
+  line-height: 1.65;
+  margin-bottom: 24px;
+  padding-left: 16px;
+  border-left: 4px solid var(--action);
+}
+.article-section-h2 {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--blue-navy);
+  margin: 32px 0 12px;
+  line-height: 1.3;
+}
+.article-paragraph {
+  font-size: 16px;
+  color: #44403C;
+  line-height: 1.8;
+  margin-bottom: 16px;
+}
+.article-quote-box {
+  margin: 32px 0;
+  padding: 24px 32px;
+  background: linear-gradient(#1C1917, #1C1917);
+  color: white;
+  border-radius: 16px;
+  border: 1px solid var(--action);
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  font-style: normal;
+  font-size: 18px;
+  line-height: 1.6;
+}
+.article-keypoints-box {
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-light);
+  border-radius: 16px;
+  padding: 24px 24px;
+  margin-top: 32px;
+}
+.article-keypoints-box h3 {
+  font-size: 16px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--orange-text);
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.article-keypoints-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.article-keypoints-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-main);
+}
+.article-keypoints-list li i {
+  color: var(--green);
+  margin-top: 4px;
+}
+.article-prev-next {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border-light);
+}
+.prev-next-card {
+  padding: 16px 16px;
+  border-radius: 12px;
+  border: 1px solid var(--border-light);
+  background: var(--bg-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.prev-next-card:hover {
+  border-color: var(--action);
+  background: var(--orange-subtle);
+  transform: translateY(-2px);
+}
+.prev-next-label {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--orange-text);
+}
+.prev-next-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--blue-navy);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Sidebar */
+.sidebar-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  position: sticky;
+  top: 104px;
+}
+.sidebar-widget {
+  background: white;
+  border-radius: 16px;
+  border: 1px solid var(--border-light);
+  padding: 24px;
+  box-shadow: var(--shadow-card);
+}
+.sidebar-widget-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--blue-navy);
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--orange-subtle);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.recent-art-item {
+  display: grid;
+  grid-template-columns: 72px 1fr;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border-light);
+  align-items: center;
+}
+.recent-art-item:last-child { border-bottom: none; padding-bottom: 0; }
+.recent-art-thumb {
+  width: 72px;
+  height: 56px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+.recent-art-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--blue-navy);
+  line-height: 1.35;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.recent-art-item:hover .recent-art-title { color: var(--orange-text); }
+.recent-art-date {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+/* Cartes et grilles pages institutionnelles */
+.section-pad { padding: 64px 0; }
+.section-pad-alt { padding: 64px 0; background: var(--bg-subtle); }
+.grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.info-card {
+  background: white;
+  border: 1px solid var(--border-light);
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: var(--shadow-card);
+  transition: all var(--dur-base) var(--ease-spring);
+}
+.info-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-hover);
+  border-color: rgba(242, 106, 33, 0.35);
+}
+.info-card-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  margin-bottom: 16px;
+}
+.info-card h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--blue-navy);
+  margin-bottom: 8px;
+}
+.info-card p {
+  font-size: 14px;
+  color: var(--text-muted);
+  line-height: 1.65;
+}
+.btn-primary-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: linear-gradient(var(--action), var(--action));
+  color: white !important;
+  padding: 12px 24px;
+  border-radius: 9999px;
+  font-size: 14px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(242, 106, 33, 0.28);
+}
+.btn-primary-pill:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 26px rgba(242, 106, 33, 0.38);
+}
+
+@media (max-width: 991px) {
+  .article-layout-grid { grid-template-columns: 1fr; }
+  .sidebar-stack { position: static; }
+  .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+  .article-body-pad { padding: 24px 16px; }
+  .article-prev-next { grid-template-columns: 1fr; }
+}
+
+
+/* === PROPORTIONAL LOGO & CLEAN UNIFORM HEADER (/minimalist-ui) === */
+.header-inner {
+  height: 68px !important;
+  gap: 16px !important;
+}
+.header-logo-img {
+  height: 30px !important;
+  max-width: 164px !important;
+  width: auto !important;
+  object-fit: contain !important;
+  display: block !important;
+  transition: transform var(--dur-fast) var(--ease-spring);
+}
+.logo-wrap {
+  display: inline-flex !important;
+  align-items: center !important;
+}
+.main-nav {
+  display: flex !important;
+  align-items: center !important;
+  gap: 4px !important;
+}
+.nav-link {
+  font-size: 14px !important;
+  font-weight: 700 !important;
+  padding: 8px 12px !important;
+  border-radius: 8px !important;
+  color: #1C1917 !important;
+  letter-spacing: -0.01em !important;
+}
+.nav-link.active, .nav-link:hover {
+  color: var(--orange-text) !important;
+}
+@media (max-width: 768px) {
+  .header-inner { height: 60px !important; }
+  .header-logo-img { height: 26px !important; max-width: 140px !important; }
+}
+
+
+/* ============================================================
+   ARTICLE DISPLAY ENHANCEMENTS — /minimalist-ui
+   ============================================================ */
+#readingProgressBar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 0%;
+  background: var(--action);
+  z-index: 99999;
+  pointer-events: none;
+  transition: width 80ms linear;
+}
+
+.article-actions-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  background: #FAF8F5;
+  border: 1px solid var(--border-light);
+  border-radius: 12px;
+  margin-bottom: 24px;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.action-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.action-group-label {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.action-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  border: 1px solid var(--border-light);
+  background: white;
+  color: var(--text-main);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 180ms cubic-bezier(0.16, 1, 0.3, 1);
+  text-decoration: none;
+}
+.action-btn:hover {
+  border-color: var(--action);
+  color: var(--orange-text);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(242, 106, 33, 0.12);
+}
+.action-btn:active {
+  transform: scale(0.96);
+}
+.action-btn.font-btn {
+  width: auto;
+  padding: 0 8px;
+  font-size: 12px;
+}
+
+/* Quote Box Minimalist Warm */
+.article-quote-box {
+  margin: 32px 0;
+  padding: 24px 24px;
+  background: #FAF8F5 !important;
+  color: #1C1917 !important;
+  border-radius: 12px !important;
+  border: 1px solid var(--action) !important;
+  border-top: 1px solid rgba(0,0,0,0.05) !important;
+  border-right: 1px solid rgba(0,0,0,0.05) !important;
+  border-bottom: 1px solid rgba(0,0,0,0.05) !important;
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  font-style: normal;
+  font-size: 18px;
+  line-height: 1.65;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.02);
+}
+
+/* Section Articles Connexes */
+.article-related-section {
+  margin-top: 40px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border-light);
+}
+.related-section-header {
+  margin-bottom: 16px;
+}
+.related-tag-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: var(--orange-text);
+  background: rgba(242, 106, 33, 0.08);
+  padding: 4px 8px;
+  border-radius: 6px;
+  margin-bottom: 4px;
+}
+.related-section-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1C1917;
+  letter-spacing: -0.3px;
+}
+.related-cards-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+.related-card {
+  display: flex;
+  gap: 12px;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid var(--border-light);
+  background: white;
+  transition: all 200ms cubic-bezier(0.16, 1, 0.3, 1);
+  text-decoration: none;
+  align-items: center;
+}
+.related-card:hover {
+  border-color: var(--action);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+}
+.related-card-img {
+  width: 76px;
+  height: 76px;
+  border-radius: 8px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+.related-card-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+.related-card-date {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+.related-card-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: #1C1917;
+  line-height: 1.35;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Toast Sonner Notification */
+.sonner-toast {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 100000;
+  background: #18181B;
+  color: white;
+  padding: 12px 16px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 16px 36px rgba(0,0,0,0.22);
+  border: 1px solid rgba(255,255,255,0.08);
+  transform: translateY(80px);
+  opacity: 0;
+  pointer-events: none;
+  transition: transform 260ms cubic-bezier(0.16, 1, 0.3, 1), opacity 200ms ease;
+}
+.sonner-toast.show {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+@media (max-width: 640px) {
+  .related-cards-grid { grid-template-columns: 1fr; }
+  .article-actions-bar { flex-direction: column; align-items: flex-start; }
+}
+
+@media print {
+  .flash-bar, .header, .mobile-drawer, .sidebar-stack, .article-actions-bar,
+  .article-related-section, .article-prev-next, .footer, #readingProgressBar, .sonner-toast {
+    display: none !important;
+  }
+  body, .article-main-card {
+    background: white !important;
+    color: black !important;
+    box-shadow: none !important;
+    border: none !important;
+  }
+  .article-layout-grid {
+    display: block !important;
+    padding: 0 !important;
+  }
+  .page-hero-banner {
+    background: white !important;
+    color: black !important;
+    border-bottom: 2px solid #18181B !important;
+    padding: 16px 0 !important;
+  }
+  .page-hero-title {
+    color: black !important;
+    font-size: 22pt !important;
+  }
+  .breadcrumb-nav { display: none !important; }
+}
+
+
+/* ============================================================
+   REACT & WEB BEST PRACTICES : RENDERING & CORE WEB VITALS
+   ============================================================ */
+@supports (content-visibility: auto) {
+  .grands-dossiers, .actualites, #aeroports-explorer, .actu-grid,
+  .article-related-section, .article-prev-next, .footer, .sidebar-stack {
+    content-visibility: auto;
+    contain-intrinsic-size: 0 450px;
+  }
+}
+
+img {
+  content-visibility: auto;
+}
+
+.actu-img, .article-cover-hero, .dossier-card-img {
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+</style>
+<link rel="stylesheet" href="assets/uniform-site.css">
+<script src="assets/demo-store.js"></script>
+</head>
+<body>
+<div id="readingProgressBar"></div>
+<!-- Top Bar Alertes Flash Uniforme -->
+<div class="flash-bar">
+  <div class="flash-label">
+    <span class="flash-pulse"></span>
+    SODEXAM FLASH
+  </div>
+  <div class="flash-track">
+    <span>Monsieur Abdul Adam SYLLA officiellement confirmé Directeur Général de la SODEXAM par le Conseil d'Administration</span>
+    <span>Inauguration du nouveau siège « Général Abdoulaye Coulibaly » : 28 ans d'excellence aéroportuaire et météorologique</span>
+    <span>Avis météorologique national — Suivez les bulletins météo quotidiens et la vigilance VIGICLIM</span>
+    <span>Modernisation des plates-formes aéroportuaires régionales : focus sur San Pedro, Bouaké, Korhogo et Kong</span>
+    <span>Programme de bourses Dominique Ouattara : la SODEXAM accompagne 20 nouvelles bachelières vers l'aviation civile</span>
+  </div>
+</div>
+
+<!-- Header Principal Uniforme -->
+<header class="main-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo-wrap" title="SODEXAM — Retour à l'accueil">
+      <img src="images/logo-sodexam.webp" alt="SODEXAM Logo Officiel" class="header-logo-img">
+    </a>
+
+    <nav class="main-nav" aria-label="Navigation principale">
+      <a href="index.html" class="nav-link">
+        <i class="ph-bold ph-house" style="font-size:12px;"></i> Accueil
+      </a>
+
+      <div class="nav-item-dropdown">
+        <a href="presentation.html" class="nav-link">
+          Qui sommes-nous <span class="chev"><i class="ph-bold ph-caret-down"></i></span>
+        </a>
+        <div class="dropdown-panel">
+          <a href="presentation.html">Présentation de la SODEXAM</a>
+          <a href="video-presentation.html"><i class="ph-bold ph-play" style="font-size:12px; color:var(--orange-text);"></i> Vidéo Officielle (30s)</a>
+          <a href="mot-du-dg.html">Mot du Directeur Général</a>
+          <a href="gouvernance.html">Conseil d'Administration</a>
+          <a href="comite-direction.html">Comité de Direction</a>
+        </div>
+      </div>
+
+      <a href="navigation-aeroports.html" class="nav-link">
+        Aéroports
+      </a>
+
+      <div class="nav-item-dropdown">
+        <a href="meteo.html" class="nav-link">
+          Météorologie <span class="chev"><i class="ph-bold ph-caret-down"></i></span>
+        </a>
+        <div class="dropdown-panel">
+          <a href="meteo.html">Météo (Prévisions &amp; Vigilance)</a>
+          <a href="nos-stations.html">Nos stations</a>
+          <a href="documentation.html">Notre documentation</a>
+        </div>
+      </div>
+
+      <div class="nav-item-dropdown">
+        <a href="presentation-cerma.html" class="nav-link">
+          Médecine <span class="chev"><i class="ph-bold ph-caret-down"></i></span>
+        </a>
+        <div class="dropdown-panel">
+          <a href="presentation-cerma.html">Présentation du CERMA</a>
+          <a href="prestations-cerma.html">Nos prestations</a>
+        </div>
+      </div>
+
+      <div class="nav-item-dropdown">
+        <a href="actualites.html" class="nav-link active">
+          Actualités <span class="chev"><i class="ph-bold ph-caret-down"></i></span>
+        </a>
+        <div class="dropdown-panel">
+          <a href="actualites.html" class="active-item">Toutes les actualités (15)</a>
+          <a href="magazine-aerien.html">Magazine L'Aérien (Presse &amp; Vidéo)</a>
+        </div>
+      </div>
+
+      <a href="contact.html" class="nav-link">
+        Contact
+      </a>
+    </nav>
+
+    <div class="header-actions">
+      <button type="button" class="burger-btn" id="burgerToggle" aria-label="Ouvrir le menu mobile" aria-controls="mobileDrawer" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile Drawer Backdrop & Menu Uniforme -->
+<div class="mobile-drawer-backdrop" id="mobileDrawerBackdrop"></div>
+<aside class="mobile-drawer" id="mobileDrawer" aria-label="Menu mobile" aria-hidden="true">
+  <div class="drawer-header">
+    <a href="index.html" title="SODEXAM"><img src="images/logo-sodexam.webp" alt="SODEXAM" class="header-logo-img"></a>
+    <button type="button" class="drawer-close" id="drawerClose" aria-label="Fermer le menu"><i class="ph-bold ph-x"></i></button>
+  </div>
+  <nav class="drawer-links" aria-label="Navigation mobile">
+    <a href="index.html"><i class="ph-bold ph-house"></i> Accueil</a>
+
+    <div class="drawer-section-label">Qui sommes-nous</div>
+    <a href="presentation.html" class="sub-link"><i class="ph-bold ph-buildings"></i> Présentation de la SODEXAM</a>
+    <a href="video-presentation.html" class="sub-link"><i class="ph-bold ph-play"></i> Vidéo Officielle (30s)</a>
+    <a href="mot-du-dg.html" class="sub-link"><i class="ph-bold ph-user"></i> Mot du Directeur Général</a>
+    <a href="gouvernance.html" class="sub-link"><i class="ph-bold ph-users-three"></i> Conseil d'Administration</a>
+    <a href="comite-direction.html" class="sub-link"><i class="ph-bold ph-tree-structure"></i> Comité de Direction</a>
+
+    <div class="drawer-section-label">Aviation &amp; Navigation</div>
+    <a href="navigation-aeroports.html"><i class="ph-bold ph-airplane-takeoff"></i> Aéroports de Côte d'Ivoire</a>
+
+    <div class="drawer-section-label">Météorologie</div>
+    <a href="meteo.html" class="sub-link"><i class="ph-bold ph-cloud-rain"></i> Météo (Prévisions &amp; Vigilance)</a>
+    <a href="nos-stations.html" class="sub-link"><i class="ph-bold ph-broadcast"></i> Nos stations</a>
+    <a href="documentation.html" class="sub-link"><i class="ph-bold ph-book"></i> Notre documentation</a>
+
+    <div class="drawer-section-label">Médecine (CERMA)</div>
+    <a href="presentation-cerma.html" class="sub-link"><i class="ph-bold ph-heartbeat"></i> Présentation du CERMA</a>
+    <a href="prestations-cerma.html" class="sub-link"><i class="ph-bold ph-stethoscope"></i> Nos prestations</a>
+
+    <div class="drawer-section-label">Actualités &amp; Médias</div>
+    <a href="actualites.html" class="sub-link active"><i class="ph-bold ph-newspaper"></i> Toutes les actualités (15)</a>
+    <a href="magazine-aerien.html" class="sub-link"><i class="ph-bold ph-video-camera"></i> Magazine L'Aérien (Presse &amp; Vidéo)</a>
+
+    <a href="contact.html"><i class="ph-bold ph-envelope-simple"></i> Contact</a>
+  </nav>
+</aside>
+
+
+
+
+
+<!-- BANNIÈRE HERO ARTICLE -->
+<section class="page-hero-banner">
+  <div class="container">
+    <nav class="breadcrumb-nav" aria-label="Fil d'Ariane">
+      <a href="Maquette_site_internet.html"><i class="ph-bold ph-house"></i> Accueil</a>
+      <span class="breadcrumb-sep"><i class="ph-bold ph-caret-right"></i></span>
+      <a href="actualites.html">Actualités</a>
+      <span class="breadcrumb-sep"><i class="ph-bold ph-caret-right"></i></span>
+      <span style="color:#FDBA74;"><span id="demoArticleCrumb">Actualités</span></span>
+    </nav>
+    <div class="hero-tag-pill" style="background: #1E7A3C33; border-color: #1E7A3C; color: #FFFFFF;">
+      <i class="ph-bold ph-newspaper"></i> <span id="demoArticleTag">Actualités</span>
+    </div>
+    <h1 class="page-hero-title" id="demoArticleTitle">Chargement de l'article…</h1>
+    <p class="page-hero-sub" id="demoArticleSub"></p>
+  </div>
+</section>
+
+<!-- CONTENU PRINCIPAL DE L'ARTICLE -->
+<main class="container">
+  <div class="article-layout-grid">
+    <article class="article-main-card">
+      <img src="images/siege-sodexam-batiment.webp" alt="" class="article-cover-hero" id="demoArticleCover" decoding="async">
+      
+      <div class="article-body-pad">
+        <div class="article-meta-bar">
+          <span class="article-meta-item"><i class="ph-bold ph-calendar-dots" style="color:var(--orange-text);"></i> <span id="demoArticleDate"></span></span>
+          <span class="article-meta-item"><i class="ph-bold ph-shield-check" style="color:var(--green);"></i> Publication Officielle Validée</span>
+          <span class="article-meta-item"><i class="ph-bold ph-clock" style="color:var(--blue-sky);"></i> <span id="demoArticleRead"></span></span>
+        </div>
+        <!-- Barre d'outils de lecture & de partage (Minimalist UI) -->
+        <div class="article-actions-bar">
+          <div class="action-group">
+            <span class="action-group-label"><i class="ph-bold ph-text-aa"></i> Taille :</span>
+            <button type="button" class="action-btn font-btn" onclick="adjustFontSize(-1)" title="Réduire la police" aria-label="Réduire la police">A-</button>
+            <button type="button" class="action-btn font-btn" onclick="adjustFontSize(1)" title="Agrandir la police" aria-label="Agrandir la police">A+</button>
+          </div>
+          <div class="action-group">
+            <span class="action-group-label"><i class="ph-bold ph-share-network"></i> Partager :</span>
+            <button type="button" class="action-btn" onclick="shareWhatsApp()" title="Partager sur WhatsApp" aria-label="WhatsApp">
+              <i class="ph-bold ph-whatsapp-logo" style="color:#25D366;"></i>
+            </button>
+            <button type="button" class="action-btn" onclick="shareTwitter()" title="Partager sur X (Twitter)" aria-label="X">
+              <i class="ph-bold ph-x-logo"></i>
+            </button>
+            <button type="button" class="action-btn" onclick="shareLinkedIn()" title="Partager sur LinkedIn" aria-label="LinkedIn">
+              <i class="ph-bold ph-linkedin-logo" style="color:#0A66C2;"></i>
+            </button>
+            <button type="button" class="action-btn" onclick="copyArticleLink()" title="Copier le lien de l'article" aria-label="Copier le lien">
+              <i class="ph-bold ph-link"></i>
+            </button>
+            <button type="button" class="action-btn" onclick="window.print()" title="Imprimer l'article" aria-label="Imprimer">
+              <i class="ph-bold ph-printer"></i>
+            </button>
+          </div>
+        </div>
+
+
+        <div id="demoArticleRoot"></div>
+
+        <!-- Navigation Article Précédent / Suivant -->
+        
+        <!-- Articles Connexes / Recommandés (Minimalist Bento) -->
+        <div class="article-related-section">
+          <div class="related-section-header">
+            <span class="related-tag-pill"><i class="ph-bold ph-stack"></i> Même Thématique</span>
+            <h3 class="related-section-title">Articles recommandés</h3>
+          </div>
+          <div class="related-cards-grid">
+            <a href="article-6.html" class="related-card">
+              <img src="https://sodexam.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-08-31-at-14.12.43-1.jpeg" alt="Aéroport de Kong, une piste de 1 900 mètres qui ouvre de nouvelles perspectives pour le nord ivoirien." class="related-card-img" onerror="this.src='https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=400'" loading="lazy" decoding="async">
+              <div class="related-card-info">
+                <span class="related-card-date"><i class="ph-bold ph-calendar-dots"></i> 1 septembre 2026</span>
+                <span class="related-card-title">Aéroport de Kong, une piste de 1 900 mètres qui ouvre de nouvelles perspectives pour le nord ivoirien.</span>
+              </div>
+            </a>
+            <a href="article-14.html" class="related-card">
+              <img src="https://sodexam.com/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-06-at-07.48.06-1.jpeg" alt="La SODEXAM renforce les moyens opérationnels des aéroports domestiques" class="related-card-img" onerror="this.src='https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=400'" loading="lazy" decoding="async">
+              <div class="related-card-info">
+                <span class="related-card-date"><i class="ph-bold ph-calendar-dots"></i> 10 août 2026</span>
+                <span class="related-card-title">La SODEXAM renforce les moyens opérationnels des aéroports domestiques</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <div class="article-prev-next">
+          <a href="article-15.html" class="prev-next-card">
+            <span class="prev-next-label"><i class="ph-bold ph-arrow-left"></i> Article précédent</span>
+            <span class="prev-next-title">Coopération, la SODEXAM signe un mémorandum d’entente avec China Meteorological Administration (CMA)</span>
+          </a>
+          <a href="article-2.html" class="prev-next-card" style="text-align:right;">
+            <span class="prev-next-label">Article suivant <i class="ph-bold ph-arrow-right"></i></span>
+            <span class="prev-next-title">Excellent mois d’octobre, synonyme d’espoir, d’engagement et de solidarité collective.</span>
+          </a>
+        </div>
+      </div>
+    </article>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar-stack">
+      <div class="sidebar-widget">
+        <div class="sidebar-widget-title"><i class="ph-bold ph-lightning" style="color:var(--orange-text);"></i> Dernières Actualités</div>
+        
+            <a href="article-2.html" class="recent-art-item">
+              <img src="https://sodexam.com/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-01-at-00.58.07.jpeg" alt="Excellent mois d’octobre, synonyme d’espoir, d’engagement et de solidarité collective." class="recent-art-thumb" onerror="this.src='https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=400'" loading="lazy" decoding="async">
+              <div>
+                <div class="recent-art-title">Excellent mois d’octobre, synonyme d’espoir, d’engagement et de solidarité collective.</div>
+                <div class="recent-art-date"><i class="ph-bold ph-calendar-blank"></i> 1 octobre 2026</div>
+              </div>
+            </a>
+            <a href="article-3.html" class="recent-art-item">
+              <img src="https://sodexam.com/wp-content/uploads/2026/09/IMG_3630.png" alt="Monsieur Abdul Adam SYLLA confirmé Directeur Général de la SODEXAM par le Conseil d&#x27;Administration" class="recent-art-thumb" onerror="this.src='https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=400'" loading="lazy" decoding="async">
+              <div>
+                <div class="recent-art-title">Monsieur Abdul Adam SYLLA confirmé Directeur Général de la SODEXAM par le Conseil d&#x27;Administration</div>
+                <div class="recent-art-date"><i class="ph-bold ph-calendar-blank"></i> 15 septembre 2026</div>
+              </div>
+            </a>
+            <a href="article-4.html" class="recent-art-item">
+              <img src="https://sodexam.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-11-at-14.47.09.jpeg" alt="Bourse d’excellence Dominique Ouattara/ la SODEXAM accompagne 20 nouvelles bachelières vers les métiers de l’aviation civile" class="recent-art-thumb" onerror="this.src='https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=400'" loading="lazy" decoding="async">
+              <div>
+                <div class="recent-art-title">Bourse d’excellence Dominique Ouattara/ la SODEXAM accompagne 20 nouvelles bachelières vers les métiers de l’aviation civile</div>
+                <div class="recent-art-date"><i class="ph-bold ph-calendar-blank"></i> 13 septembre 2026</div>
+              </div>
+            </a>
+            <a href="article-5.html" class="recent-art-item">
+              <img src="https://sodexam.com/wp-content/uploads/2026/09/Capture-decran-2026-09-07-145408.png" alt="L’AÉRIEN N84" class="recent-art-thumb" onerror="this.src='https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=400'" loading="lazy" decoding="async">
+              <div>
+                <div class="recent-art-title">L’AÉRIEN N84</div>
+                <div class="recent-art-date"><i class="ph-bold ph-calendar-blank"></i> 7 septembre 2026</div>
+              </div>
+            </a>
+        <div style="margin-top:16px;">
+          <a href="actualites.html" style="display:block; text-align:center; padding:8px; border-radius:8px; background:var(--bg-subtle); font-weight:700; font-size:14px; color:var(--blue-navy);">
+            Voir les 15 actualités →
+          </a>
+        </div>
+      </div>
+
+      <div class="sidebar-widget" style="background: linear-gradient(#1C1917, #1C1917); color:white; border:none;">
+        <span style="font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:1.2px; color:#FDBA74; background:rgba(242,106,33,0.2); padding:2px 8px; border-radius:9999px;">Kiosque SODEXAM</span>
+        <h3 style="font-size:18px; font-weight:700; margin:8px 0 8px;">Magazine L'Aérien N°84</h3>
+        <p style="font-size:14px; color:#D6D3D1; margin-bottom:16px;">Téléchargez gratuitement la revue bimestrielle officielle de la SODEXAM.</p>
+        <a href="magazine-aerien.html" class="btn-primary-pill" style="width:100%; justify-content:center;">
+          <span>Consulter le magazine</span> <i class="ph-bold ph-book-open"></i>
+        </a>
+      </div>
+
+      <div class="sidebar-widget">
+        <div class="sidebar-widget-title"><i class="ph-bold ph-compass" style="color:var(--green);"></i> Nos Pôles Métier</div>
+        <div style="display:flex; flex-direction:column; gap:8px; font-size:14px; font-weight:600;">
+          <a href="meteorologie.html" style="padding:8px 12px; border-radius:8px; background:var(--bg-subtle); display:flex; justify-content:space-between; align-items:center;">
+            <span>Météorologie Nationale (DMN)</span> <i class="ph-bold ph-caret-right" style="font-size:12px; color:var(--orange-text);"></i>
+          </a>
+          <a href="navigation-aeroports.html" style="padding:8px 12px; border-radius:8px; background:var(--bg-subtle); display:flex; justify-content:space-between; align-items:center;">
+            <span>Navigation & Aéroports</span> <i class="ph-bold ph-caret-right" style="font-size:12px; color:var(--green);"></i>
+          </a>
+          <a href="cerma.html" style="padding:8px 12px; border-radius:8px; background:var(--bg-subtle); display:flex; justify-content:space-between; align-items:center;">
+            <span>Médecine Aéronautique (CERMA)</span> <i class="ph-bold ph-caret-right" style="font-size:12px; color:var(--blue-sky);"></i>
+          </a>
+        </div>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<!-- FOOTER UNIFORME SODEXAM -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div style="margin-bottom:16px;">
+          <a href="index.html" title="SODEXAM — Retour à l'accueil">
+            <img src="images/logo-sodexam.webp" alt="SODEXAM" style="height: 46px; width: auto; display: block; filter: brightness(0) invert(1);">
+          </a>
+        </div>
+        <p style="line-height:1.7; margin-bottom:16px; color:var(--text-subtle); font-size:14px;">
+          Société d'Exploitation et de Développement Aéroportuaire, Aéronautique et Météorologique de Côte d'Ivoire (Décret n°97-228 du 16 avril 1997). Établissement public garant de la sécurité aérienne et de la prévision météorologique nationale.
+        </p>
+        <div style="display:flex; gap:12px; font-size:16px;">
+          <a href="https://www.facebook.com/sodexam.ci" target="_blank" rel="noopener" style="width:36px; height:36px; border-radius:50%; background:rgba(255,255,255,0.08); display:flex; align-items:center; justify-content:center; color:#CBD5E1; transition:all 0.2s;" title="Facebook"><i class="ph-bold ph-facebook-logo"></i></a>
+          <a href="https://x.com/sodexam" target="_blank" rel="noopener" style="width:36px; height:36px; border-radius:50%; background:rgba(255,255,255,0.08); display:flex; align-items:center; justify-content:center; color:#CBD5E1; transition:all 0.2s;" title="X (Twitter)"><i class="ph-bold ph-x-logo"></i></a>
+          <a href="https://www.linkedin.com/company/sodexam" target="_blank" rel="noopener" style="width:36px; height:36px; border-radius:50%; background:rgba(255,255,255,0.08); display:flex; align-items:center; justify-content:center; color:#CBD5E1; transition:all 0.2s;" title="LinkedIn"><i class="ph-bold ph-linkedin-logo"></i></a>
+          <a href="https://www.youtube.com/@sodexamci7057" target="_blank" rel="noopener" style="width:36px; height:36px; border-radius:50%; background:rgba(255,255,255,0.08); display:flex; align-items:center; justify-content:center; color:#CBD5E1; transition:all 0.2s;" title="YouTube"><i class="ph-bold ph-youtube-logo"></i></a>
+        </div>
+      </div>
+
+      <div>
+        <div class="footer-col-title">Navigation Institutionnelle</div>
+        <ul class="footer-links">
+          <li><a href="index.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Accueil</a></li>
+          <li><a href="presentation.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Présentation &amp; Film SODEXAM</a></li>
+          <li><a href="video-presentation.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Vidéo Officielle (30s)</a></li>
+          <li><a href="mot-du-dg.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Mot du Directeur Général</a></li>
+          <li><a href="gouvernance.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Conseil d'Administration</a></li>
+          <li><a href="comite-direction.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Comité de Direction (CODIR)</a></li>
+          <li><a href="navigation-aeroports.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Aéroports de Côte d'Ivoire</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="footer-col-title">Météorologie &amp; Médecine</div>
+        <ul class="footer-links">
+          <li><a href="meteo.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Météo Prévisions &amp; Vigilance</a></li>
+          <li><a href="nos-stations.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Nos stations d'observation</a></li>
+          <li><a href="documentation.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Notre documentation officielle</a></li>
+          <li><a href="presentation-cerma.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Présentation du CERMA</a></li>
+          <li><a href="prestations-cerma.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Prestations médicales navigants</a></li>
+          <li><a href="documentation.html#iso9001"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Certification ISO 9001:2015</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="footer-col-title">Actualités &amp; Contacts</div>
+        <ul class="footer-links">
+          <li><a href="actualites.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Dernières Actualités</a></li>
+          <li><a href="magazine-aerien.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Magazine L'Aérien (Presse &amp; Vidéo)</a></li>
+          <li><a href="documentation.html#feux"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Bulletins Feux de Brousse</a></li>
+          <li><a href="documentation.html#decades"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Bulletins Décadaires Agrométéo</a></li>
+          <li><a href="contact.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Contact &amp; Service Presse</a></li>
+          <li><a href="contact.html#urgence"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Urgences Aéronautiques SSLIA</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div>&copy; 2026 SODEXAM — Tous droits réservés. République de Côte d'Ivoire.</div>
+      <div style="display:flex; gap:16px; flex-wrap:wrap;">
+        <a href="presentation.html">Mentions Légales</a>
+        <a href="admin/index.html" rel="nofollow">Espace administration</a>
+        <a href="documentation.html">Réglementation &amp; Qualité</a>
+        <a href="contact.html">Plan d'Accès</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+<script>
+// ============================================================
+// ARTICLE READING & SHARING CONTROLS (MINIMALIST UI)
+// ============================================================
+let progressTicking = false;
+function updateReadingProgress() {
+  const article = document.querySelector('.article-main-card');
+  const bar = document.getElementById('readingProgressBar');
+  if (!article || !bar) return;
+  const rect = article.getBoundingClientRect();
+  const totalHeight = article.offsetHeight - window.innerHeight;
+  if (totalHeight <= 0) {
+    bar.style.width = '0%';
+    return;
+  }
+  const currentProgress = -rect.top;
+  const progressPercent = Math.min(100, Math.max(0, (currentProgress / totalHeight) * 100));
+  bar.style.width = progressPercent + '%';
+}
+
+window.addEventListener('scroll', function() {
+  if (!progressTicking) {
+    window.requestAnimationFrame(function() {
+      updateReadingProgress();
+      progressTicking = false;
+    });
+    progressTicking = true;
+  }
+}, { passive: true });
+
+let currentFontSize = 15.5;
+function adjustFontSize(delta) {
+  currentFontSize = Math.min(19, Math.max(13.5, currentFontSize + delta));
+  const paras = document.querySelectorAll('.article-paragraph');
+  paras.forEach(p => p.style.fontSize = currentFontSize + 'px');
+  showSonnerToast('Taille du texte : ' + currentFontSize + 'px');
+}
+
+let toastTimeout;
+function showSonnerToast(msg) {
+  const toast = document.getElementById('sonnerToast');
+  const msgEl = document.getElementById('sonnerMsg');
+  if (!toast || !msgEl) return;
+  msgEl.textContent = msg;
+  toast.classList.add('show');
+  clearTimeout(toastTimeout);
+  toastTimeout = setTimeout(() => {
+    toast.classList.remove('show');
+  }, 3000);
+}
+
+function copyArticleLink() {
+  const url = window.location.href;
+  if (navigator.clipboard) {
+    navigator.clipboard.writeText(url).then(() => {
+      showSonnerToast('Lien copié dans le presse-papier !');
+    }).catch(() => {
+      showSonnerToast('Lien prêt à être partagé');
+    });
+  } else {
+    showSonnerToast('Lien copié !');
+  }
+}
+
+function shareWhatsApp() {
+  const url = encodeURIComponent(window.location.href);
+  const title = encodeURIComponent(document.title);
+  window.open('https://api.whatsapp.com/send?text=' + title + '%20' + url, '_blank');
+}
+function shareTwitter() {
+  const url = encodeURIComponent(window.location.href);
+  const title = encodeURIComponent(document.title);
+  window.open('https://twitter.com/intent/tweet?text=' + title + '&url=' + url, '_blank');
+}
+function shareLinkedIn() {
+  const url = encodeURIComponent(window.location.href);
+  window.open('https://www.linkedin.com/sharing/share-offsite/?url=' + url, '_blank');
+}
+
+</script>
+
+<div id="sonnerToast" class="sonner-toast" role="status" aria-live="polite">
+  <i class="ph-bold ph-check-circle" style="color:var(--green-text); font-size:16px;"></i>
+  <span id="sonnerMsg">Lien copié dans le presse-papier !</span>
+</div>
+
+<script src="assets/uniform-site.js"></script>
+</body>
+</html>

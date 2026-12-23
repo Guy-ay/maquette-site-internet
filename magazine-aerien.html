@@ -7,8 +7,8 @@
 <meta name="description" content="Revue officielle de l'aéronautique, du développement aéroportuaire et de la météorologie nationale en Côte d'Ivoire. Téléchargez gratuitement tous nos numéros.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/phosphor/style.css" />
 
 <style>
 
@@ -63,13 +63,13 @@
 .flash-label {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
   background: #DC2626;
   color: white;
-  padding: 0 22px;
+  padding: 0 24px;
   height: 100%;
-  font-size: 11px;
-  font-weight: 800;
+  font-size: 12px;
+  font-weight: 700;
   letter-spacing: 1.5px;
   text-transform: uppercase;
   flex-shrink: 0;
@@ -89,12 +89,12 @@
 .flash-track {
   display: flex;
   align-items: center;
-  gap: 60px;
+  gap: 64px;
   white-space: nowrap;
   animation: flashMarquee 48s linear infinite;
   flex: 1;
-  padding-left: 20px;
-  font-size: 13px;
+  padding-left: 16px;
+  font-size: 14px;
   color: #E7E5E4;
 }
 .flash-track:hover { animation-play-state: paused; }
@@ -135,25 +135,25 @@
 .main-nav {
   display: flex;
   align-items: center;
-  gap: 28px;
+  gap: 24px;
 }
 .nav-link {
-  font-size: 14.5px;
+  font-size: 14px;
   font-weight: 600;
   color: var(--text-main);
   padding: 8px 16px;
   border-radius: 8px;
   display: flex;
   align-items: center;
-  gap: 6px;
+  gap: 4px;
   transition: all var(--dur-fast) var(--ease-spring);
 }
 .nav-link:hover, .nav-link.active {
-  color: var(--orange);
+  color: var(--orange-text);
   background: var(--orange-subtle);
 }
 .nav-link .chev {
-  font-size: 10px;
+  font-size: 12px;
   opacity: 0.6;
   transition: transform var(--dur-fast) var(--ease-spring);
 }
@@ -175,8 +175,8 @@
   left: 0;
   min-width: 260px;
   background: white;
-  border-radius: 14px;
-  padding: 10px;
+  border-radius: 12px;
+  padding: 8px;
   border: 1px solid var(--border-light);
   box-shadow: 0 18px 40px -10px rgba(0,0,0,0.12);
   opacity: 0;
@@ -187,8 +187,8 @@
 }
 .dropdown-panel a {
   display: block;
-  padding: 10px 16px;
-  font-size: 13.5px;
+  padding: 8px 16px;
+  font-size: 14px;
   font-weight: 500;
   color: var(--text-main);
   border-radius: 8px;
@@ -196,7 +196,7 @@
 }
 .dropdown-panel a:hover, .dropdown-panel a.active-item {
   background: var(--orange-subtle);
-  color: var(--orange);
+  color: var(--orange-text);
   transform: translateX(4px);
   font-weight: 600;
 }
@@ -223,7 +223,7 @@
   height: 3px;
   width: 100%;
   background: var(--blue-navy);
-  border-radius: 3px;
+  border-radius: 2px;
   transition: all 0.3s ease;
 }
 
@@ -251,7 +251,7 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  margin-bottom: 28px;
+  margin-bottom: 24px;
   padding-bottom: 16px;
   border-bottom: 1px solid var(--border-light);
 }
@@ -271,15 +271,15 @@
 .drawer-links {
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 8px;
 }
 .drawer-links a {
   display: flex;
   align-items: center;
   gap: 12px;
   padding: 12px 16px;
-  border-radius: 10px;
-  font-size: 15px;
+  border-radius: 8px;
+  font-size: 16px;
   font-weight: 600;
   color: var(--text-main);
   background: var(--bg-subtle);
@@ -287,7 +287,7 @@
 }
 .drawer-links a.active, .drawer-links a:hover {
   background: var(--orange-subtle);
-  color: var(--orange);
+  color: var(--orange-text);
 }
 
 /* ============================================================
@@ -295,10 +295,10 @@
    ============================================================ */
 .footer {
   background: #18181B;
-  color: #A8A29E;
-  padding: 64px 0 28px;
+  color: var(--text-subtle);
+  padding: 64px 0 24px;
   font-size: 14px;
-  border-top: 3px solid var(--orange);
+  border-top: 3px solid var(--action);
 }
 .footer-grid {
   display: grid;
@@ -310,7 +310,7 @@
   color: white;
   font-size: 16px;
   font-weight: 700;
-  margin-bottom: 20px;
+  margin-bottom: 16px;
   position: relative;
   padding-bottom: 8px;
 }
@@ -321,42 +321,42 @@
   left: 0;
   width: 30px;
   height: 2px;
-  background: var(--orange);
+  background: var(--action);
 }
 .footer-links {
   list-style: none;
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 8px;
   padding: 0;
   margin: 0;
 }
 .footer-links a {
-  color: #A8A29E;
+  color: var(--text-subtle);
   transition: all var(--dur-fast) var(--ease-spring);
   display: inline-block;
 }
 .footer-links a:hover {
-  color: var(--orange);
+  color: var(--orange-text);
   transform: translateX(4px);
 }
 .footer-bottom {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding-top: 28px;
+  padding-top: 24px;
   border-top: 1px solid rgba(255,255,255,0.08);
-  font-size: 13px;
+  font-size: 14px;
   flex-wrap: wrap;
   gap: 16px;
   color: #57534E;
 }
 .footer-bottom a {
-  color: #A8A29E;
+  color: var(--text-subtle);
   transition: color var(--dur-fast);
 }
 .footer-bottom a:hover {
-  color: var(--orange);
+  color: var(--orange-text);
 }
 
 @media (max-width: 991px) {
@@ -372,7 +372,7 @@
 /* Styles inspirés de Sika Finance Magazine & Charte SODEXAM */
 :root {
   --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
-  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-serif: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
 }
 
 body {
@@ -391,19 +391,19 @@ body {
 
 /* Hero Banner */
 .mag-hero {
-  background: linear-gradient(135deg, #18181B 0%, #27201C 60%, #18181B 100%);
+  background: linear-gradient(#18181B, #18181B);
   color: white;
-  padding: 64px 0 56px;
+  padding: 64px 0 48px;
   position: relative;
   overflow: hidden;
-  border-bottom: 3px solid var(--orange);
+  border-bottom: 3px solid var(--action);
 }
 .mag-hero::after {
   content: "";
   position: absolute;
   inset: 0;
-  background: radial-gradient(circle at 80% 20%, rgba(242, 106, 33, 0.2) 0%, transparent 50%),
-              radial-gradient(circle at 20% 80%, rgba(30, 122, 60, 0.15) 0%, transparent 40%);
+  background: linear-gradient(transparent, transparent),
+              linear-gradient(transparent, transparent);
   pointer-events: none;
 }
 .mag-hero-content {
@@ -419,10 +419,10 @@ body {
   gap: 8px;
   background: rgba(255, 255, 255, 0.12);
   backdrop-filter: blur(8px);
-  padding: 6px 18px;
+  padding: 4px 16px;
   border-radius: 9999px;
-  font-size: 11px;
-  font-weight: 800;
+  font-size: 12px;
+  font-weight: 700;
   letter-spacing: 1.5px;
   text-transform: uppercase;
   color: #FDBA74;
@@ -430,8 +430,8 @@ body {
   margin-bottom: 16px;
 }
 .mag-hero h1 {
-  font-size: clamp(2.4rem, 4.2vw, 3.4rem);
-  font-weight: 800;
+  font-size: clamp(36px, 4.2vw, 60px);
+  font-weight: 700;
   letter-spacing: -1px;
   line-height: 1.15;
   margin-bottom: 16px;
@@ -446,7 +446,7 @@ body {
 
 /* Featured Magazine Box (Sika Finance style) */
 .mag-featured-wrap {
-  padding: 60px 0 40px;
+  padding: 64px 0 40px;
 }
 .mag-featured-card {
   background: white;
@@ -467,7 +467,7 @@ body {
 }
 .mag-cover-frame {
   position: relative;
-  border-radius: 14px;
+  border-radius: 12px;
   overflow: hidden;
   box-shadow: 0 16px 36px rgba(0, 0, 0, 0.22);
   border: 1px solid rgba(0,0,0,0.1);
@@ -484,36 +484,36 @@ body {
   transform: scale(1.04);
 }
 .mag-featured-info h2 {
-  font-size: 26px;
-  font-weight: 800;
+  font-size: 24px;
+  font-weight: 700;
   color: var(--blue-navy);
   line-height: 1.28;
   margin-bottom: 16px;
 }
 .mag-featured-info p {
-  font-size: 14.5px;
+  font-size: 14px;
   color: var(--text-muted);
   line-height: 1.65;
-  margin-bottom: 14px;
+  margin-bottom: 12px;
 }
 .mag-meta-date {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  font-size: 13.5px;
+  font-size: 14px;
   font-weight: 700;
-  color: var(--orange);
+  color: var(--orange-text);
   margin-bottom: 24px;
 }
 .mag-btn-download {
   display: inline-flex;
   align-items: center;
   gap: 12px;
-  background: linear-gradient(135deg, var(--orange) 0%, var(--orange-hover) 100%);
+  background: linear-gradient(var(--action), var(--action));
   color: white !important;
   font-weight: 700;
-  font-size: 14.5px;
-  padding: 12px 28px;
+  font-size: 14px;
+  padding: 12px 24px;
   border-radius: 9999px;
   box-shadow: 0 8px 20px rgba(242, 106, 33, 0.35);
   transition: all var(--dur-fast) var(--ease-spring);
@@ -528,27 +528,27 @@ body {
 .mag-btn-reader {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
   background: var(--bg-subtle);
   color: var(--blue-navy) !important;
   font-weight: 700;
-  font-size: 14.5px;
+  font-size: 14px;
   padding: 12px 24px;
   border-radius: 9999px;
   border: 1px solid var(--border-light);
-  margin-left: 14px;
+  margin-left: 12px;
   transition: all var(--dur-fast) var(--ease-spring);
   cursor: pointer;
 }
 .mag-btn-reader:hover {
   background: white;
-  border-color: var(--orange);
-  color: var(--orange) !important;
+  border-color: var(--action);
+  color: var(--orange-text) !important;
 }
 
 /* Sika Finance Style Archive Grid (#magszone) */
 .mag-archive-section {
-  padding: 60px 0 80px;
+  padding: 64px 0 80px;
   background: white;
   border-top: 1px solid var(--border-light);
 }
@@ -557,18 +557,18 @@ body {
   margin-bottom: 48px;
 }
 .archive-title-wrap h2 {
-  font-size: 28px;
-  font-weight: 800;
+  font-size: 30px;
+  font-weight: 700;
   color: var(--blue-navy);
 }
 .mag-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 36px;
+  gap: 32px;
 }
 .mag-grid-item {
   background: var(--bg-subtle);
-  border-radius: 20px;
+  border-radius: 16px;
   padding: 24px;
   border: 1px solid var(--border-light);
   box-shadow: var(--shadow-bezel);
@@ -586,10 +586,10 @@ body {
 .mag-grid-thumb-wrap {
   width: 100%;
   max-width: 240px;
-  border-radius: 10px;
+  border-radius: 8px;
   overflow: hidden;
   box-shadow: 0 10px 24px rgba(0,0,0,0.18);
-  margin-bottom: 20px;
+  margin-bottom: 16px;
   background: #FFF;
 }
 .mag-grid-thumb {
@@ -603,24 +603,24 @@ body {
   transform: scale(1.05);
 }
 .mag-grid-name {
-  font-size: 17px;
-  font-weight: 800;
+  font-size: 18px;
+  font-weight: 700;
   color: var(--blue-navy);
-  margin-bottom: 6px;
+  margin-bottom: 4px;
 }
 .mag-grid-date {
-  font-size: 13px;
+  font-size: 14px;
   color: var(--text-muted);
-  margin-bottom: 18px;
+  margin-bottom: 16px;
 }
 .mag-grid-btn {
   width: 100%;
   max-width: 240px;
-  padding: 10px;
+  padding: 8px;
   background: var(--blue-navy);
   color: white !important;
   border-radius: 8px;
-  font-size: 13.5px;
+  font-size: 14px;
   font-weight: 700;
   display: inline-flex;
   align-items: center;
@@ -630,7 +630,7 @@ body {
   text-decoration: none;
 }
 .mag-grid-btn:hover {
-  background: var(--orange);
+  background: var(--action);
   transform: translateY(-2px);
 }
 
@@ -651,13 +651,13 @@ body {
 }
 .mag-modal-box {
   background: white;
-  border-radius: 20px;
+  border-radius: 16px;
   max-width: 880px;
   width: 100%;
   max-height: 90vh;
   overflow-y: auto;
   position: relative;
-  padding: 36px;
+  padding: 32px;
   box-shadow: 0 25px 60px rgba(0,0,0,0.4);
 }
 .mag-modal-close {
@@ -678,13 +678,13 @@ body {
 }
 
 @media (max-width: 991px) {
-  .mag-featured-card { grid-template-columns: 1fr; gap: 28px; }
+  .mag-featured-card { grid-template-columns: 1fr; gap: 24px; }
   .mag-cover-frame { max-width: 320px; margin: 0 auto; }
   .mag-grid { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 640px) {
   .mag-grid { grid-template-columns: 1fr; }
-  .mag-btn-reader { margin-left: 0; margin-top: 10px; width: 100%; justify-content: center; }
+  .mag-btn-reader { margin-left: 0; margin-top: 8px; width: 100%; justify-content: center; }
   .mag-btn-download { width: 100%; justify-content: center; }
 }
 
@@ -704,9 +704,9 @@ body {
   border: none;
   background: transparent;
   color: #57534E;
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 700;
-  padding: 8px 18px;
+  padding: 8px 16px;
   border-radius: 9999px;
   cursor: pointer;
   display: inline-flex;
@@ -722,12 +722,12 @@ body {
 .aerien-tv-grid {
   display: grid;
   grid-template-columns: 1.35fr 0.95fr;
-  gap: 28px;
+  gap: 24px;
   align-items: stretch;
 }
 .aerien-video-stage {
   background: #FFFFFF;
-  border-radius: 20px;
+  border-radius: 16px;
   overflow: hidden;
   border: 1px solid var(--border-light);
   box-shadow: var(--shadow-card);
@@ -741,12 +741,12 @@ body {
   background-position: center;
   display: flex;
   align-items: flex-end;
-  padding: 28px;
+  padding: 24px;
 }
 .aerien-stage-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(28, 25, 23, 0.15) 0%, rgba(28, 25, 23, 0.88) 100%);
+  background: linear-gradient(rgba(28, 25, 23, 0.52), rgba(28, 25, 23, 0.52));
 }
 .aerien-play-trigger {
   position: absolute;
@@ -756,19 +756,19 @@ body {
   width: 68px;
   height: 68px;
   border-radius: 50%;
-  background: var(--orange);
+  background: var(--action);
   color: #FFFFFF;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 22px;
+  font-size: 24px;
   box-shadow: 0 8px 24px rgba(242,106,33,0.45);
   transition: all 0.25s var(--ease-spring);
   z-index: 3;
 }
 .aerien-play-trigger:hover {
   transform: translate(-50%, -50%) scale(1.1);
-  background: #D4551A;
+  background: var(--action-hover);
 }
 .aerien-stage-caption {
   position: relative;
@@ -777,25 +777,25 @@ body {
 }
 .badge-stage-pill {
   display: inline-block;
-  font-size: 10.5px;
-  font-weight: 800;
+  font-size: 12px;
+  font-weight: 700;
   letter-spacing: 1px;
   text-transform: uppercase;
   color: #FDBA74;
   background: rgba(242, 106, 33, 0.3);
-  padding: 3px 10px;
+  padding: 2px 8px;
   border-radius: 9999px;
   margin-bottom: 8px;
 }
 .aerien-stage-title {
-  font-size: 22px;
-  font-weight: 800;
+  font-size: 24px;
+  font-weight: 700;
   line-height: 1.3;
   color: #FFFFFF;
   margin-bottom: 8px;
 }
 .aerien-stage-desc {
-  font-size: 13.5px;
+  font-size: 14px;
   color: #E7E5E4;
   line-height: 1.55;
   max-width: 620px;
@@ -811,8 +811,8 @@ body {
 .aerien-playlist-col {
   background: #FFFFFF;
   border: 1px solid var(--border-light);
-  border-radius: 20px;
-  padding: 20px;
+  border-radius: 16px;
+  padding: 16px;
   box-shadow: var(--shadow-card);
   display: flex;
   flex-direction: column;
@@ -826,9 +826,9 @@ body {
 .aerien-playlist-card {
   display: grid;
   grid-template-columns: 110px 1fr;
-  gap: 14px;
-  padding: 10px;
-  border-radius: 14px;
+  gap: 12px;
+  padding: 8px;
+  border-radius: 12px;
   border: 1px solid transparent;
   cursor: pointer;
   transition: all 0.2s ease;
@@ -841,12 +841,12 @@ body {
 }
 .aerien-playlist-card.active {
   background: #FFFFFF;
-  border-color: var(--orange);
+  border-color: var(--action);
   box-shadow: 0 4px 14px rgba(242,106,33,0.12);
 }
 .ap-card-thumb {
   height: 72px;
-  border-radius: 10px;
+  border-radius: 8px;
   background-size: cover;
   background-position: center;
   position: relative;
@@ -855,11 +855,11 @@ body {
   padding: 4px;
 }
 .ap-card-dur {
-  font-size: 9.5px;
-  font-weight: 800;
+  font-size: 12px;
+  font-weight: 700;
   color: #FFFFFF;
   background: rgba(0,0,0,0.75);
-  padding: 2px 5px;
+  padding: 2px 4px;
   border-radius: 4px;
 }
 .ap-card-body {
@@ -868,14 +868,14 @@ body {
   justify-content: center;
 }
 .ap-card-tag {
-  font-size: 10px;
-  font-weight: 800;
-  color: var(--orange);
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--orange-text);
   text-transform: uppercase;
   margin-bottom: 2px;
 }
 .ap-card-title {
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 700;
   color: #1C1917;
   line-height: 1.35;
@@ -886,7 +886,7 @@ body {
   margin-bottom: 4px;
 }
 .ap-card-meta {
-  font-size: 11px;
+  font-size: 12px;
   color: #78716C;
   font-weight: 600;
 }
@@ -918,7 +918,7 @@ body {
   gap: 4px !important;
 }
 .nav-link {
-  font-size: 13.5px !important;
+  font-size: 14px !important;
   font-weight: 700 !important;
   padding: 8px 12px !important;
   border-radius: 8px !important;
@@ -926,7 +926,7 @@ body {
   letter-spacing: -0.01em !important;
 }
 .nav-link.active, .nav-link:hover {
-  color: var(--orange) !important;
+  color: var(--orange-text) !important;
 }
 @media (max-width: 768px) {
   .header-inner { height: 60px !important; }
@@ -955,11 +955,12 @@ img {
 }
 
 </style>
+<link rel="stylesheet" href="assets/uniform-site.css">
+<script src="assets/demo-store.js"></script>
 </head>
 <body>
 
-<!-- Top Bar Alertes Flash -->
-<!-- Top Bar Alertes Flash -->
+<!-- Top Bar Alertes Flash Uniforme -->
 <div class="flash-bar">
   <div class="flash-label">
     <span class="flash-pulse"></span>
@@ -968,46 +969,44 @@ img {
   <div class="flash-track">
     <span>Monsieur Abdul Adam SYLLA officiellement confirmé Directeur Général de la SODEXAM par le Conseil d'Administration</span>
     <span>Inauguration du nouveau siège « Général Abdoulaye Coulibaly » : 28 ans d'excellence aéroportuaire et météorologique</span>
-    <span>Avis de fortes pluies orageuses sur le Littoral et le Sud-Forestier — Suivez les bulletins météo quotidiens</span>
-    <span>Modernisation des plates-formes aéroportuaires régionales : focus sur l'Aéroport de San Pedro et de Kong</span>
+    <span>Avis météorologique national — Suivez les bulletins météo quotidiens et la vigilance VIGICLIM</span>
+    <span>Modernisation des plates-formes aéroportuaires régionales : focus sur San Pedro, Bouaké, Korhogo et Kong</span>
     <span>Programme de bourses Dominique Ouattara : la SODEXAM accompagne 20 nouvelles bachelières vers l'aviation civile</span>
   </div>
 </div>
 
-<!-- Header Principal -->
+<!-- Header Principal Uniforme -->
 <header class="main-header">
   <div class="container header-inner">
     <a href="index.html" class="logo-wrap" title="SODEXAM — Retour à l'accueil">
-      <img src="images/logo-sodexam.png" alt="SODEXAM Logo Officiel" class="header-logo-img">
+      <img src="images/logo-sodexam.webp" alt="SODEXAM Logo Officiel" class="header-logo-img">
     </a>
 
-    <nav class="main-nav">
+    <nav class="main-nav" aria-label="Navigation principale">
       <a href="index.html" class="nav-link">
-        <i class="fa-solid fa-house" style="font-size:12px;"></i> Accueil
+        <i class="ph-bold ph-house" style="font-size:12px;"></i> Accueil
       </a>
-      
-      <!-- Qui sommes-nous -->
+
       <div class="nav-item-dropdown">
         <a href="presentation.html" class="nav-link">
-          Qui sommes-nous <span class="chev"><i class="fa-solid fa-chevron-down"></i></span>
+          Qui sommes-nous <span class="chev"><i class="ph-bold ph-caret-down"></i></span>
         </a>
         <div class="dropdown-panel">
           <a href="presentation.html">Présentation de la SODEXAM</a>
+          <a href="video-presentation.html"><i class="ph-bold ph-play" style="font-size:12px; color:var(--orange-text);"></i> Vidéo Officielle (30s)</a>
           <a href="mot-du-dg.html">Mot du Directeur Général</a>
           <a href="gouvernance.html">Conseil d'Administration</a>
           <a href="comite-direction.html">Comité de Direction</a>
         </div>
       </div>
 
-      <!-- Aéroports -->
       <a href="navigation-aeroports.html" class="nav-link">
         Aéroports
       </a>
 
-      <!-- Météorologie -->
       <div class="nav-item-dropdown">
         <a href="meteo.html" class="nav-link">
-          Météorologie <span class="chev"><i class="fa-solid fa-chevron-down"></i></span>
+          Météorologie <span class="chev"><i class="ph-bold ph-caret-down"></i></span>
         </a>
         <div class="dropdown-panel">
           <a href="meteo.html">Météo (Prévisions &amp; Vigilance)</a>
@@ -1016,10 +1015,9 @@ img {
         </div>
       </div>
 
-      <!-- Médecine (ex-CERMA) -->
       <div class="nav-item-dropdown">
         <a href="presentation-cerma.html" class="nav-link">
-          Médecine <span class="chev"><i class="fa-solid fa-chevron-down"></i></span>
+          Médecine <span class="chev"><i class="ph-bold ph-caret-down"></i></span>
         </a>
         <div class="dropdown-panel">
           <a href="presentation-cerma.html">Présentation du CERMA</a>
@@ -1027,110 +1025,81 @@ img {
         </div>
       </div>
 
-      <!-- Actualités -->
       <div class="nav-item-dropdown">
         <a href="actualites.html" class="nav-link active">
-          Actualités <span class="chev"><i class="fa-solid fa-chevron-down"></i></span>
+          Actualités <span class="chev"><i class="ph-bold ph-caret-down"></i></span>
         </a>
         <div class="dropdown-panel">
-          <a href="actualites.html" class="active-item">Toutes les actualités (15)</a>
-          <a href="magazine-aerien.html">Magazine L'Aérien (Presse &amp; Vidéo)</a>
+          <a href="actualites.html">Toutes les actualités (15)</a>
+          <a href="magazine-aerien.html" class="active-item">Magazine L'Aérien (Presse &amp; Vidéo)</a>
         </div>
       </div>
 
-      <!-- Contact -->
       <a href="contact.html" class="nav-link">
         Contact
       </a>
     </nav>
 
     <div class="header-actions">
-      <button class="burger-btn" id="burgerToggle" aria-label="Menu Mobile">
+      <button type="button" class="burger-btn" id="burgerToggle" aria-label="Ouvrir le menu mobile" aria-controls="mobileDrawer" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
     </div>
   </div>
 </header>
 
-<!-- Mobile Drawer Overlay -->
-<div class="mobile-drawer" id="mobileDrawer">
+<!-- Mobile Drawer Backdrop & Menu Uniforme -->
+<div class="mobile-drawer-backdrop" id="mobileDrawerBackdrop"></div>
+<aside class="mobile-drawer" id="mobileDrawer" aria-label="Menu mobile" aria-hidden="true">
   <div class="drawer-header">
-    <img src="images/logo-sodexam.png" alt="SODEXAM" class="header-logo-img">
-    <button class="drawer-close" id="drawerClose" aria-label="Fermer le menu"><i class="fa-solid fa-xmark"></i></button>
+    <a href="index.html" title="SODEXAM"><img src="images/logo-sodexam.webp" alt="SODEXAM" class="header-logo-img"></a>
+    <button type="button" class="drawer-close" id="drawerClose" aria-label="Fermer le menu"><i class="ph-bold ph-x"></i></button>
   </div>
-  <div class="drawer-links">
-    <a href="index.html"><i class="fa-solid fa-house"></i> Accueil</a>
-    <div style="padding: 8px 16px; font-size:11px; font-weight:800; text-transform:uppercase; color:var(--orange); letter-spacing:1px;">Qui sommes-nous</div>
-    <a href="presentation.html" style="padding-left:28px;"><i class="fa-solid fa-building"></i> Présentation de la SODEXAM</a>
-    <a href="mot-du-dg.html" style="padding-left:28px;"><i class="fa-solid fa-user-tie"></i> Mot du Directeur Général</a>
-    <a href="gouvernance.html" style="padding-left:28px;"><i class="fa-solid fa-users-gear"></i> Conseil d'Administration</a>
-    <a href="comite-direction.html" style="padding-left:28px;"><i class="fa-solid fa-sitemap"></i> Comité de Direction</a>
+  <nav class="drawer-links" aria-label="Navigation mobile">
+    <a href="index.html"><i class="ph-bold ph-house"></i> Accueil</a>
 
-    <div style="padding: 8px 16px; font-size:11px; font-weight:800; text-transform:uppercase; color:var(--orange); letter-spacing:1px;">Aviation &amp; Navigation</div>
-    <a href="navigation-aeroports.html"><i class="fa-solid fa-plane-departure"></i> Aéroports de Côte d'Ivoire</a>
+    <div class="drawer-section-label">Qui sommes-nous</div>
+    <a href="presentation.html" class="sub-link"><i class="ph-bold ph-buildings"></i> Présentation de la SODEXAM</a>
+    <a href="video-presentation.html" class="sub-link"><i class="ph-bold ph-play"></i> Vidéo Officielle (30s)</a>
+    <a href="mot-du-dg.html" class="sub-link"><i class="ph-bold ph-user"></i> Mot du Directeur Général</a>
+    <a href="gouvernance.html" class="sub-link"><i class="ph-bold ph-users-three"></i> Conseil d'Administration</a>
+    <a href="comite-direction.html" class="sub-link"><i class="ph-bold ph-tree-structure"></i> Comité de Direction</a>
 
-    <div style="padding: 8px 16px; font-size:11px; font-weight:800; text-transform:uppercase; color:var(--orange); letter-spacing:1px;">Météorologie</div>
-    <a href="meteo.html" style="padding-left:28px;"><i class="fa-solid fa-cloud-sun-rain"></i> Météo (Prévisions &amp; Vigilance)</a>
-    <a href="nos-stations.html" style="padding-left:28px;"><i class="fa-solid fa-tower-broadcast"></i> Nos stations</a>
-    <a href="documentation.html" style="padding-left:28px;"><i class="fa-solid fa-book"></i> Notre documentation</a>
+    <div class="drawer-section-label">Aviation &amp; Navigation</div>
+    <a href="navigation-aeroports.html"><i class="ph-bold ph-airplane-takeoff"></i> Aéroports de Côte d'Ivoire</a>
 
-    <div style="padding: 8px 16px; font-size:11px; font-weight:800; text-transform:uppercase; color:var(--orange); letter-spacing:1px;">Médecine (CERMA)</div>
-    <a href="presentation-cerma.html" style="padding-left:28px;"><i class="fa-solid fa-heart-pulse"></i> Présentation du CERMA</a>
-    <a href="prestations-cerma.html" style="padding-left:28px;"><i class="fa-solid fa-stethoscope"></i> Nos prestations</a>
+    <div class="drawer-section-label">Météorologie</div>
+    <a href="meteo.html" class="sub-link"><i class="ph-bold ph-cloud-rain"></i> Météo (Prévisions &amp; Vigilance)</a>
+    <a href="nos-stations.html" class="sub-link"><i class="ph-bold ph-broadcast"></i> Nos stations</a>
+    <a href="documentation.html" class="sub-link"><i class="ph-bold ph-book"></i> Notre documentation</a>
 
-    <div style="padding: 8px 16px; font-size:11px; font-weight:800; text-transform:uppercase; color:var(--orange); letter-spacing:1px;">Actualités &amp; Médias</div>
-    <a href="actualites.html" class="active" style="padding-left:28px;"><i class="fa-regular fa-newspaper"></i> Toutes les actualités</a>
-    <a href="magazine-aerien.html" style="padding-left:28px;"><i class="fa-solid fa-video"></i> Magazine L'Aérien (Presse &amp; Vidéo)</a>
+    <div class="drawer-section-label">Médecine (CERMA)</div>
+    <a href="presentation-cerma.html" class="sub-link"><i class="ph-bold ph-heartbeat"></i> Présentation du CERMA</a>
+    <a href="prestations-cerma.html" class="sub-link"><i class="ph-bold ph-stethoscope"></i> Nos prestations</a>
 
-    <a href="contact.html"><i class="fa-solid fa-envelope"></i> Contact</a>
-  </div>
-</div>
+    <div class="drawer-section-label">Actualités &amp; Médias</div>
+    <a href="actualites.html" class="sub-link"><i class="ph-bold ph-newspaper"></i> Toutes les actualités (15)</a>
+    <a href="magazine-aerien.html" class="sub-link active"><i class="ph-bold ph-video-camera"></i> Magazine L'Aérien (Presse &amp; Vidéo)</a>
 
-
-
-<!-- Mobile Drawer Overlay -->
-<div class="mobile-drawer" id="mobileDrawer">
-  <div class="drawer-header">
-    <img src="images/logo-sodexam.png" alt="SODEXAM" style="height:36px; width:auto;" loading="lazy" decoding="async">
-    <button class="drawer-close" id="drawerClose" aria-label="Fermer le menu"><i class="fa-solid fa-xmark"></i></button>
-  </div>
-  <div class="drawer-links">
-    <a href="Maquette_site_internet.html"><i class="fa-solid fa-house"></i> Accueil</a>
-    <a href="mot-du-dg.html">Mot du Directeur Général</a>
-    <a href="actualites.html">Actualités & Presse</a>
-    <a href="magazine-aerien.html" class="active">Magazine L'Aérien</a>
-    <a href="Maquette_site_internet.html#activites">Météorologie Nationale</a>
-    <a href="Maquette_site_internet.html#activites">Navigation Aérienne</a>
-    <a href="Maquette_site_internet.html#activites">CERMA / Santé</a>
-    <a href="Maquette_site_internet.html#contact">Contact</a>
-  </div>
-</div>
+    <a href="contact.html"><i class="ph-bold ph-envelope-simple"></i> Contact</a>
+  </nav>
+</aside>
 
 
-<!-- Mobile Drawer Overlay -->
-<div class="mobile-drawer" id="mobileDrawer">
-  <div class="drawer-header">
-    <img src="images/logo-sodexam.png" alt="SODEXAM" style="height:36px; width:auto;" loading="lazy" decoding="async">
-    <button class="drawer-close" id="drawerClose" aria-label="Fermer le menu"><i class="fa-solid fa-xmark"></i></button>
-  </div>
-  <div class="drawer-links">
-    <a href="Maquette_site_internet.html"><i class="fa-solid fa-house"></i> Accueil</a>
-    <a href="mot-du-dg.html">Mot du Directeur Général</a>
-    <a href="actualites.html">Actualités & Presse</a>
-    <a href="magazine-aerien.html" class="active">Magazine L'Aérien</a>
-    <a href="Maquette_site_internet.html#activites">Météorologie Nationale</a>
-    <a href="Maquette_site_internet.html#activites">Navigation Aérienne</a>
-    <a href="Maquette_site_internet.html#activites">CERMA / Santé</a>
-    <a href="Maquette_site_internet.html#contact">Contact</a>
-  </div>
-</div>
+
+
+
+
+
+
+
 
 
 <!-- HERO BANNER -->
 <section class="mag-hero">
   <div class="container mag-hero-content">
     <div class="mag-badge">
-      <i class="fa-solid fa-book-open"></i> Publications Officielles SODEXAM
+      <i class="ph-bold ph-book-open"></i> Publications Officielles SODEXAM
     </div>
     <h1>Magazine L'Aérien</h1>
     <p>La revue institutionnelle de référence consacrée à l'aviation civile, aux infrastructures aéroportuaires et à la météorologie en Côte d'Ivoire et en Afrique de l'Ouest. Téléchargez librement tous les numéros au format PDF.</p>
@@ -1144,35 +1113,32 @@ img {
   <div class="container" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px;">
     <div class="aerien-format-switcher">
       <button type="button" class="aerien-tab-btn active" id="tab-all" onclick="switchAerienTab('all')">
-        <i class="fa-solid fa-layer-group"></i> Tous les formats
+        <i class="ph-bold ph-stack"></i> Tous les formats
       </button>
       <button type="button" class="aerien-tab-btn" id="tab-mag" onclick="switchAerienTab('mag')">
-        <i class="fa-solid fa-book-open"></i> Éditions Presse (PDF)
+        <i class="ph-bold ph-book-open"></i> Éditions Presse (PDF)
       </button>
       <button type="button" class="aerien-tab-btn" id="tab-video" onclick="switchAerienTab('video')">
-        <i class="fa-solid fa-circle-play" style="color:var(--orange);"></i> Volet Vidéo (L'Aérien TV)
+        <i class="ph-bold ph-play-circle" style="color:var(--orange-text);"></i> Volet Vidéo (L'Aérien TV)
       </button>
     </div>
-    <div style="font-size:13px; color:#78716C; font-weight:600;">
-      <i class="fa-solid fa-bullhorn" style="color:var(--orange); margin-right:6px;"></i> Éditions officielles &amp; reportages exclusifs
+    <div style="font-size:14px; color:#78716C; font-weight:600;">
+      <i class="ph-bold ph-megaphone" style="color:var(--orange-text); margin-right:4px;"></i> Éditions officielles &amp; reportages exclusifs
     </div>
   </div>
 </section>
 
 <!-- SECTION VOLET VIDÉO : L'AÉRIEN TV -->
-<section class="aerien-video-section" id="volet-video" style="padding: 56px 0; background: linear-gradient(180deg, #FAF8F5 0%, #F3EFEA 100%); border-top: 1px solid var(--border-light); border-bottom: 1px solid var(--border-light);">
+<section class="aerien-video-section" id="volet-video" style="padding: 48px 0; background: linear-gradient(#FAF8F5, #FAF8F5); border-top: 1px solid var(--border-light); border-bottom: 1px solid var(--border-light);">
   <div class="container">
     <div style="display:flex; justify-content:space-between; align-items:flex-end; margin-bottom:32px; flex-wrap:wrap; gap:16px;">
       <div>
-        <span style="display:inline-block; font-size:11px; font-weight:800; letter-spacing:1.5px; text-transform:uppercase; color:var(--orange); background:rgba(242,106,33,0.12); padding:4px 14px; border-radius:9999px; margin-bottom:10px;">
-          <i class="fa-solid fa-video" style="margin-right:6px;"></i> L'Aérien TV • Volet Vidéo &amp; Reportages
-        </span>
-        <h2 style="font-size:30px; font-weight:800; color:#1C1917; line-height:1.2;">Les Grands Reportages Audiovisuels de la SODEXAM</h2>
-        <p style="color:var(--text-muted); font-size:14.5px; margin-top:6px;">Immersions exclusives sur nos chantiers d'infrastructure, reportages techniques et coulisses de l'aviation civile et de la météo nationale.</p>
+<h2 style="font-size:30px; font-weight:700; color:#1C1917; line-height:1.2;">Les grands reportages audiovisuels de la SODEXAM</h2>
+        <p style="color:var(--text-muted); font-size:14px; margin-top:4px;">Immersions exclusives sur nos chantiers d'infrastructure, reportages techniques et coulisses de l'aviation civile et de la météo nationale.</p>
       </div>
       <a href="https://www.youtube.com/@sodexamci7057" target="_blank" rel="noopener noreferrer" class="btn-primary-capsule">
         <span>Chaîne YouTube Officielle</span>
-        <span class="btn-circle-icon"><i class="fa-brands fa-youtube"></i></span>
+        <span class="btn-circle-icon"><i class="ph-bold ph-youtube-logo"></i></span>
       </a>
     </div>
 
@@ -1182,27 +1148,27 @@ img {
         <div class="aerien-stage-screen" id="aerienVideoStage" style="background-image: url('https://sodexam.com/wp-content/uploads/2024/06/18-05-2024-Inauguration-de-lAeroport-de-Korhogo-61-scaled-1.jpg');">
           <div class="aerien-stage-overlay"></div>
           <a href="https://www.youtube.com/watch?v=F3_6r3nJt3o" target="_blank" rel="noopener noreferrer" class="aerien-play-trigger" id="aerienPlayBtn" title="Lire la vidéo sur YouTube">
-            <i class="fa-solid fa-play"></i>
+            <i class="ph-bold ph-play"></i>
           </a>
           <div class="aerien-stage-caption">
             <span class="badge-stage-pill" id="aerienStageBadge">REPORTAGE SPÉCIAL • 08:45</span>
-            <h3 class="aerien-stage-title" id="aerienStageTitle">Inauguration et mise en service opérationnelle du nouvel Aéroport de Korhogo</h3>
+            <h3 class="aerien-stage-title" id="aerienStageTitle">Inauguration et mise en service opérationnelle du nouvel aéroport de Korhogo</h3>
             <p class="aerien-stage-desc" id="aerienStageDesc">Retour en images sur le déploiement des infrastructures modernes, la nouvelle aérogare et les nouvelles perspectives économiques pour le Grand Nord ivoirien.</p>
           </div>
         </div>
         <div class="aerien-stage-footer">
-          <div style="font-size:13px; color:#57534E; font-weight:600;">
-            <i class="fa-regular fa-clock" style="color:var(--orange); margin-right:6px;"></i> Durée totale : <span id="aerienStageDuration">08 min 45 s</span>
+          <div style="font-size:14px; color:#57534E; font-weight:600;">
+            <i class="ph-bold ph-clock" style="color:var(--orange-text); margin-right:4px;"></i> Durée totale : <span id="aerienStageDuration">08 min 45 s</span>
           </div>
-          <a href="https://www.youtube.com/@sodexamci7057" target="_blank" rel="noopener noreferrer" style="font-size:13px; font-weight:700; color:var(--orange); display:inline-flex; align-items:center; gap:6px;">
-            Plus de reportages <i class="fa-solid fa-arrow-right"></i>
+          <a href="https://www.youtube.com/@sodexamci7057" target="_blank" rel="noopener noreferrer" style="font-size:14px; font-weight:700; color:var(--orange-text); display:inline-flex; align-items:center; gap:4px;">
+            Plus de reportages <i class="ph-bold ph-arrow-right"></i>
           </a>
         </div>
       </div>
 
       <!-- Playlist des Épisodes L'Aérien TV -->
       <div class="aerien-playlist-col">
-        <div style="font-size:12px; font-weight:800; text-transform:uppercase; letter-spacing:1px; color:#78716C; margin-bottom:14px; padding-bottom:8px; border-bottom:1px solid var(--border-light);">
+        <div style="font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:1px; color:#78716C; margin-bottom:12px; padding-bottom:8px; border-bottom:1px solid var(--border-light);">
           Playlist des Épisodes Récents :
         </div>
 
@@ -1214,8 +1180,8 @@ img {
             </div>
             <div class="ap-card-body">
               <span class="ap-card-tag">Plateformes Régionales</span>
-              <h4 class="ap-card-title">Inauguration et mise en service du nouvel Aéroport de Korhogo</h4>
-              <span class="ap-card-meta"><i class="fa-brands fa-youtube" style="color:#DC2626;"></i> SODEXAM TV</span>
+              <h4 class="ap-card-title">Inauguration et mise en service du nouvel aéroport de Korhogo</h4>
+              <span class="ap-card-meta"><i class="ph-bold ph-youtube-logo" style="color:#DC2626;"></i> SODEXAM TV</span>
             </div>
           </div>
 
@@ -1227,7 +1193,7 @@ img {
             <div class="ap-card-body">
               <span class="ap-card-tag">Météorologie &amp; Climat</span>
               <h4 class="ap-card-title">Au cœur de la DMN : de l'observation à l'alerte précoce Vigiclim</h4>
-              <span class="ap-card-meta"><i class="fa-brands fa-youtube" style="color:#DC2626;"></i> SODEXAM TV</span>
+              <span class="ap-card-meta"><i class="ph-bold ph-youtube-logo" style="color:#DC2626;"></i> SODEXAM TV</span>
             </div>
           </div>
 
@@ -1238,8 +1204,8 @@ img {
             </div>
             <div class="ap-card-body">
               <span class="ap-card-tag">Navigation Aérienne</span>
-              <h4 class="ap-card-title">Modernisation et sûreté : visite de terrain à l'Aéroport de San Pedro</h4>
-              <span class="ap-card-meta"><i class="fa-brands fa-youtube" style="color:#DC2626;"></i> SODEXAM TV</span>
+              <h4 class="ap-card-title">Modernisation et sûreté : visite de terrain à l'aéroport de San Pedro</h4>
+              <span class="ap-card-meta"><i class="ph-bold ph-youtube-logo" style="color:#DC2626;"></i> SODEXAM TV</span>
             </div>
           </div>
 
@@ -1251,7 +1217,7 @@ img {
             <div class="ap-card-body">
               <span class="ap-card-tag">Jeunesse &amp; Aéronautique</span>
               <h4 class="ap-card-title">Bourse Dominique Ouattara : immersion des 20 lauréates</h4>
-              <span class="ap-card-meta"><i class="fa-brands fa-youtube" style="color:#DC2626;"></i> SODEXAM TV</span>
+              <span class="ap-card-meta"><i class="ph-bold ph-youtube-logo" style="color:#DC2626;"></i> SODEXAM TV</span>
             </div>
           </div>
         </div>
@@ -1270,16 +1236,16 @@ img {
         <img src="https://sodexam.com/wp-content/uploads/2026/09/Capture-decran-2026-09-07-145408.png" alt="L'Aérien N°84" class="mag-cover-img" onerror="this.src='https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=800'" loading="lazy" decoding="async">
       </div>
       <div class="mag-featured-info">
-        <div class="mag-meta-date"><i class="fa-regular fa-calendar-days"></i> Édition Septembre - Octobre 2026 • N° 84</div>
-        <h2>L'Aérien N°84 : Spécial Nouveau Siège « Général Abdoulaye Coulibaly »</h2>
+        <div class="mag-meta-date"><i class="ph-bold ph-calendar-dots"></i> Édition Septembre - Octobre 2026 • N° 84</div>
+        <h2>L'Aérien N°84 : spécial nouveau siège « Général Abdoulaye Coulibaly »</h2>
         <p>Cette 84ᵉ édition dresse le grand panorama des 28 ans d'excellence aéroportuaire et météorologique de la SODEXAM, couronnée par l'inauguration de son joyau architectural moderne à Abidjan.</p>
         <p><strong>À la Une :</strong> Grand entretien exclusif avec le Directeur Général Abdul Adam SYLLA sur la vision stratégique 2026-2030, l'accréditation carbone des 6 aéroports domestiques, les avancées du projet VIGICLIMM et le programme de bourses Dominique Ouattara pour les femmes dans l'aviation civile.</p>
         <div style="margin-top: 24px; display: flex; flex-wrap: wrap; gap: 12px;">
           <a href="https://sodexam.com/wp-content/uploads/2026/09/Capture-decran-2026-09-07-145408.png" target="_blank" class="mag-btn-download">
-            <i class="fa-solid fa-download"></i> Télécharger l'édition PDF
+            <i class="ph-bold ph-download-simple"></i> Télécharger l'édition PDF
           </a>
           <button class="mag-btn-reader" onclick="openModal('N84')">
-            <i class="fa-solid fa-eye"></i> Aperçu du sommaire
+            <i class="ph-bold ph-eye"></i> Aperçu du sommaire
           </button>
         </div>
       </div>
@@ -1291,16 +1257,16 @@ img {
         <img src="https://sodexam.com/wp-content/uploads/2024/12/A_71DEF.png" alt="L'Aérien N°71" class="mag-cover-img" onerror="this.src='https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=800'" loading="lazy" decoding="async">
       </div>
       <div class="mag-featured-info">
-        <div class="mag-meta-date"><i class="fa-regular fa-calendar-days"></i> Édition Décembre 2024 • N° 71</div>
-        <h2>L'Aérien N°71 : La SODEXAM sur la Scène Internationale de l'OACI à Montréal</h2>
+        <div class="mag-meta-date"><i class="ph-bold ph-calendar-dots"></i> Édition Décembre 2024 • N° 71</div>
+        <h2>L'Aérien N°71 : la SODEXAM sur la scène internationale de l'OACI à Montréal</h2>
         <p>Dossier spécial consacré à la 14ᵉ Conférence mondiale de Navigation Aérienne organisée par l'OACI à Montréal. Analyse des technologies de pointe en gestion de l'espace aérien et sécurité des vols.</p>
         <p>Retrouvez également le reportage sur l'exercice général de gestion de crise à l'Aéroport de Bouaké et les perspectives de renforcement de la résilience aéroportuaire régionale.</p>
         <div style="margin-top: 24px; display: flex; flex-wrap: wrap; gap: 12px;">
           <a href="https://sodexam.com/wp-content/uploads/2024/12/A_71DEF.png" target="_blank" class="mag-btn-download">
-            <i class="fa-solid fa-download"></i> Télécharger ce numéro (PDF)
+            <i class="ph-bold ph-download-simple"></i> Télécharger ce numéro (PDF)
           </a>
           <button class="mag-btn-reader" onclick="openModal('N71')">
-            <i class="fa-solid fa-eye"></i> Aperçu du sommaire
+            <i class="ph-bold ph-eye"></i> Aperçu du sommaire
           </button>
         </div>
       </div>
@@ -1313,9 +1279,8 @@ img {
 <section class="mag-archive-section">
   <div class="container">
     <div class="archive-title-wrap">
-      <span style="font-size:11px; font-weight:800; letter-spacing:1.5px; text-transform:uppercase; color:var(--orange); display:inline-block; margin-bottom:8px;">Archives Disponibles</span>
-      <h2>Toutes les Publications Antérieures</h2>
-      <p style="color:var(--text-muted); font-size:15px; margin-top:6px;">Consultez et téléchargez gratuitement l'intégralité de la collection institutionnelle L'Aérien :</p>
+<h2>Toutes les publications antérieures</h2>
+      <p style="color:var(--text-muted); font-size:16px; margin-top:4px;">Consultez et téléchargez gratuitement l'intégralité de la collection institutionnelle L'Aérien :</p>
     </div>
 
     <div class="mag-grid">
@@ -1327,7 +1292,7 @@ img {
         <div class="mag-grid-name">L'Aérien N°70</div>
         <div class="mag-grid-date">Octobre 2024 • Sécurité & Pistes</div>
         <a href="https://sodexam.com/wp-content/uploads/2024/10/A_70DEF.png" target="_blank" class="mag-grid-btn">
-          <i class="fa-solid fa-download"></i> Télécharger (PDF)
+          <i class="ph-bold ph-download-simple"></i> Télécharger (PDF)
         </a>
       </div>
 
@@ -1339,7 +1304,7 @@ img {
         <div class="mag-grid-name">L'Aérien N°69</div>
         <div class="mag-grid-date">Septembre 2024 • Météo & Climat</div>
         <a href="https://sodexam.com/wp-content/uploads/2024/09/A-69.png" target="_blank" class="mag-grid-btn">
-          <i class="fa-solid fa-download"></i> Télécharger (PDF)
+          <i class="ph-bold ph-download-simple"></i> Télécharger (PDF)
         </a>
       </div>
 
@@ -1351,7 +1316,7 @@ img {
         <div class="mag-grid-name">L'Aérien N°68</div>
         <div class="mag-grid-date">Août 2024 • Aéroports Régionaux</div>
         <a href="https://sodexam.com/wp-content/uploads/2024/08/A-68.png" target="_blank" class="mag-grid-btn">
-          <i class="fa-solid fa-download"></i> Télécharger (PDF)
+          <i class="ph-bold ph-download-simple"></i> Télécharger (PDF)
         </a>
       </div>
 
@@ -1363,7 +1328,7 @@ img {
         <div class="mag-grid-name">L'Aérien N°64</div>
         <div class="mag-grid-date">Mars 2024 • Infrastructures</div>
         <a href="https://sodexam.com/laerien-n64/" target="_blank" class="mag-grid-btn">
-          <i class="fa-solid fa-download"></i> Télécharger (PDF)
+          <i class="ph-bold ph-download-simple"></i> Télécharger (PDF)
         </a>
       </div>
 
@@ -1375,7 +1340,7 @@ img {
         <div class="mag-grid-name">L'Aérien N°63</div>
         <div class="mag-grid-date">Janvier 2024 • CAN 2023 Météo</div>
         <a href="https://sodexam.com/laerien-n63/" target="_blank" class="mag-grid-btn">
-          <i class="fa-solid fa-download"></i> Télécharger (PDF)
+          <i class="ph-bold ph-download-simple"></i> Télécharger (PDF)
         </a>
       </div>
 
@@ -1387,7 +1352,7 @@ img {
         <div class="mag-grid-name">L'Aérien N°62</div>
         <div class="mag-grid-date">Janvier 2024 • Navigation Aérienne</div>
         <a href="https://sodexam.com/laerien-n62/" target="_blank" class="mag-grid-btn">
-          <i class="fa-solid fa-download"></i> Télécharger (PDF)
+          <i class="ph-bold ph-download-simple"></i> Télécharger (PDF)
         </a>
       </div>
 
@@ -1399,7 +1364,7 @@ img {
         <div class="mag-grid-name">L'Aérien N°61</div>
         <div class="mag-grid-date">Novembre 2023 • Santé & CERMA</div>
         <a href="https://sodexam.com/laerien-n61-2/" target="_blank" class="mag-grid-btn">
-          <i class="fa-solid fa-download"></i> Télécharger (PDF)
+          <i class="ph-bold ph-download-simple"></i> Télécharger (PDF)
         </a>
       </div>
 
@@ -1411,7 +1376,7 @@ img {
         <div class="mag-grid-name">L'Aérien N°60</div>
         <div class="mag-grid-date">Novembre 2023 • Veille Climat</div>
         <a href="https://sodexam.com/laerien-n60/" target="_blank" class="mag-grid-btn">
-          <i class="fa-solid fa-download"></i> Télécharger (PDF)
+          <i class="ph-bold ph-download-simple"></i> Télécharger (PDF)
         </a>
       </div>
 
@@ -1423,7 +1388,7 @@ img {
         <div class="mag-grid-name">L'Aérien N°59</div>
         <div class="mag-grid-date">Novembre 2023 • Équipements Radar</div>
         <a href="https://sodexam.com/laerien-n59/" target="_blank" class="mag-grid-btn">
-          <i class="fa-solid fa-download"></i> Télécharger (PDF)
+          <i class="ph-bold ph-download-simple"></i> Télécharger (PDF)
         </a>
       </div>
     </div>
@@ -1433,18 +1398,18 @@ img {
 <!-- MODAL SOMMAIRE INTERACTIF -->
 <div class="mag-modal" id="magModal">
   <div class="mag-modal-box">
-    <button class="mag-modal-close" onclick="closeModal()"><i class="fa-solid fa-xmark"></i></button>
+    <button class="mag-modal-close" onclick="closeModal()"><i class="ph-bold ph-x"></i></button>
     <div style="display: flex; gap: 24px; align-items: center; margin-bottom: 24px;">
       <span class="mag-badge" style="margin-bottom:0;" id="modalBadge">Édition N°84</span>
-      <span style="color:var(--text-muted); font-size:13px;" id="modalDate">Septembre - Octobre 2026</span>
+      <span style="color:var(--text-muted); font-size:14px;" id="modalDate">Septembre - Octobre 2026</span>
     </div>
-    <h3 style="font-size: 22px; font-weight: 800; color: var(--blue-navy); margin-bottom: 14px;" id="modalTitle">L'Aérien N°84</h3>
-    <div style="color: var(--text-muted); line-height: 1.6; font-size: 14.5px; margin-bottom: 24px;" id="modalDesc">
+    <h3 style="font-size: 24px; font-weight: 700; color: var(--blue-navy); margin-bottom: 12px;" id="modalTitle">L'Aérien N°84</h3>
+    <div style="color: var(--text-muted); line-height: 1.6; font-size: 14px; margin-bottom: 24px;" id="modalDesc">
       Découvrez l'intégralité du sommaire et les dossiers thématiques exclusifs.
     </div>
     <div style="background: var(--bg-subtle); padding: 16px; border-radius: 12px; margin-bottom: 24px;">
       <strong style="color:var(--blue-navy); display:block; margin-bottom:8px;">Sommaire Exclusif :</strong>
-      <ul style="list-style:disc; padding-left:20px; font-size:13.5px; color:var(--text-main); display:flex; flex-direction:column; gap:6px;">
+      <ul style="list-style:disc; padding-left:16px; font-size:14px; color:var(--text-main); display:flex; flex-direction:column; gap:4px;">
         <li>Édito du Directeur Général M. Abdul Adam SYLLA</li>
         <li>Inauguration du nouveau siège « Général Abdoulaye Coulibaly »</li>
         <li>Modernisation des aéroports de San Pedro et Korhogo</li>
@@ -1455,75 +1420,76 @@ img {
     <div style="display:flex; justify-content:flex-end; gap:12px;">
       <button class="mag-btn-reader" onclick="closeModal()">Fermer</button>
       <a href="https://sodexam.com" target="_blank" class="mag-btn-download" id="modalDownloadBtn">
-        <i class="fa-solid fa-download"></i> Télécharger le PDF complet
+        <i class="ph-bold ph-download-simple"></i> Télécharger le PDF complet
       </a>
     </div>
   </div>
 </div>
 
 <!-- FOOTER UNIFORME SODEXAM -->
-<!-- FOOTER UNIFORME SODEXAM -->
 <footer class="footer">
   <div class="container">
     <div class="footer-grid">
       <div>
-        <div style="margin-bottom:20px;">
+        <div style="margin-bottom:16px;">
           <a href="index.html" title="SODEXAM — Retour à l'accueil">
-            <img src="images/logo-sodexam.png" alt="SODEXAM" style="height: 48px; width: auto; display: block; filter: brightness(0) invert(1);">
+            <img src="images/logo-sodexam.webp" alt="SODEXAM" style="height: 46px; width: auto; display: block; filter: brightness(0) invert(1);">
           </a>
         </div>
-        <p style="line-height:1.7; margin-bottom:20px; color:#A8A29E; font-size:14px;">
+        <p style="line-height:1.7; margin-bottom:16px; color:var(--text-subtle); font-size:14px;">
           Société d'Exploitation et de Développement Aéroportuaire, Aéronautique et Météorologique de Côte d'Ivoire (Décret n°97-228 du 16 avril 1997). Établissement public garant de la sécurité aérienne et de la prévision météorologique nationale.
         </p>
-        <div style="display:flex; gap:12px; font-size:15px;">
-          <a href="https://www.facebook.com/sodexam.ci" target="_blank" rel="noopener" style="width:36px; height:36px; border-radius:50%; background:rgba(255,255,255,0.08); display:flex; align-items:center; justify-content:center; color:#CBD5E1; transition:all 0.2s;" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-          <a href="https://x.com/sodexam" target="_blank" rel="noopener" style="width:36px; height:36px; border-radius:50%; background:rgba(255,255,255,0.08); display:flex; align-items:center; justify-content:center; color:#CBD5E1; transition:all 0.2s;" title="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
-          <a href="https://www.linkedin.com/company/sodexam" target="_blank" rel="noopener" style="width:36px; height:36px; border-radius:50%; background:rgba(255,255,255,0.08); display:flex; align-items:center; justify-content:center; color:#CBD5E1; transition:all 0.2s;" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-          <a href="https://www.youtube.com/@sodexamci7057" target="_blank" rel="noopener" style="width:36px; height:36px; border-radius:50%; background:rgba(255,255,255,0.08); display:flex; align-items:center; justify-content:center; color:#CBD5E1; transition:all 0.2s;" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        <div style="display:flex; gap:12px; font-size:16px;">
+          <a href="https://www.facebook.com/sodexam.ci" target="_blank" rel="noopener" style="width:36px; height:36px; border-radius:50%; background:rgba(255,255,255,0.08); display:flex; align-items:center; justify-content:center; color:#CBD5E1; transition:all 0.2s;" title="Facebook"><i class="ph-bold ph-facebook-logo"></i></a>
+          <a href="https://x.com/sodexam" target="_blank" rel="noopener" style="width:36px; height:36px; border-radius:50%; background:rgba(255,255,255,0.08); display:flex; align-items:center; justify-content:center; color:#CBD5E1; transition:all 0.2s;" title="X (Twitter)"><i class="ph-bold ph-x-logo"></i></a>
+          <a href="https://www.linkedin.com/company/sodexam" target="_blank" rel="noopener" style="width:36px; height:36px; border-radius:50%; background:rgba(255,255,255,0.08); display:flex; align-items:center; justify-content:center; color:#CBD5E1; transition:all 0.2s;" title="LinkedIn"><i class="ph-bold ph-linkedin-logo"></i></a>
+          <a href="https://www.youtube.com/@sodexamci7057" target="_blank" rel="noopener" style="width:36px; height:36px; border-radius:50%; background:rgba(255,255,255,0.08); display:flex; align-items:center; justify-content:center; color:#CBD5E1; transition:all 0.2s;" title="YouTube"><i class="ph-bold ph-youtube-logo"></i></a>
         </div>
       </div>
 
       <div>
         <div class="footer-col-title">Navigation Institutionnelle</div>
         <ul class="footer-links">
-          <li><a href="index.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Accueil</a></li>
-          <li><a href="presentation.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Présentation &amp; Film SODEXAM</a></li>
-          <li><a href="mot-du-dg.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Mot du Directeur Général</a></li>
-          <li><a href="gouvernance.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Conseil d'Administration</a></li>
-          <li><a href="comite-direction.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Comité de Direction (CODIR)</a></li>
-          <li><a href="navigation-aeroports.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Aéroports de Côte d'Ivoire</a></li>
+          <li><a href="index.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Accueil</a></li>
+          <li><a href="presentation.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Présentation &amp; Film SODEXAM</a></li>
+          <li><a href="video-presentation.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Vidéo Officielle (30s)</a></li>
+          <li><a href="mot-du-dg.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Mot du Directeur Général</a></li>
+          <li><a href="gouvernance.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Conseil d'Administration</a></li>
+          <li><a href="comite-direction.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Comité de Direction (CODIR)</a></li>
+          <li><a href="navigation-aeroports.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Aéroports de Côte d'Ivoire</a></li>
         </ul>
       </div>
 
       <div>
         <div class="footer-col-title">Météorologie &amp; Médecine</div>
         <ul class="footer-links">
-          <li><a href="meteo.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Météo Prévisions &amp; Vigilance</a></li>
-          <li><a href="nos-stations.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Nos stations d'observation</a></li>
-          <li><a href="documentation.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Notre documentation officielle</a></li>
-          <li><a href="presentation-cerma.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Présentation du CERMA</a></li>
-          <li><a href="prestations-cerma.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Prestations médicales navigants</a></li>
-          <li><a href="documentation.html#iso9001"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Certification ISO 9001:2015</a></li>
+          <li><a href="meteo.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Météo Prévisions &amp; Vigilance</a></li>
+          <li><a href="nos-stations.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Nos stations d'observation</a></li>
+          <li><a href="documentation.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Notre documentation officielle</a></li>
+          <li><a href="presentation-cerma.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Présentation du CERMA</a></li>
+          <li><a href="prestations-cerma.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Prestations médicales navigants</a></li>
+          <li><a href="documentation.html#iso9001"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Certification ISO 9001:2015</a></li>
         </ul>
       </div>
 
       <div>
         <div class="footer-col-title">Actualités &amp; Contacts</div>
         <ul class="footer-links">
-          <li><a href="actualites.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Dernières Actualités</a></li>
-          <li><a href="magazine-aerien.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Magazine L'Aérien (Presse &amp; Vidéo)</a></li>
-          <li><a href="documentation.html#feux"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Bulletins Feux de Brousse</a></li>
-          <li><a href="documentation.html#decades"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Bulletins Décadaires Agrométéo</a></li>
-          <li><a href="contact.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Contact &amp; Service Presse</a></li>
-          <li><a href="contact.html#urgence"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Urgences Aéronautiques SSLIA</a></li>
+          <li><a href="actualites.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Dernières Actualités</a></li>
+          <li><a href="magazine-aerien.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Magazine L'Aérien (Presse &amp; Vidéo)</a></li>
+          <li><a href="documentation.html#feux"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Bulletins Feux de Brousse</a></li>
+          <li><a href="documentation.html#decades"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Bulletins Décadaires Agrométéo</a></li>
+          <li><a href="contact.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Contact &amp; Service Presse</a></li>
+          <li><a href="contact.html#urgence"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Urgences Aéronautiques SSLIA</a></li>
         </ul>
       </div>
     </div>
 
     <div class="footer-bottom">
       <div>&copy; 2026 SODEXAM — Tous droits réservés. République de Côte d'Ivoire.</div>
-      <div style="display:flex; gap:20px;">
+      <div style="display:flex; gap:16px; flex-wrap:wrap;">
         <a href="presentation.html">Mentions Légales</a>
+        <a href="admin/index.html" rel="nofollow">Espace administration</a>
         <a href="documentation.html">Réglementation &amp; Qualité</a>
         <a href="contact.html">Plan d'Accès</a>
       </div>
@@ -1536,32 +1502,6 @@ img {
 
 
 <script>
-
-// Menu Mobile Drawer
-const burgerToggle = document.getElementById('burgerToggle');
-const mobileDrawer = document.getElementById('mobileDrawer');
-const drawerClose = document.getElementById('drawerClose');
-
-if (burgerToggle && mobileDrawer) {
-  burgerToggle.addEventListener('click', () => {
-    mobileDrawer.classList.add('open');
-  });
-}
-if (drawerClose && mobileDrawer) {
-  drawerClose.addEventListener('click', () => {
-    mobileDrawer.classList.remove('open');
-  });
-}
-// Fermer sur clic en dehors
-document.addEventListener('click', (e) => {
-  if (mobileDrawer && mobileDrawer.classList.contains('open')) {
-    if (!mobileDrawer.contains(e.target) && !burgerToggle.contains(e.target)) {
-      mobileDrawer.classList.remove('open');
-    }
-  }
-});
-
-
 function openModal(ed) {
   const modal = document.getElementById('magModal');
   const modalTitle = document.getElementById('modalTitle');
@@ -1679,5 +1619,6 @@ function switchAerienTab(tab) {
 }
 </script>
 
+<script src="assets/uniform-site.js"></script>
 </body>
 </html>

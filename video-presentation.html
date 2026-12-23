@@ -7,8 +7,8 @@
 <meta name="description" content="Visionnez la vidéo de présentation officielle de 30 secondes de la SODEXAM en Full HD 1080p : Aéroports de Côte d'Ivoire, Météorologie Nationale et Médecine Aéronautique CERMA.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/phosphor/style.css" />
 <style>
 
 /* ============================================================
@@ -88,8 +88,8 @@ a {
 .flash-label {
   background: #EF4444;
   color: white;
-  font-weight: 800;
-  font-size: 11px;
+  font-weight: 700;
+  font-size: 12px;
   padding: 0 16px;
   height: 100%;
   display: flex;
@@ -115,7 +115,7 @@ a {
   display: flex;
   white-space: nowrap;
   animation: flashTicker 42s linear infinite;
-  font-size: 12.5px;
+  font-size: 12px;
   font-weight: 500;
   color: #F4F4F5;
 }
@@ -127,7 +127,7 @@ a {
 }
 .flash-track span::before {
   content: "•";
-  color: var(--orange);
+  color: var(--orange-text);
   font-size: 18px;
   margin-right: 12px;
 }
@@ -154,7 +154,7 @@ a {
   align-items: center;
   justify-content: space-between;
   height: 68px !important;
-  gap: 20px;
+  gap: 16px;
 }
 .logo-wrap {
   display: flex;
@@ -175,7 +175,7 @@ a {
   gap: 4px;
 }
 .nav-link {
-  font-size: 13.5px;
+  font-size: 14px;
   font-weight: 600;
   color: var(--text-main);
   padding: 8px 12px;
@@ -183,11 +183,11 @@ a {
   transition: all var(--dur-fast) var(--ease-spring);
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 4px;
   white-space: nowrap;
 }
 .nav-link:hover, .nav-link.active {
-  color: var(--orange);
+  color: var(--orange-text);
   background: var(--orange-subtle);
 }
 .nav-item-dropdown {
@@ -204,7 +204,7 @@ a {
   left: 0;
   background: white;
   min-width: 260px;
-  border-radius: 14px;
+  border-radius: 12px;
   border: 1px solid var(--border-light);
   box-shadow: 0 20px 40px -10px rgba(28, 25, 23, 0.12);
   padding: 8px;
@@ -218,9 +218,9 @@ a {
   gap: 2px;
 }
 .dropdown-panel a {
-  padding: 9px 14px;
+  padding: 8px 12px;
   border-radius: 8px;
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 600;
   color: var(--text-muted);
   transition: all var(--dur-fast) var(--ease-spring);
@@ -230,11 +230,11 @@ a {
 }
 .dropdown-panel a:hover, .dropdown-panel a.active-item {
   background: var(--orange-subtle);
-  color: var(--orange);
+  color: var(--orange-text);
   transform: translateX(3px);
 }
 .chev {
-  font-size: 9px;
+  font-size: 12px;
   transition: transform var(--dur-fast);
   opacity: 0.6;
 }
@@ -251,7 +251,7 @@ a {
   display: none;
   flex-direction: column;
   justify-content: center;
-  gap: 5px;
+  gap: 4px;
   width: 38px;
   height: 38px;
   border: 1px solid var(--border-light);
@@ -291,7 +291,7 @@ a {
   transform: translateX(0);
 }
 .drawer-header {
-  padding: 20px;
+  padding: 16px;
   border-bottom: 1px solid var(--border-light);
   display: flex;
   align-items: center;
@@ -312,7 +312,7 @@ a {
 }
 .drawer-links a {
   padding: 12px 16px;
-  border-radius: 10px;
+  border-radius: 8px;
   font-size: 14px;
   font-weight: 600;
   color: var(--text-main);
@@ -322,19 +322,19 @@ a {
 }
 .drawer-links a:hover, .drawer-links a.active {
   background: var(--orange-subtle);
-  color: var(--orange);
+  color: var(--orange-text);
 }
 
 /* ============================================================
    HERO VIDEO HEADER
    ============================================================ */
 .video-hero {
-  background: linear-gradient(135deg, #0F172A 0%, #1E293B 60%, #152238 100%);
+  background: linear-gradient(#0F172A, #0F172A);
   color: white;
-  padding: 48px 0 56px;
+  padding: 48px 0 48px;
   position: relative;
   overflow: hidden;
-  border-bottom: 3px solid var(--orange);
+  border-bottom: 3px solid var(--action);
 }
 .video-hero::before {
   content: '';
@@ -343,7 +343,7 @@ a {
   right: -10%;
   width: 600px;
   height: 600px;
-  background: radial-gradient(circle, rgba(242, 106, 33, 0.18) 0%, transparent 70%);
+  background: linear-gradient(transparent, transparent);
   border-radius: 50%;
   pointer-events: none;
 }
@@ -354,7 +354,7 @@ a {
   left: 5%;
   width: 450px;
   height: 450px;
-  background: radial-gradient(circle, rgba(30, 122, 60, 0.16) 0%, transparent 70%);
+  background: linear-gradient(transparent, transparent);
   border-radius: 50%;
   pointer-events: none;
 }
@@ -362,9 +362,9 @@ a {
   display: flex;
   align-items: center;
   gap: 8px;
-  font-size: 13px;
+  font-size: 14px;
   color: #94A3B8;
-  margin-bottom: 20px;
+  margin-bottom: 16px;
   flex-wrap: wrap;
 }
 .video-breadcrumb a {
@@ -372,7 +372,7 @@ a {
   transition: color var(--dur-fast);
 }
 .video-breadcrumb a:hover {
-  color: var(--orange);
+  color: var(--orange-text);
 }
 .video-badge {
   display: inline-flex;
@@ -383,23 +383,23 @@ a {
   color: #FFB588;
   font-size: 12px;
   font-weight: 700;
-  padding: 6px 14px;
-  border-radius: 20px;
+  padding: 4px 12px;
+  border-radius: 16px;
   text-transform: uppercase;
   letter-spacing: 0.6px;
   margin-bottom: 16px;
 }
 .video-title {
-  font-family: 'Playfair Display', Georgia, serif;
-  font-size: 38px;
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  font-size: 36px;
   line-height: 1.25;
   font-weight: 700;
   margin-bottom: 16px;
   max-width: 900px;
 }
 .video-title span {
-  color: var(--orange);
-  background: linear-gradient(135deg, #F26A21, #FF9E64);
+  color: var(--orange-text);
+  background: linear-gradient(135deg, var(--action), #FF9E64);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
@@ -414,7 +414,7 @@ a {
    CINEMA PLAYER SECTION
    ============================================================ */
 .cinema-section {
-  padding: 44px 0 60px;
+  padding: 40px 0 64px;
 }
 .cinema-container {
   background: #090D16;
@@ -460,9 +460,9 @@ a {
   background: rgba(255, 255, 255, 0.08);
   border: 1px solid rgba(255, 255, 255, 0.12);
   color: white;
-  padding: 9px 16px;
-  border-radius: 10px;
-  font-size: 13.5px;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 14px;
   font-weight: 600;
   cursor: pointer;
   display: inline-flex;
@@ -471,39 +471,39 @@ a {
   transition: all var(--dur-fast);
 }
 .player-btn:hover {
-  background: var(--orange);
-  border-color: var(--orange);
+  background: var(--action);
+  border-color: var(--action);
   transform: translateY(-1px);
 }
 .player-btn-primary {
-  background: var(--orange);
-  border-color: var(--orange);
+  background: var(--action);
+  border-color: var(--action);
   box-shadow: 0 4px 14px rgba(242, 106, 33, 0.35);
 }
 .player-btn-primary:hover {
-  background: var(--orange-hover);
-  border-color: var(--orange-hover);
+  background: var(--action-hover);
+  border-color: var(--action-hover);
 }
 .player-stats {
   display: flex;
   align-items: center;
   gap: 16px;
   color: #94A3B8;
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 500;
 }
 .player-stats span {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 4px;
 }
 .badge-live {
   background: rgba(30, 122, 60, 0.25);
-  color: #4ADE80;
+  color: var(--green-text);
   border: 1px solid rgba(30, 122, 60, 0.5);
-  padding: 4px 10px;
+  padding: 4px 8px;
   border-radius: 6px;
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.5px;
 }
@@ -513,7 +513,7 @@ a {
    ============================================================ */
 .chapters-bar {
   background: #0B0F19;
-  padding: 14px 20px;
+  padding: 12px 16px;
   border-top: 1px solid rgba(255, 255, 255, 0.05);
   display: flex;
   gap: 8px;
@@ -524,9 +524,9 @@ a {
   background: rgba(255, 255, 255, 0.05);
   border: 1px solid rgba(255, 255, 255, 0.08);
   color: #CBD5E1;
-  padding: 8px 14px;
-  border-radius: 10px;
-  font-size: 12.5px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 12px;
   font-weight: 600;
   white-space: nowrap;
   cursor: pointer;
@@ -537,15 +537,15 @@ a {
 }
 .chapter-pill:hover, .chapter-pill.active {
   background: rgba(242, 106, 33, 0.2);
-  border-color: var(--orange);
+  border-color: var(--action);
   color: white;
 }
 .chapter-time {
   background: rgba(0, 0, 0, 0.4);
-  color: var(--orange);
-  padding: 2px 6px;
+  color: var(--orange-text);
+  padding: 2px 4px;
   border-radius: 4px;
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
   font-family: monospace;
 }
@@ -554,32 +554,32 @@ a {
    STORYLINE & VISUAL BREAKDOWN SECTION
    ============================================================ */
 .breakdown-section {
-  padding: 50px 0 70px;
+  padding: 48px 0 64px;
 }
 .section-heading {
-  margin-bottom: 36px;
+  margin-bottom: 32px;
 }
 .section-tag {
-  color: var(--orange);
+  color: var(--orange-text);
   font-size: 12px;
-  font-weight: 800;
+  font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 1px;
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 4px;
   margin-bottom: 8px;
 }
 .section-title {
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
   font-size: 30px;
   font-weight: 700;
   color: var(--text-main);
-  margin-bottom: 10px;
+  margin-bottom: 8px;
 }
 .section-subtitle {
   color: var(--text-muted);
-  font-size: 15px;
+  font-size: 16px;
   max-width: 720px;
 }
 
@@ -592,7 +592,7 @@ a {
 .scene-card {
   background: var(--bg-surface);
   border: 1px solid var(--border-light);
-  border-radius: 18px;
+  border-radius: 16px;
   overflow: hidden;
   box-shadow: var(--shadow-card);
   transition: all var(--dur-fast) var(--ease-spring);
@@ -628,51 +628,51 @@ a {
   background: rgba(0, 0, 0, 0.75);
   backdrop-filter: blur(8px);
   color: white;
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
-  padding: 4px 10px;
+  padding: 4px 8px;
   border-radius: 6px;
   border: 1px solid rgba(255, 255, 255, 0.2);
   display: inline-flex;
   align-items: center;
-  gap: 5px;
+  gap: 4px;
 }
 .scene-badge-pill {
   position: absolute;
   top: 12px;
   right: 12px;
-  background: var(--orange);
+  background: var(--action);
   color: white;
-  font-size: 10.5px;
-  font-weight: 800;
-  padding: 4px 10px;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 8px;
   border-radius: 6px;
   text-transform: uppercase;
   letter-spacing: 0.5px;
 }
 .scene-body {
-  padding: 20px;
+  padding: 16px;
   flex: 1;
   display: flex;
   flex-direction: column;
 }
 .scene-number {
-  font-size: 11.5px;
-  font-weight: 800;
-  color: var(--orange);
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--orange-text);
   text-transform: uppercase;
   letter-spacing: 0.8px;
-  margin-bottom: 6px;
+  margin-bottom: 4px;
 }
 .scene-title {
-  font-size: 17px;
+  font-size: 18px;
   font-weight: 700;
   color: var(--text-main);
   margin-bottom: 8px;
   line-height: 1.35;
 }
 .scene-desc {
-  font-size: 13.5px;
+  font-size: 14px;
   color: var(--text-muted);
   line-height: 1.6;
   margin-bottom: 16px;
@@ -682,11 +682,11 @@ a {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding-top: 14px;
+  padding-top: 12px;
   border-top: 1px solid var(--border-light);
-  font-size: 12.5px;
+  font-size: 12px;
   font-weight: 600;
-  color: var(--orange);
+  color: var(--orange-text);
 }
 
 /* ============================================================
@@ -695,7 +695,7 @@ a {
 .specs-card {
   background: white;
   border: 1px solid var(--border-light);
-  border-radius: 20px;
+  border-radius: 16px;
   padding: 32px;
   box-shadow: var(--shadow-card);
   margin-top: 48px;
@@ -703,7 +703,7 @@ a {
 .specs-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 20px;
+  gap: 16px;
   margin-top: 24px;
 }
 .spec-item {
@@ -718,10 +718,10 @@ a {
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.6px;
-  margin-bottom: 6px;
+  margin-bottom: 4px;
   display: flex;
   align-items: center;
-  gap: 6px;
+  gap: 4px;
 }
 .spec-val {
   font-size: 16px;
@@ -733,22 +733,22 @@ a {
    CALL TO ACTION BANNER
    ============================================================ */
 .cta-banner {
-  background: linear-gradient(135deg, #1C1917 0%, #292524 100%);
+  background: linear-gradient(#1C1917, #1C1917);
   color: white;
-  border-radius: 20px;
-  padding: 36px 40px;
+  border-radius: 16px;
+  padding: 32px 40px;
   margin-top: 48px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 28px;
+  gap: 24px;
   flex-wrap: wrap;
-  border-left: 6px solid var(--orange);
+  border: 1px solid var(--action);
 }
 .cta-title {
-  font-size: 22px;
+  font-size: 24px;
   font-weight: 700;
-  margin-bottom: 6px;
+  margin-bottom: 4px;
 }
 .cta-desc {
   font-size: 14px;
@@ -767,9 +767,9 @@ a {
 .main-footer {
   background: #18181B;
   color: #A1A1AA;
-  padding: 60px 0 30px;
-  font-size: 13.5px;
-  border-top: 4px solid var(--orange);
+  padding: 64px 0 32px;
+  font-size: 14px;
+  border-top: 4px solid var(--action);
 }
 .footer-grid {
   display: grid;
@@ -783,7 +783,7 @@ a {
   font-weight: 700;
   letter-spacing: 0.5px;
   text-transform: uppercase;
-  margin-bottom: 18px;
+  margin-bottom: 16px;
   position: relative;
   padding-bottom: 8px;
 }
@@ -794,13 +794,13 @@ a {
   bottom: 0;
   width: 24px;
   height: 2px;
-  background: var(--orange);
+  background: var(--action);
 }
 .footer-links {
   list-style: none;
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 8px;
 }
 .footer-links a {
   color: #A1A1AA;
@@ -809,7 +809,7 @@ a {
   align-items: center;
 }
 .footer-links a:hover {
-  color: var(--orange);
+  color: var(--orange-text);
   transform: translateX(3px);
 }
 .footer-bottom {
@@ -820,7 +820,7 @@ a {
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 16px;
-  font-size: 12.5px;
+  font-size: 12px;
   color: #71717A;
 }
 
@@ -831,15 +831,15 @@ a {
   right: 24px;
   background: #18181B;
   color: white;
-  padding: 12px 20px;
+  padding: 12px 16px;
   border-radius: 12px;
-  border: 1px solid var(--orange);
+  border: 1px solid var(--action);
   box-shadow: 0 10px 25px rgba(0,0,0,0.3);
-  font-size: 13.5px;
+  font-size: 14px;
   font-weight: 600;
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
   transform: translateY(100px);
   opacity: 0;
   transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
@@ -853,63 +853,63 @@ a {
 @media (max-width: 900px) {
   .main-nav { display: none; }
   .burger-btn { display: flex; }
-  .video-title { font-size: 28px; }
-  .footer-grid { grid-template-columns: 1fr; gap: 30px; }
+  .video-title { font-size: 30px; }
+  .footer-grid { grid-template-columns: 1fr; gap: 32px; }
   .timeline-grid { grid-template-columns: 1fr; }
 }
 </style>
+<link rel="stylesheet" href="assets/uniform-site.css">
+<script src="assets/demo-store.js"></script>
 </head>
 <body>
 
-<!-- Flash Bar Uniforme -->
+<!-- Top Bar Alertes Flash Uniforme -->
 <div class="flash-bar">
   <div class="flash-label">
-    <div class="flash-pulse"></div>
-    FLASH INFO
+    <span class="flash-pulse"></span>
+    SODEXAM FLASH
   </div>
   <div class="flash-track">
-    <span><strong>VIDÉO OFFICIELLE</strong> — Synthèse institutionnelle 30s en Full HD 1080p disponible au visionnage et au téléchargement</span>
-    <span><strong>MÉTÉOROLOGIE</strong> — Suivi en continu des 14 stations synoptiques de Côte d'Ivoire &amp; vigilance Vigiclim H24</span>
-    <span><strong>AÉROPORTS</strong> — Modernisation des 11 plates-formes régionales sous l'égide de la SODEXAM</span>
-    <span><strong>CERMA</strong> — Centre d'Examens Médicaux du Personnel Navigant certifié &amp; ouvert à la population</span>
+    <span>Monsieur Abdul Adam SYLLA officiellement confirmé Directeur Général de la SODEXAM par le Conseil d'Administration</span>
+    <span>Inauguration du nouveau siège « Général Abdoulaye Coulibaly » : 28 ans d'excellence aéroportuaire et météorologique</span>
+    <span>Avis météorologique national — Suivez les bulletins météo quotidiens et la vigilance VIGICLIM</span>
+    <span>Modernisation des plates-formes aéroportuaires régionales : focus sur San Pedro, Bouaké, Korhogo et Kong</span>
+    <span>Programme de bourses Dominique Ouattara : la SODEXAM accompagne 20 nouvelles bachelières vers l'aviation civile</span>
   </div>
 </div>
 
-<!-- Header Uniforme -->
+<!-- Header Principal Uniforme -->
 <header class="main-header">
   <div class="container header-inner">
     <a href="index.html" class="logo-wrap" title="SODEXAM — Retour à l'accueil">
-      <img src="images/logo-sodexam.png" alt="SODEXAM Logo Officiel" class="header-logo-img">
+      <img src="images/logo-sodexam.webp" alt="SODEXAM Logo Officiel" class="header-logo-img">
     </a>
 
-    <nav class="main-nav">
+    <nav class="main-nav" aria-label="Navigation principale">
       <a href="index.html" class="nav-link">
-        <i class="fa-solid fa-house" style="font-size:12px;"></i> Accueil
+        <i class="ph-bold ph-house" style="font-size:12px;"></i> Accueil
       </a>
-      
-      <!-- Qui sommes-nous -->
+
       <div class="nav-item-dropdown">
         <a href="presentation.html" class="nav-link active">
-          Qui sommes-nous <span class="chev"><i class="fa-solid fa-chevron-down"></i></span>
+          Qui sommes-nous <span class="chev"><i class="ph-bold ph-caret-down"></i></span>
         </a>
         <div class="dropdown-panel">
           <a href="presentation.html">Présentation de la SODEXAM</a>
-          <a href="video-presentation.html" class="active-item"><i class="fa-solid fa-play" style="font-size:11px; margin-right:6px; color:var(--orange);"></i> Vidéo Officielle (30s)</a>
+          <a href="video-presentation.html" class="active-item"><i class="ph-bold ph-play" style="font-size:12px; color:var(--orange-text);"></i> Vidéo Officielle (30s)</a>
           <a href="mot-du-dg.html">Mot du Directeur Général</a>
           <a href="gouvernance.html">Conseil d'Administration</a>
           <a href="comite-direction.html">Comité de Direction</a>
         </div>
       </div>
 
-      <!-- Aéroports -->
       <a href="navigation-aeroports.html" class="nav-link">
         Aéroports
       </a>
 
-      <!-- Météorologie -->
       <div class="nav-item-dropdown">
         <a href="meteo.html" class="nav-link">
-          Météorologie <span class="chev"><i class="fa-solid fa-chevron-down"></i></span>
+          Météorologie <span class="chev"><i class="ph-bold ph-caret-down"></i></span>
         </a>
         <div class="dropdown-panel">
           <a href="meteo.html">Météo (Prévisions &amp; Vigilance)</a>
@@ -918,10 +918,9 @@ a {
         </div>
       </div>
 
-      <!-- Médecine (CERMA) -->
       <div class="nav-item-dropdown">
         <a href="presentation-cerma.html" class="nav-link">
-          Médecine <span class="chev"><i class="fa-solid fa-chevron-down"></i></span>
+          Médecine <span class="chev"><i class="ph-bold ph-caret-down"></i></span>
         </a>
         <div class="dropdown-panel">
           <a href="presentation-cerma.html">Présentation du CERMA</a>
@@ -929,10 +928,9 @@ a {
         </div>
       </div>
 
-      <!-- Actualités -->
       <div class="nav-item-dropdown">
         <a href="actualites.html" class="nav-link">
-          Actualités <span class="chev"><i class="fa-solid fa-chevron-down"></i></span>
+          Actualités <span class="chev"><i class="ph-bold ph-caret-down"></i></span>
         </a>
         <div class="dropdown-panel">
           <a href="actualites.html">Toutes les actualités (15)</a>
@@ -940,384 +938,136 @@ a {
         </div>
       </div>
 
-      <!-- Contact -->
       <a href="contact.html" class="nav-link">
         Contact
       </a>
     </nav>
 
     <div class="header-actions">
-      <a href="video/sodexam-presentation-30s.mp4" download="sodexam-presentation-30s.mp4" class="player-btn player-btn-primary" style="padding:7px 14px; font-size:12.5px;">
-        <i class="fa-solid fa-download"></i> Télécharger MP4
-      </a>
-      <button class="burger-btn" id="burgerToggle" aria-label="Menu Mobile">
+      <button type="button" class="burger-btn" id="burgerToggle" aria-label="Ouvrir le menu mobile" aria-controls="mobileDrawer" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
     </div>
   </div>
 </header>
 
-<!-- Mobile Drawer -->
-<div class="mobile-drawer" id="mobileDrawer">
+<!-- Mobile Drawer Backdrop & Menu Uniforme -->
+<div class="mobile-drawer-backdrop" id="mobileDrawerBackdrop"></div>
+<aside class="mobile-drawer" id="mobileDrawer" aria-label="Menu mobile" aria-hidden="true">
   <div class="drawer-header">
-    <img src="images/logo-sodexam.png" alt="SODEXAM" class="header-logo-img">
-    <button class="drawer-close" id="drawerClose" aria-label="Fermer le menu"><i class="fa-solid fa-xmark"></i></button>
+    <a href="index.html" title="SODEXAM"><img src="images/logo-sodexam.webp" alt="SODEXAM" class="header-logo-img"></a>
+    <button type="button" class="drawer-close" id="drawerClose" aria-label="Fermer le menu"><i class="ph-bold ph-x"></i></button>
   </div>
-  <div class="drawer-links">
-    <a href="index.html"><i class="fa-solid fa-house"></i> Accueil</a>
-    <div style="padding: 8px 16px; font-size:11px; font-weight:800; text-transform:uppercase; color:var(--orange); letter-spacing:1px;">Qui sommes-nous</div>
-    <a href="presentation.html" style="padding-left:28px;"><i class="fa-solid fa-building"></i> Présentation de la SODEXAM</a>
-    <a href="video-presentation.html" class="active" style="padding-left:28px;"><i class="fa-solid fa-play"></i> Vidéo Officielle (30s)</a>
-    <a href="mot-du-dg.html" style="padding-left:28px;"><i class="fa-solid fa-user-tie"></i> Mot du Directeur Général</a>
-    <a href="gouvernance.html" style="padding-left:28px;"><i class="fa-solid fa-users-gear"></i> Conseil d'Administration</a>
-    <a href="comite-direction.html" style="padding-left:28px;"><i class="fa-solid fa-sitemap"></i> Comité de Direction</a>
+  <nav class="drawer-links" aria-label="Navigation mobile">
+    <a href="index.html"><i class="ph-bold ph-house"></i> Accueil</a>
 
-    <div style="padding: 8px 16px; font-size:11px; font-weight:800; text-transform:uppercase; color:var(--orange); letter-spacing:1px;">Aviation &amp; Navigation</div>
-    <a href="navigation-aeroports.html"><i class="fa-solid fa-plane-departure"></i> Aéroports de Côte d'Ivoire</a>
+    <div class="drawer-section-label">Qui sommes-nous</div>
+    <a href="presentation.html" class="sub-link"><i class="ph-bold ph-buildings"></i> Présentation de la SODEXAM</a>
+    <a href="video-presentation.html" class="sub-link active"><i class="ph-bold ph-play"></i> Vidéo Officielle (30s)</a>
+    <a href="mot-du-dg.html" class="sub-link"><i class="ph-bold ph-user"></i> Mot du Directeur Général</a>
+    <a href="gouvernance.html" class="sub-link"><i class="ph-bold ph-users-three"></i> Conseil d'Administration</a>
+    <a href="comite-direction.html" class="sub-link"><i class="ph-bold ph-tree-structure"></i> Comité de Direction</a>
 
-    <div style="padding: 8px 16px; font-size:11px; font-weight:800; text-transform:uppercase; color:var(--orange); letter-spacing:1px;">Météorologie</div>
-    <a href="meteo.html" style="padding-left:28px;"><i class="fa-solid fa-cloud-sun-rain"></i> Météo (Prévisions &amp; Vigilance)</a>
-    <a href="nos-stations.html" style="padding-left:28px;"><i class="fa-solid fa-tower-broadcast"></i> Nos stations</a>
-    <a href="documentation.html" style="padding-left:28px;"><i class="fa-solid fa-book"></i> Notre documentation</a>
+    <div class="drawer-section-label">Aviation &amp; Navigation</div>
+    <a href="navigation-aeroports.html"><i class="ph-bold ph-airplane-takeoff"></i> Aéroports de Côte d'Ivoire</a>
 
-    <div style="padding: 8px 16px; font-size:11px; font-weight:800; text-transform:uppercase; color:var(--orange); letter-spacing:1px;">Médecine (CERMA)</div>
-    <a href="presentation-cerma.html" style="padding-left:28px;"><i class="fa-solid fa-heart-pulse"></i> Présentation du CERMA</a>
-    <a href="prestations-cerma.html" style="padding-left:28px;"><i class="fa-solid fa-stethoscope"></i> Nos prestations</a>
+    <div class="drawer-section-label">Météorologie</div>
+    <a href="meteo.html" class="sub-link"><i class="ph-bold ph-cloud-rain"></i> Météo (Prévisions &amp; Vigilance)</a>
+    <a href="nos-stations.html" class="sub-link"><i class="ph-bold ph-broadcast"></i> Nos stations</a>
+    <a href="documentation.html" class="sub-link"><i class="ph-bold ph-book"></i> Notre documentation</a>
 
-    <div style="padding: 8px 16px; font-size:11px; font-weight:800; text-transform:uppercase; color:var(--orange); letter-spacing:1px;">Actualités &amp; Médias</div>
-    <a href="actualites.html" style="padding-left:28px;"><i class="fa-regular fa-newspaper"></i> Toutes les actualités</a>
-    <a href="magazine-aerien.html" style="padding-left:28px;"><i class="fa-solid fa-video"></i> Magazine L'Aérien</a>
+    <div class="drawer-section-label">Médecine (CERMA)</div>
+    <a href="presentation-cerma.html" class="sub-link"><i class="ph-bold ph-heartbeat"></i> Présentation du CERMA</a>
+    <a href="prestations-cerma.html" class="sub-link"><i class="ph-bold ph-stethoscope"></i> Nos prestations</a>
 
-    <a href="contact.html"><i class="fa-solid fa-envelope"></i> Contact</a>
-  </div>
-</div>
+    <div class="drawer-section-label">Actualités &amp; Médias</div>
+    <a href="actualites.html" class="sub-link"><i class="ph-bold ph-newspaper"></i> Toutes les actualités (15)</a>
+    <a href="magazine-aerien.html" class="sub-link"><i class="ph-bold ph-video-camera"></i> Magazine L'Aérien (Presse &amp; Vidéo)</a>
 
-<!-- Hero Video Section -->
-<section class="video-hero">
+    <a href="contact.html"><i class="ph-bold ph-envelope-simple"></i> Contact</a>
+  </nav>
+</aside>
+
+
+
+<!-- Vidéo de Présentation Officielle -->
+<main class="cinema-section" style="padding: 40px 0 48px;">
   <div class="container">
-    <div class="video-breadcrumb">
-      <a href="index.html"><i class="fa-solid fa-house"></i> Accueil</a>
-      <span><i class="fa-solid fa-chevron-right" style="font-size:10px;"></i></span>
-      <a href="presentation.html">Qui sommes-nous</a>
-      <span><i class="fa-solid fa-chevron-right" style="font-size:10px;"></i></span>
-      <span style="color:#FFFFFF; font-weight:600;">Vidéo de Présentation Officielle (30s)</span>
-    </div>
-
-    <div class="video-badge">
-      <i class="fa-solid fa-film"></i> Format Synthèse Institutionnelle • Full HD 1080p • 30 FPS
-    </div>
-    <h1 class="video-title">
-      Vidéo Officielle de Présentation — <span>SODEXAM</span>
-    </h1>
-    <p class="video-subtitle">
-      30 secondes d'immersion au cœur de l'établissement public régalien : gestion et modernisation des 11 aéroports régionaux, réseau météorologique national Vigiclim, et centre médical aéronautique de référence (CERMA).
-    </p>
-  </div>
-</section>
-
-<!-- Cinema Player Section -->
-<section class="cinema-section">
-  <div class="container">
-    <div class="cinema-container">
-      
-      <!-- Video Player -->
+    <div class="cinema-container" style="max-width: 1080px; margin: 0 auto;">
       <div class="player-wrapper">
         <video id="sodexamVideo" controls playsinline preload="auto" poster="video/snapshots/scene1.jpg">
           <source src="video/sodexam-presentation-30s.mp4" type="video/mp4">
           Votre navigateur ne prend pas en charge la balise vidéo HTML5.
         </video>
       </div>
-
-      <!-- Player Chapters Navigator -->
-      <div class="chapters-bar" id="chaptersBar">
-        <div class="chapter-pill active" onclick="seekVideo(0.0, this)">
-          <span class="chapter-time">00:00</span>
-          <span>1. Identité SODEXAM</span>
-        </div>
-        <div class="chapter-pill" onclick="seekVideo(5.5, this)">
-          <span class="chapter-time">00:05</span>
-          <span>2. 11 Aéroports Régionaux</span>
-        </div>
-        <div class="chapter-pill" onclick="seekVideo(11.5, this)">
-          <span class="chapter-time">00:11</span>
-          <span>3. Météorologie &amp; Vigiclim</span>
-        </div>
-        <div class="chapter-pill" onclick="seekVideo(17.5, this)">
-          <span class="chapter-time">00:17</span>
-          <span>4. Médecine Aéronautique CERMA</span>
-        </div>
-        <div class="chapter-pill" onclick="seekVideo(23.5, this)">
-          <span class="chapter-time">00:23</span>
-          <span>5. Portail Digital sodexam.ci</span>
-        </div>
-      </div>
-
-      <!-- Controls & Metadata Toolbar -->
-      <div class="player-toolbar">
-        <div class="player-actions-left">
-          <button class="player-btn player-btn-primary" id="playPauseBtn" onclick="togglePlay()">
-            <i class="fa-solid fa-play" id="playIcon"></i> <span id="playText">Lecture</span>
-          </button>
-          <button class="player-btn" onclick="restartVideo()">
-            <i class="fa-solid fa-rotate-left"></i> Recommencer
-          </button>
-          <a href="video/sodexam-presentation-30s.mp4" download="sodexam-presentation-30s.mp4" class="player-btn">
-            <i class="fa-solid fa-download"></i> Télécharger MP4 (10.8 Mo)
-          </a>
-          <button class="player-btn" onclick="copyVideoLink()">
-            <i class="fa-solid fa-share-nodes"></i> Partager
-          </button>
-        </div>
-
-        <div class="player-stats">
-          <span class="badge-live"><i class="fa-solid fa-circle" style="font-size:7px;"></i> 1080p • 30 FPS</span>
-          <span><i class="fa-solid fa-clock"></i> <span id="timecodeDisplay">00:00 / 00:30</span></span>
-        </div>
-      </div>
-
     </div>
-
-    <!-- Technical Specs & Quality Matrix -->
-    <div class="specs-card">
-      <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:16px;">
-        <div>
-          <span class="section-tag"><i class="fa-solid fa-microchip"></i> Données Techniques du Master</span>
-          <h2 style="font-size:22px; font-weight:700;">Fiche de Production &amp; Encodage Broadcast</h2>
-        </div>
-        <span class="badge-live" style="font-size:12px; padding:6px 12px;">ISO 9001:2015 Conforme</span>
-      </div>
-
-      <div class="specs-grid">
-        <div class="spec-item">
-          <div class="spec-label"><i class="fa-solid fa-tv"></i> Résolution &amp; Ratio</div>
-          <div class="spec-val">1920 × 1080 (Full HD 16:9)</div>
-        </div>
-        <div class="spec-item">
-          <div class="spec-label"><i class="fa-solid fa-gauge-high"></i> Fréquence d'Images</div>
-          <div class="spec-val">30.00 FPS (900 frames)</div>
-        </div>
-        <div class="spec-item">
-          <div class="spec-label"><i class="fa-solid fa-film"></i> Codec Vidéo</div>
-          <div class="spec-val">H.264 / AVC (yuv420p)</div>
-        </div>
-        <div class="spec-item">
-          <div class="spec-label"><i class="fa-solid fa-music"></i> Bande Sonore &amp; Codec</div>
-          <div class="spec-val">AAC Stéréo 44.1 kHz (192 kbps)</div>
-        </div>
-        <div class="spec-item">
-          <div class="spec-label"><i class="fa-solid fa-stopwatch"></i> Durée Exacte</div>
-          <div class="spec-val">30.00 Secondes</div>
-        </div>
-        <div class="spec-item">
-          <div class="spec-label"><i class="fa-solid fa-hard-drive"></i> Poids du Master</div>
-          <div class="spec-val">10.8 Mo (Fast Loading)</div>
-        </div>
-      </div>
-    </div>
-
   </div>
-</section>
+</main>
 
-<!-- Detailed Breakdown by Scene -->
-<section class="breakdown-section">
-  <div class="container">
-    
-    <div class="section-heading">
-      <span class="section-tag"><i class="fa-solid fa-layer-group"></i> Découpage Séquentiel</span>
-      <h2 class="section-title">Les 5 Tableaux Thématiques de la Vidéo</h2>
-      <p class="section-subtitle">
-        Chaque scène a été minutieusement calibrée pour valoriser les missions souveraines de la SODEXAM, rythmée par la partition musicale originale d'entreprise. Cliquez sur une carte pour lancer la scène directement dans le lecteur.
-      </p>
-    </div>
-
-    <div class="timeline-grid">
-
-      <!-- Scène 1 -->
-      <div class="scene-card" onclick="seekVideo(0.0)">
-        <div class="scene-thumb-wrap">
-          <img src="video/snapshots/scene1.jpg" alt="Scène 1 : Identité Républicaine">
-          <span class="scene-badge-time"><i class="fa-solid fa-play" style="font-size:9px;"></i> 00:00 - 00:05.5</span>
-          <span class="scene-badge-pill">Introduction</span>
-        </div>
-        <div class="scene-body">
-          <div class="scene-number">Scène 01 • Introduction Officielle</div>
-          <h3 class="scene-title">Identité Républicaine &amp; Siège Social</h3>
-          <p class="scene-desc">
-            Présentation du logo officiel SODEXAM, des armoiries républicaines et de l'Immeuble Général Abdoulaye Coulibaly à Port-Bouët. Rappel de la création par décret n°97-228.
-          </p>
-          <div class="scene-footer">
-            <span>Décret n°97-228 • Abidjan</span>
-            <span><i class="fa-solid fa-arrow-right"></i> Lire la séquence</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Scène 2 -->
-      <div class="scene-card" onclick="seekVideo(5.5)">
-        <div class="scene-thumb-wrap">
-          <img src="video/snapshots/scene2.jpg" alt="Scène 2 : Aéroports & Navigation">
-          <span class="scene-badge-time"><i class="fa-solid fa-play" style="font-size:9px;"></i> 00:05.5 - 00:11.5</span>
-          <span class="scene-badge-pill">Pôle 01</span>
-        </div>
-        <div class="scene-body">
-          <div class="scene-number">Scène 02 • Aviation Civile</div>
-          <h3 class="scene-title">Les 11 Aéroports Régionaux &amp; Navigation</h3>
-          <p class="scene-desc">
-            Mise en lumière des plates-formes aéroportuaires stratégiques (Bouaké, Korhogo, San Pedro, Yamoussoukro, Man, Odienné) et de la sécurisation des pistes et trajectoires de vol.
-          </p>
-          <div class="scene-footer">
-            <span>11 plates-formes régionales</span>
-            <span><i class="fa-solid fa-arrow-right"></i> Lire la séquence</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Scène 3 -->
-      <div class="scene-card" onclick="seekVideo(11.5)">
-        <div class="scene-thumb-wrap">
-          <img src="video/snapshots/scene3.jpg" alt="Scène 3 : Météorologie & Vigiclim">
-          <span class="scene-badge-time"><i class="fa-solid fa-play" style="font-size:9px;"></i> 00:11.5 - 00:17.5</span>
-          <span class="scene-badge-pill">Pôle 02</span>
-        </div>
-        <div class="scene-body">
-          <div class="scene-number">Scène 03 • Météorologie Nationale</div>
-          <h3 class="scene-title">Réseau Synoptique &amp; Plateforme Vigiclim</h3>
-          <p class="scene-desc">
-            Direction de la Météorologie Nationale (DMN), surveillance H24 de 14 stations synoptiques maillant le territoire et diffusion des bulletins de vigilance météo et alertes orages.
-          </p>
-          <div class="scene-footer">
-            <span>14 stations synoptiques H24</span>
-            <span><i class="fa-solid fa-arrow-right"></i> Lire la séquence</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Scène 4 -->
-      <div class="scene-card" onclick="seekVideo(17.5)">
-        <div class="scene-thumb-wrap">
-          <img src="video/snapshots/scene4.jpg" alt="Scène 4 : Médecine Aéronautique & CERMA">
-          <span class="scene-badge-time"><i class="fa-solid fa-play" style="font-size:9px;"></i> 00:17.5 - 00:23.5</span>
-          <span class="scene-badge-pill">Pôle 03</span>
-        </div>
-        <div class="scene-body">
-          <div class="scene-number">Scène 04 • Pôle Santé &amp; Aéronautique</div>
-          <h3 class="scene-title">CERMA — Centre d'Examens Médicaux</h3>
-          <p class="scene-desc">
-            Visualisation du Département des Soins du CERMA. Examens d'aptitude médicale du personnel navigant technique et commercial, radiologie, cardiologie et bilans de santé complets.
-          </p>
-          <div class="scene-footer">
-            <span>Aptitude PN • Département des Soins</span>
-            <span><i class="fa-solid fa-arrow-right"></i> Lire la séquence</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Scène 5 -->
-      <div class="scene-card" onclick="seekVideo(23.5)">
-        <div class="scene-thumb-wrap">
-          <img src="video/snapshots/scene5.jpg" alt="Scène 5 : Portail Digital SODEXAM">
-          <span class="scene-badge-time"><i class="fa-solid fa-play" style="font-size:9px;"></i> 00:23.5 - 00:30.0</span>
-          <span class="scene-badge-pill">Conclusion</span>
-        </div>
-        <div class="scene-body">
-          <div class="scene-number">Scène 05 • Modernisation Digitale</div>
-          <h3 class="scene-title">Le Nouveau Portail Digital sodexam.ci</h3>
-          <p class="scene-desc">
-            Présentation du guichet numérique unifié réunissant cartes interactives des aéroports, prévisions météorologiques temps réel, documentation officielle et prises de rendez-vous CERMA.
-          </p>
-          <div class="scene-footer">
-            <span>Portail Web www.sodexam.ci</span>
-            <span><i class="fa-solid fa-arrow-right"></i> Lire la séquence</span>
-          </div>
-        </div>
-      </div>
-
-    </div>
-
-    <!-- Call To Action -->
-    <div class="cta-banner">
-      <div>
-        <h3 class="cta-title">Envie d'explorer le film institutionnel complet ?</h3>
-        <p class="cta-desc">
-          En complément de ce teaser synthétique de 30 secondes, visionnez également le grand reportage institutionnel de la SODEXAM sur notre chaîne officielle ou consultez la page de présentation complète.
-        </p>
-      </div>
-      <div class="cta-buttons">
-        <a href="presentation.html" class="player-btn player-btn-primary">
-          <i class="fa-solid fa-building"></i> Présentation Complète
-        </a>
-        <a href="https://www.youtube.com/watch?v=J6e_fO9LjsU" target="_blank" rel="noopener" class="player-btn">
-          <i class="fa-brands fa-youtube"></i> Grand Reportage YouTube
-        </a>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<!-- Footer Uniforme -->
-<footer class="main-footer">
+<!-- FOOTER UNIFORME SODEXAM -->
+<footer class="footer">
   <div class="container">
     <div class="footer-grid">
       <div>
-        <div style="margin-bottom:20px;">
+        <div style="margin-bottom:16px;">
           <a href="index.html" title="SODEXAM — Retour à l'accueil">
-            <img src="images/logo-sodexam.png" alt="SODEXAM" style="height: 48px; width: auto; display: block; filter: brightness(0) invert(1);">
+            <img src="images/logo-sodexam.webp" alt="SODEXAM" style="height: 46px; width: auto; display: block; filter: brightness(0) invert(1);">
           </a>
         </div>
-        <p style="line-height:1.7; margin-bottom:20px; color:#A8A29E; font-size:14px;">
+        <p style="line-height:1.7; margin-bottom:16px; color:var(--text-subtle); font-size:14px;">
           Société d'Exploitation et de Développement Aéroportuaire, Aéronautique et Météorologique de Côte d'Ivoire (Décret n°97-228 du 16 avril 1997). Établissement public garant de la sécurité aérienne et de la prévision météorologique nationale.
         </p>
-        <div style="display:flex; gap:12px; font-size:15px;">
-          <a href="https://www.facebook.com/sodexam.ci" target="_blank" rel="noopener" style="width:36px; height:36px; border-radius:50%; background:rgba(255,255,255,0.08); display:flex; align-items:center; justify-content:center; color:#CBD5E1;" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-          <a href="https://x.com/sodexam" target="_blank" rel="noopener" style="width:36px; height:36px; border-radius:50%; background:rgba(255,255,255,0.08); display:flex; align-items:center; justify-content:center; color:#CBD5E1;" title="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
-          <a href="https://www.linkedin.com/company/sodexam" target="_blank" rel="noopener" style="width:36px; height:36px; border-radius:50%; background:rgba(255,255,255,0.08); display:flex; align-items:center; justify-content:center; color:#CBD5E1;" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-          <a href="https://www.youtube.com/@sodexamci7057" target="_blank" rel="noopener" style="width:36px; height:36px; border-radius:50%; background:rgba(255,255,255,0.08); display:flex; align-items:center; justify-content:center; color:#CBD5E1;" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        <div style="display:flex; gap:12px; font-size:16px;">
+          <a href="https://www.facebook.com/sodexam.ci" target="_blank" rel="noopener" style="width:36px; height:36px; border-radius:50%; background:rgba(255,255,255,0.08); display:flex; align-items:center; justify-content:center; color:#CBD5E1; transition:all 0.2s;" title="Facebook"><i class="ph-bold ph-facebook-logo"></i></a>
+          <a href="https://x.com/sodexam" target="_blank" rel="noopener" style="width:36px; height:36px; border-radius:50%; background:rgba(255,255,255,0.08); display:flex; align-items:center; justify-content:center; color:#CBD5E1; transition:all 0.2s;" title="X (Twitter)"><i class="ph-bold ph-x-logo"></i></a>
+          <a href="https://www.linkedin.com/company/sodexam" target="_blank" rel="noopener" style="width:36px; height:36px; border-radius:50%; background:rgba(255,255,255,0.08); display:flex; align-items:center; justify-content:center; color:#CBD5E1; transition:all 0.2s;" title="LinkedIn"><i class="ph-bold ph-linkedin-logo"></i></a>
+          <a href="https://www.youtube.com/@sodexamci7057" target="_blank" rel="noopener" style="width:36px; height:36px; border-radius:50%; background:rgba(255,255,255,0.08); display:flex; align-items:center; justify-content:center; color:#CBD5E1; transition:all 0.2s;" title="YouTube"><i class="ph-bold ph-youtube-logo"></i></a>
         </div>
       </div>
 
       <div>
         <div class="footer-col-title">Navigation Institutionnelle</div>
         <ul class="footer-links">
-          <li><a href="index.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Accueil</a></li>
-          <li><a href="presentation.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Présentation &amp; Film SODEXAM</a></li>
-          <li><a href="video-presentation.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Vidéo Officielle (30s)</a></li>
-          <li><a href="mot-du-dg.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Mot du Directeur Général</a></li>
-          <li><a href="gouvernance.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Conseil d'Administration</a></li>
-          <li><a href="comite-direction.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Comité de Direction (CODIR)</a></li>
-          <li><a href="navigation-aeroports.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Aéroports de Côte d'Ivoire</a></li>
+          <li><a href="index.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Accueil</a></li>
+          <li><a href="presentation.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Présentation &amp; Film SODEXAM</a></li>
+          <li><a href="video-presentation.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Vidéo Officielle (30s)</a></li>
+          <li><a href="mot-du-dg.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Mot du Directeur Général</a></li>
+          <li><a href="gouvernance.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Conseil d'Administration</a></li>
+          <li><a href="comite-direction.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Comité de Direction (CODIR)</a></li>
+          <li><a href="navigation-aeroports.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Aéroports de Côte d'Ivoire</a></li>
         </ul>
       </div>
 
       <div>
         <div class="footer-col-title">Météorologie &amp; Médecine</div>
         <ul class="footer-links">
-          <li><a href="meteo.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Météo Prévisions &amp; Vigilance</a></li>
-          <li><a href="nos-stations.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Nos stations d'observation</a></li>
-          <li><a href="documentation.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Notre documentation officielle</a></li>
-          <li><a href="presentation-cerma.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Présentation du CERMA</a></li>
-          <li><a href="prestations-cerma.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Prestations médicales navigants</a></li>
-          <li><a href="documentation.html#iso9001"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Certification ISO 9001:2015</a></li>
+          <li><a href="meteo.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Météo Prévisions &amp; Vigilance</a></li>
+          <li><a href="nos-stations.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Nos stations d'observation</a></li>
+          <li><a href="documentation.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Notre documentation officielle</a></li>
+          <li><a href="presentation-cerma.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Présentation du CERMA</a></li>
+          <li><a href="prestations-cerma.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Prestations médicales navigants</a></li>
+          <li><a href="documentation.html#iso9001"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Certification ISO 9001:2015</a></li>
         </ul>
       </div>
 
       <div>
         <div class="footer-col-title">Actualités &amp; Contacts</div>
         <ul class="footer-links">
-          <li><a href="actualites.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Dernières Actualités</a></li>
-          <li><a href="magazine-aerien.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Magazine L'Aérien (Presse &amp; Vidéo)</a></li>
-          <li><a href="documentation.html#feux"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Bulletins Feux de Brousse</a></li>
-          <li><a href="documentation.html#decades"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Bulletins Décadaires Agrométéo</a></li>
-          <li><a href="contact.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Contact &amp; Service Presse</a></li>
-          <li><a href="contact.html#urgence"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Urgences Aéronautiques SSLIA</a></li>
+          <li><a href="actualites.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Dernières Actualités</a></li>
+          <li><a href="magazine-aerien.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Magazine L'Aérien (Presse &amp; Vidéo)</a></li>
+          <li><a href="documentation.html#feux"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Bulletins Feux de Brousse</a></li>
+          <li><a href="documentation.html#decades"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Bulletins Décadaires Agrométéo</a></li>
+          <li><a href="contact.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Contact &amp; Service Presse</a></li>
+          <li><a href="contact.html#urgence"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Urgences Aéronautiques SSLIA</a></li>
         </ul>
       </div>
     </div>
 
     <div class="footer-bottom">
       <div>&copy; 2026 SODEXAM — Tous droits réservés. République de Côte d'Ivoire.</div>
-      <div style="display:flex; gap:20px;">
+      <div style="display:flex; gap:16px; flex-wrap:wrap;">
         <a href="presentation.html">Mentions Légales</a>
+        <a href="admin/index.html" rel="nofollow">Espace administration</a>
         <a href="documentation.html">Réglementation &amp; Qualité</a>
         <a href="contact.html">Plan d'Accès</a>
       </div>
@@ -1325,134 +1075,7 @@ a {
   </div>
 </footer>
 
-<!-- Toast message box -->
-<div class="toast-msg" id="toastMsg">
-  <i class="fa-solid fa-circle-check" style="color:#22C55E; font-size:16px;"></i>
-  <span id="toastText">Lien de la vidéo copié dans le presse-papier !</span>
-</div>
-
-<script>
-// Mobile Drawer Logic
-const burgerToggle = document.getElementById('burgerToggle');
-const mobileDrawer = document.getElementById('mobileDrawer');
-const drawerClose = document.getElementById('drawerClose');
-
-if (burgerToggle && mobileDrawer) {
-  burgerToggle.addEventListener('click', () => {
-    mobileDrawer.classList.add('open');
-  });
-}
-if (drawerClose && mobileDrawer) {
-  drawerClose.addEventListener('click', () => {
-    mobileDrawer.classList.remove('open');
-  });
-}
-
-// Video Player Interactive Logic
-const video = document.getElementById('sodexamVideo');
-const playPauseBtn = document.getElementById('playPauseBtn');
-const playIcon = document.getElementById('playIcon');
-const playText = document.getElementById('playText');
-const timecodeDisplay = document.getElementById('timecodeDisplay');
-const chapterPills = document.querySelectorAll('.chapter-pill');
-
-function togglePlay() {
-  if (video.paused || video.ended) {
-    video.play();
-  } else {
-    video.pause();
-  }
-}
-
-function restartVideo() {
-  video.currentTime = 0;
-  video.play();
-}
-
-function seekVideo(seconds, element) {
-  video.currentTime = seconds;
-  video.play();
-  if (element) {
-    updateActiveChapter(element);
-  }
-  // Scroll to video if needed
-  video.scrollIntoView({ behavior: 'smooth', block: 'center' });
-}
-
-function updateActiveChapter(activeEl) {
-  chapterPills.forEach(p => p.classList.remove('active'));
-  if (activeEl) {
-    activeEl.classList.add('active');
-  }
-}
-
-function formatTime(s) {
-  const m = Math.floor(s / 60);
-  const sec = Math.floor(s % 60);
-  return `${m.toString().padStart(2, '0')}:${sec.toString().padStart(2, '0')}`;
-}
-
-video.addEventListener('play', () => {
-  if (playIcon) playIcon.className = 'fa-solid fa-pause';
-  if (playText) playText.textContent = 'Pause';
-});
-
-video.addEventListener('pause', () => {
-  if (playIcon) playIcon.className = 'fa-solid fa-play';
-  if (playText) playText.textContent = 'Lecture';
-});
-
-video.addEventListener('timeupdate', () => {
-  const curr = video.currentTime || 0;
-  const dur = video.duration || 30;
-  if (timecodeDisplay) {
-    timecodeDisplay.textContent = `${formatTime(curr)} / ${formatTime(dur)}`;
-  }
-
-  // Update active chapter based on time
-  const timestamps = [0, 5.5, 11.5, 17.5, 23.5];
-  let activeIdx = 0;
-  for (let i = timestamps.length - 1; i >= 0; i--) {
-    if (curr >= timestamps[i] - 0.2) {
-      activeIdx = i;
-      break;
-    }
-  }
-  chapterPills.forEach((p, idx) => {
-    if (idx === activeIdx) {
-      p.classList.add('active');
-    } else {
-      p.classList.remove('active');
-    }
-  });
-});
-
-// Toast / Share logic
-function copyVideoLink() {
-  const url = window.location.href;
-  if (navigator.clipboard) {
-    navigator.clipboard.writeText(url).then(() => {
-      showToast('Lien de la page copié dans le presse-papier !');
-    }).catch(() => {
-      showToast('Lien direct : ' + url);
-    });
-  } else {
-    showToast('Lien direct : ' + url);
-  }
-}
-
-function showToast(text) {
-  const toast = document.getElementById('toastMsg');
-  const toastText = document.getElementById('toastText');
-  if (toast && toastText) {
-    toastText.textContent = text;
-    toast.classList.add('show');
-    setTimeout(() => {
-      toast.classList.remove('show');
-    }, 3500);
-  }
-}
-</script>
-
+<script src="assets/uniform-site.js"></script>
 </body>
 </html>
+

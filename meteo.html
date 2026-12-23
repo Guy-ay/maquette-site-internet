@@ -7,8 +7,8 @@
 <meta name="description" content="Bulletin météorologique officiel de la Côte d'Ivoire par la SODEXAM (DMN). Prévisions heure par heure, météo à 10 jours, qualité de l'air, vigilance et radar de précipitations.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/phosphor/style.css" />
 <style>
 
 /* ============================================================
@@ -62,8 +62,8 @@
 .flash-label {
   background: #EF4444;
   color: white;
-  font-weight: 800;
-  font-size: 11px;
+  font-weight: 700;
+  font-size: 12px;
   padding: 0 16px;
   height: 100%;
   display: flex;
@@ -89,7 +89,7 @@
   display: flex;
   white-space: nowrap;
   animation: flashTicker 42s linear infinite;
-  font-size: 12.5px;
+  font-size: 12px;
   font-weight: 500;
   color: #F4F4F5;
 }
@@ -101,7 +101,7 @@
 }
 .flash-track span::before {
   content: "•";
-  color: var(--orange);
+  color: var(--orange-text);
   font-size: 18px;
   margin-right: 12px;
 }
@@ -128,7 +128,7 @@
   align-items: center;
   justify-content: space-between;
   height: 68px !important;
-  gap: 20px;
+  gap: 16px;
 }
 .logo-wrap {
   display: flex;
@@ -149,7 +149,7 @@
   gap: 4px;
 }
 .nav-link {
-  font-size: 13.5px;
+  font-size: 14px;
   font-weight: 600;
   color: var(--text-main);
   padding: 8px 12px;
@@ -157,11 +157,11 @@
   transition: all var(--dur-fast) var(--ease-spring);
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 4px;
   white-space: nowrap;
 }
 .nav-link:hover, .nav-link.active {
-  color: var(--orange);
+  color: var(--orange-text);
   background: var(--orange-subtle);
 }
 .nav-item-dropdown {
@@ -178,7 +178,7 @@
   left: 0;
   background: white;
   min-width: 260px;
-  border-radius: 14px;
+  border-radius: 12px;
   border: 1px solid var(--border-light);
   box-shadow: 0 20px 40px -10px rgba(28, 25, 23, 0.12);
   padding: 8px;
@@ -192,9 +192,9 @@
   gap: 2px;
 }
 .dropdown-panel a {
-  padding: 9px 14px;
+  padding: 8px 12px;
   border-radius: 8px;
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 600;
   color: var(--text-muted);
   transition: all var(--dur-fast) var(--ease-spring);
@@ -204,11 +204,11 @@
 }
 .dropdown-panel a:hover, .dropdown-panel a.active-item {
   background: var(--orange-subtle);
-  color: var(--orange);
+  color: var(--orange-text);
   transform: translateX(3px);
 }
 .chev {
-  font-size: 9px;
+  font-size: 12px;
   transition: transform var(--dur-fast);
   opacity: 0.6;
 }
@@ -225,7 +225,7 @@
   display: none;
   flex-direction: column;
   justify-content: center;
-  gap: 5px;
+  gap: 4px;
   width: 38px;
   height: 38px;
   border: 1px solid var(--border-light);
@@ -288,14 +288,14 @@
 .drawer-links {
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 4px;
 }
 .drawer-links a {
   display: flex;
   align-items: center;
   gap: 12px;
-  padding: 10px 14px;
-  border-radius: 10px;
+  padding: 8px 12px;
+  border-radius: 8px;
   font-size: 14px;
   font-weight: 600;
   color: var(--text-main);
@@ -304,7 +304,7 @@
 }
 .drawer-links a.active, .drawer-links a:hover {
   background: var(--orange-subtle);
-  color: var(--orange);
+  color: var(--orange-text);
 }
 
 /* ============================================================
@@ -312,10 +312,10 @@
    ============================================================ */
 .footer {
   background: #18181B;
-  color: #A8A29E;
-  padding: 64px 0 28px;
+  color: var(--text-subtle);
+  padding: 64px 0 24px;
   font-size: 14px;
-  border-top: 3px solid var(--orange);
+  border-top: 3px solid var(--action);
 }
 .footer-grid {
   display: grid;
@@ -327,7 +327,7 @@
   color: white;
   font-size: 16px;
   font-weight: 700;
-  margin-bottom: 20px;
+  margin-bottom: 16px;
   position: relative;
   padding-bottom: 8px;
 }
@@ -338,42 +338,42 @@
   left: 0;
   width: 30px;
   height: 2px;
-  background: var(--orange);
+  background: var(--action);
 }
 .footer-links {
   list-style: none;
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 8px;
   padding: 0;
   margin: 0;
 }
 .footer-links a {
-  color: #A8A29E;
+  color: var(--text-subtle);
   transition: all var(--dur-fast) var(--ease-spring);
   display: inline-block;
 }
 .footer-links a:hover {
-  color: var(--orange);
+  color: var(--orange-text);
   transform: translateX(4px);
 }
 .footer-bottom {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding-top: 28px;
+  padding-top: 24px;
   border-top: 1px solid rgba(255,255,255,0.08);
-  font-size: 13px;
+  font-size: 14px;
   flex-wrap: wrap;
   gap: 16px;
   color: #57534E;
 }
 .footer-bottom a {
-  color: #A8A29E;
+  color: var(--text-subtle);
   transition: color var(--dur-fast);
 }
 .footer-bottom a:hover {
-  color: var(--orange);
+  color: var(--orange-text);
 }
 
 @media (max-width: 991px) {
@@ -398,10 +398,10 @@ body {
 
 /* Hero Météo */
 .meteo-hero {
-  background: linear-gradient(135deg, #18181B 0%, #27201C 60%, #1C1917 100%);
+  background: linear-gradient(#18181B, #18181B);
   color: white;
-  padding: 44px 0 36px;
-  border-bottom: 3px solid var(--orange);
+  padding: 40px 0 32px;
+  border-bottom: 3px solid var(--action);
   position: relative;
   overflow: hidden;
 }
@@ -409,8 +409,8 @@ body {
   content: "";
   position: absolute;
   inset: 0;
-  background: radial-gradient(circle at 85% 20%, rgba(242, 106, 33, 0.25) 0%, transparent 55%),
-              radial-gradient(circle at 15% 80%, rgba(30, 122, 60, 0.2) 0%, transparent 50%);
+  background: linear-gradient(transparent, transparent),
+              linear-gradient(transparent, transparent);
   pointer-events: none;
 }
 
@@ -418,19 +418,19 @@ body {
 .city-selector-bar {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
   overflow-x: auto;
   padding-bottom: 8px;
-  margin-bottom: 28px;
+  margin-bottom: 24px;
   scrollbar-width: none;
 }
 .city-pill {
   background: rgba(255, 255, 255, 0.1);
   border: 1px solid rgba(255, 255, 255, 0.15);
   color: white;
-  padding: 8px 18px;
+  padding: 8px 16px;
   border-radius: 9999px;
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 700;
   cursor: pointer;
   white-space: nowrap;
@@ -440,8 +440,8 @@ body {
   gap: 8px;
 }
 .city-pill:hover, .city-pill.active {
-  background: var(--orange);
-  border-color: var(--orange);
+  background: var(--action);
+  border-color: var(--action);
   color: white;
   transform: translateY(-2px);
   box-shadow: 0 8px 20px rgba(242, 106, 33, 0.3);
@@ -453,7 +453,7 @@ body {
   border-radius: 24px;
   border: 1px solid var(--border-light);
   box-shadow: var(--shadow-bezel);
-  padding: 36px 40px;
+  padding: 32px 40px;
   margin-top: -24px;
   position: relative;
   z-index: 10;
@@ -463,50 +463,50 @@ body {
 .weather-header-grid {
   display: grid;
   grid-template-columns: 1.2fr 1fr;
-  gap: 36px;
+  gap: 32px;
   align-items: center;
   padding-bottom: 32px;
   border-bottom: 1px solid var(--border-light);
 }
 
 .current-temp-huge {
-  font-size: clamp(3.5rem, 6vw, 5.5rem);
-  font-weight: 800;
+  font-size: clamp(60px, 6vw, 96px);
+  font-weight: 700;
   line-height: 1;
   color: #1C1917;
   letter-spacing: -2px;
 }
 .current-temp-unit {
-  font-size: 2.2rem;
+  font-size: 36px;
   font-weight: 600;
-  color: var(--orange);
+  color: var(--orange-text);
   vertical-align: top;
 }
 
 .weather-condition-title {
   font-size: 24px;
-  font-weight: 800;
+  font-weight: 700;
   color: #1C1917;
-  margin-bottom: 6px;
+  margin-bottom: 4px;
 }
 .weather-feels-like {
-  font-size: 14.5px;
+  font-size: 14px;
   color: var(--text-muted);
   font-weight: 500;
 }
 
 /* Frise horaire 24h */
 .hourly-scroll-container {
-  padding: 28px 0;
+  padding: 24px 0;
   border-bottom: 1px solid var(--border-light);
 }
 .hourly-title {
-  font-size: 15px;
-  font-weight: 800;
+  font-size: 16px;
+  font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 1px;
   color: var(--text-muted);
-  margin-bottom: 18px;
+  margin-bottom: 16px;
   display: flex;
   align-items: center;
   gap: 8px;
@@ -522,7 +522,7 @@ body {
   background: var(--bg-subtle);
   border: 1px solid var(--border-light);
   border-radius: 16px;
-  padding: 16px 14px;
+  padding: 16px 12px;
   min-width: 90px;
   text-align: center;
   display: flex;
@@ -538,28 +538,28 @@ body {
 }
 .hourly-item:hover {
   transform: translateY(-3px);
-  border-color: var(--orange);
+  border-color: var(--action);
 }
 .hourly-time { font-size: 12px; font-weight: 700; color: var(--text-muted); }
-.hourly-icon { font-size: 22px; color: var(--orange); }
-.hourly-temp { font-size: 16px; font-weight: 800; color: #1C1917; }
-.hourly-rain { font-size: 11px; font-weight: 700; color: #0284C7; }
+.hourly-icon { font-size: 24px; color: var(--orange-text); }
+.hourly-temp { font-size: 16px; font-weight: 700; color: #1C1917; }
+.hourly-rain { font-size: 12px; font-weight: 700; color: var(--blue-text); }
 
 /* Grille des indicateurs environnementaux */
 .metrics-bento-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 18px;
+  gap: 16px;
   margin-top: 32px;
 }
 .metric-box {
   background: var(--bg-subtle);
   border: 1px solid var(--border-light);
   border-radius: 16px;
-  padding: 18px 20px;
+  padding: 16px 16px;
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 4px;
   transition: all 0.2s ease;
 }
 .metric-box:hover {
@@ -569,7 +569,7 @@ body {
   box-shadow: 0 10px 25px rgba(0,0,0,0.04);
 }
 .metric-box-label {
-  font-size: 11.5px;
+  font-size: 12px;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.8px;
@@ -579,8 +579,8 @@ body {
   gap: 8px;
 }
 .metric-box-val {
-  font-size: 22px;
-  font-weight: 800;
+  font-size: 24px;
+  font-weight: 700;
   color: #1C1917;
 }
 .metric-box-sub {
@@ -596,7 +596,7 @@ body {
 .forecast-table-card {
   background: white;
   border: 1px solid var(--border-light);
-  border-radius: 20px;
+  border-radius: 16px;
   padding: 24px 32px;
   box-shadow: var(--shadow-card);
 }
@@ -604,17 +604,17 @@ body {
   display: grid;
   grid-template-columns: 160px 80px 1fr 140px;
   align-items: center;
-  padding: 14px 0;
+  padding: 12px 0;
   border-bottom: 1px solid var(--border-light);
 }
 .daily-row:last-child { border-bottom: none; }
 .daily-day { font-size: 14px; font-weight: 700; color: #1C1917; }
-.daily-icon { font-size: 20px; color: var(--orange); }
+.daily-icon { font-size: 20px; color: var(--orange-text); }
 .daily-bar-wrap {
   display: flex;
   align-items: center;
   gap: 12px;
-  font-size: 13.5px;
+  font-size: 14px;
   font-weight: 700;
 }
 .daily-temp-bar {
@@ -627,28 +627,28 @@ body {
 .daily-rain-prob {
   font-size: 12px;
   font-weight: 700;
-  color: #0284C7;
+  color: var(--blue-text);
   text-align: right;
 }
 
 /* ÉCHELLE DE VIGILANCE MÉTÉO (Transférée depuis Accueil) */
 .vigilance-widget-section {
-  margin: 56px 0;
+  margin: 48px 0;
   background: white;
   border: 1px solid var(--border-light);
   border-radius: 24px;
-  padding: 36px 40px;
+  padding: 32px 40px;
   box-shadow: var(--shadow-card);
 }
 .vigilance-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 18px;
+  gap: 16px;
   margin-top: 24px;
 }
 .vigilance-box {
   border-radius: 16px;
-  padding: 20px;
+  padding: 16px;
   display: flex;
   flex-direction: column;
   gap: 8px;
@@ -656,26 +656,26 @@ body {
 }
 .vig-vert { background: rgba(30, 122, 60, 0.08); border-color: #1E7A3C; }
 .vig-jaune { background: rgba(234, 179, 8, 0.1); border-color: #EAB308; }
-.vig-orange { background: rgba(242, 106, 33, 0.1); border-color: #F26A21; }
+.vig-orange { background: rgba(242, 106, 33, 0.1); border-color: var(--action); }
 .vig-rouge { background: rgba(239, 68, 68, 0.1); border-color: #EF4444; }
 
 .vig-badge {
   display: inline-block;
-  font-size: 11px;
-  font-weight: 800;
+  font-size: 12px;
+  font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.8px;
-  padding: 3px 10px;
+  padding: 2px 8px;
   border-radius: 9999px;
   width: fit-content;
 }
 .vig-vert .vig-badge { background: #1E7A3C; color: white; }
-.vig-jaune .vig-badge { background: #CA8A04; color: white; }
-.vig-orange .vig-badge { background: #EA580C; color: white; }
+.vig-jaune .vig-badge { background: #A16207; color: white; }
+.vig-orange .vig-badge { background: var(--action-hover); color: white; }
 .vig-rouge .vig-badge { background: #DC2626; color: white; }
 
-.vig-title { font-size: 15px; font-weight: 800; color: #1C1917; }
-.vig-desc { font-size: 12.5px; color: var(--text-muted); line-height: 1.5; }
+.vig-title { font-size: 16px; font-weight: 700; color: #1C1917; }
+.vig-desc { font-size: 12px; color: var(--text-muted); line-height: 1.5; }
 
 @media (max-width: 991px) {
   .weather-header-grid { grid-template-columns: 1fr; }
@@ -686,14 +686,16 @@ body {
 @media (max-width: 640px) {
   .metrics-bento-grid { grid-template-columns: 1fr; }
   .vigilance-grid { grid-template-columns: 1fr; }
-  .msn-weather-board { padding: 24px 20px; }
-  .vigilance-widget-section { padding: 24px 20px; }
+  .msn-weather-board { padding: 24px 16px; }
+  .vigilance-widget-section { padding: 24px 16px; }
 }
 </style>
+<link rel="stylesheet" href="assets/uniform-site.css">
+<script src="assets/demo-store.js"></script>
 </head>
 <body>
 
-<!-- Top Bar Alertes Flash -->
+<!-- Top Bar Alertes Flash Uniforme -->
 <div class="flash-bar">
   <div class="flash-label">
     <span class="flash-pulse"></span>
@@ -702,46 +704,44 @@ body {
   <div class="flash-track">
     <span>Monsieur Abdul Adam SYLLA officiellement confirmé Directeur Général de la SODEXAM par le Conseil d'Administration</span>
     <span>Inauguration du nouveau siège « Général Abdoulaye Coulibaly » : 28 ans d'excellence aéroportuaire et météorologique</span>
-    <span>Avis de fortes pluies orageuses sur le Littoral et le Sud-Forestier — Suivez les bulletins météo quotidiens</span>
-    <span>Modernisation des plates-formes aéroportuaires régionales : focus sur l'Aéroport de San Pedro et de Kong</span>
+    <span>Avis météorologique national — Suivez les bulletins météo quotidiens et la vigilance VIGICLIM</span>
+    <span>Modernisation des plates-formes aéroportuaires régionales : focus sur San Pedro, Bouaké, Korhogo et Kong</span>
     <span>Programme de bourses Dominique Ouattara : la SODEXAM accompagne 20 nouvelles bachelières vers l'aviation civile</span>
   </div>
 </div>
 
-<!-- Header Principal -->
+<!-- Header Principal Uniforme -->
 <header class="main-header">
   <div class="container header-inner">
     <a href="index.html" class="logo-wrap" title="SODEXAM — Retour à l'accueil">
-      <img src="images/logo-sodexam.png" alt="SODEXAM Logo Officiel" class="header-logo-img">
+      <img src="images/logo-sodexam.webp" alt="SODEXAM Logo Officiel" class="header-logo-img">
     </a>
 
-    <nav class="main-nav">
+    <nav class="main-nav" aria-label="Navigation principale">
       <a href="index.html" class="nav-link">
-        <i class="fa-solid fa-house" style="font-size:12px;"></i> Accueil
+        <i class="ph-bold ph-house" style="font-size:12px;"></i> Accueil
       </a>
-      
-      <!-- Qui sommes-nous -->
+
       <div class="nav-item-dropdown">
         <a href="presentation.html" class="nav-link">
-          Qui sommes-nous <span class="chev"><i class="fa-solid fa-chevron-down"></i></span>
+          Qui sommes-nous <span class="chev"><i class="ph-bold ph-caret-down"></i></span>
         </a>
         <div class="dropdown-panel">
           <a href="presentation.html">Présentation de la SODEXAM</a>
+          <a href="video-presentation.html"><i class="ph-bold ph-play" style="font-size:12px; color:var(--orange-text);"></i> Vidéo Officielle (30s)</a>
           <a href="mot-du-dg.html">Mot du Directeur Général</a>
           <a href="gouvernance.html">Conseil d'Administration</a>
           <a href="comite-direction.html">Comité de Direction</a>
         </div>
       </div>
 
-      <!-- Aéroports -->
       <a href="navigation-aeroports.html" class="nav-link">
         Aéroports
       </a>
 
-      <!-- Météorologie -->
       <div class="nav-item-dropdown">
         <a href="meteo.html" class="nav-link active">
-          Météorologie <span class="chev"><i class="fa-solid fa-chevron-down"></i></span>
+          Météorologie <span class="chev"><i class="ph-bold ph-caret-down"></i></span>
         </a>
         <div class="dropdown-panel">
           <a href="meteo.html" class="active-item">Météo (Prévisions &amp; Vigilance)</a>
@@ -750,10 +750,9 @@ body {
         </div>
       </div>
 
-      <!-- Médecine (ex-CERMA) -->
       <div class="nav-item-dropdown">
         <a href="presentation-cerma.html" class="nav-link">
-          Médecine <span class="chev"><i class="fa-solid fa-chevron-down"></i></span>
+          Médecine <span class="chev"><i class="ph-bold ph-caret-down"></i></span>
         </a>
         <div class="dropdown-panel">
           <a href="presentation-cerma.html">Présentation du CERMA</a>
@@ -761,10 +760,9 @@ body {
         </div>
       </div>
 
-      <!-- Actualités -->
       <div class="nav-item-dropdown">
         <a href="actualites.html" class="nav-link">
-          Actualités <span class="chev"><i class="fa-solid fa-chevron-down"></i></span>
+          Actualités <span class="chev"><i class="ph-bold ph-caret-down"></i></span>
         </a>
         <div class="dropdown-panel">
           <a href="actualites.html">Toutes les actualités (15)</a>
@@ -772,81 +770,85 @@ body {
         </div>
       </div>
 
-      <!-- Contact -->
       <a href="contact.html" class="nav-link">
         Contact
       </a>
     </nav>
 
     <div class="header-actions">
-      <button class="burger-btn" id="burgerToggle" aria-label="Menu Mobile">
+      <button type="button" class="burger-btn" id="burgerToggle" aria-label="Ouvrir le menu mobile" aria-controls="mobileDrawer" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
     </div>
   </div>
 </header>
 
-<!-- Mobile Drawer Overlay -->
-<div class="mobile-drawer" id="mobileDrawer">
+<!-- Mobile Drawer Backdrop & Menu Uniforme -->
+<div class="mobile-drawer-backdrop" id="mobileDrawerBackdrop"></div>
+<aside class="mobile-drawer" id="mobileDrawer" aria-label="Menu mobile" aria-hidden="true">
   <div class="drawer-header">
-    <img src="images/logo-sodexam.png" alt="SODEXAM" class="header-logo-img">
-    <button class="drawer-close" id="drawerClose" aria-label="Fermer le menu"><i class="fa-solid fa-xmark"></i></button>
+    <a href="index.html" title="SODEXAM"><img src="images/logo-sodexam.webp" alt="SODEXAM" class="header-logo-img"></a>
+    <button type="button" class="drawer-close" id="drawerClose" aria-label="Fermer le menu"><i class="ph-bold ph-x"></i></button>
   </div>
-  <div class="drawer-links">
-    <a href="index.html"><i class="fa-solid fa-house"></i> Accueil</a>
-    <div style="padding: 8px 16px; font-size:11px; font-weight:800; text-transform:uppercase; color:var(--orange); letter-spacing:1px;">Qui sommes-nous</div>
-    <a href="presentation.html" style="padding-left:28px;"><i class="fa-solid fa-building"></i> Présentation de la SODEXAM</a>
-    <a href="mot-du-dg.html" style="padding-left:28px;"><i class="fa-solid fa-user-tie"></i> Mot du Directeur Général</a>
-    <a href="gouvernance.html" style="padding-left:28px;"><i class="fa-solid fa-users-gear"></i> Conseil d'Administration</a>
-    <a href="comite-direction.html" style="padding-left:28px;"><i class="fa-solid fa-sitemap"></i> Comité de Direction</a>
+  <nav class="drawer-links" aria-label="Navigation mobile">
+    <a href="index.html"><i class="ph-bold ph-house"></i> Accueil</a>
 
-    <div style="padding: 8px 16px; font-size:11px; font-weight:800; text-transform:uppercase; color:var(--orange); letter-spacing:1px;">Aviation &amp; Navigation</div>
-    <a href="navigation-aeroports.html"><i class="fa-solid fa-plane-departure"></i> Aéroports de Côte d'Ivoire</a>
+    <div class="drawer-section-label">Qui sommes-nous</div>
+    <a href="presentation.html" class="sub-link"><i class="ph-bold ph-buildings"></i> Présentation de la SODEXAM</a>
+    <a href="video-presentation.html" class="sub-link"><i class="ph-bold ph-play"></i> Vidéo Officielle (30s)</a>
+    <a href="mot-du-dg.html" class="sub-link"><i class="ph-bold ph-user"></i> Mot du Directeur Général</a>
+    <a href="gouvernance.html" class="sub-link"><i class="ph-bold ph-users-three"></i> Conseil d'Administration</a>
+    <a href="comite-direction.html" class="sub-link"><i class="ph-bold ph-tree-structure"></i> Comité de Direction</a>
 
-    <div style="padding: 8px 16px; font-size:11px; font-weight:800; text-transform:uppercase; color:var(--orange); letter-spacing:1px;">Météorologie</div>
-    <a href="meteo.html" class="active" style="padding-left:28px;"><i class="fa-solid fa-cloud-sun-rain"></i> Météo (Prévisions &amp; Vigilance)</a>
-    <a href="nos-stations.html" style="padding-left:28px;"><i class="fa-solid fa-tower-broadcast"></i> Nos stations</a>
-    <a href="documentation.html" style="padding-left:28px;"><i class="fa-solid fa-book"></i> Notre documentation</a>
+    <div class="drawer-section-label">Aviation &amp; Navigation</div>
+    <a href="navigation-aeroports.html"><i class="ph-bold ph-airplane-takeoff"></i> Aéroports de Côte d'Ivoire</a>
 
-    <div style="padding: 8px 16px; font-size:11px; font-weight:800; text-transform:uppercase; color:var(--orange); letter-spacing:1px;">Médecine (CERMA)</div>
-    <a href="presentation-cerma.html" style="padding-left:28px;"><i class="fa-solid fa-heart-pulse"></i> Présentation du CERMA</a>
-    <a href="prestations-cerma.html" style="padding-left:28px;"><i class="fa-solid fa-stethoscope"></i> Nos prestations</a>
+    <div class="drawer-section-label">Météorologie</div>
+    <a href="meteo.html" class="sub-link active"><i class="ph-bold ph-cloud-rain"></i> Météo (Prévisions &amp; Vigilance)</a>
+    <a href="nos-stations.html" class="sub-link"><i class="ph-bold ph-broadcast"></i> Nos stations</a>
+    <a href="documentation.html" class="sub-link"><i class="ph-bold ph-book"></i> Notre documentation</a>
 
-    <div style="padding: 8px 16px; font-size:11px; font-weight:800; text-transform:uppercase; color:var(--orange); letter-spacing:1px;">Actualités &amp; Médias</div>
-    <a href="actualites.html" style="padding-left:28px;"><i class="fa-regular fa-newspaper"></i> Toutes les actualités</a>
-    <a href="magazine-aerien.html" style="padding-left:28px;"><i class="fa-solid fa-video"></i> Magazine L'Aérien (Presse &amp; Vidéo)</a>
+    <div class="drawer-section-label">Médecine (CERMA)</div>
+    <a href="presentation-cerma.html" class="sub-link"><i class="ph-bold ph-heartbeat"></i> Présentation du CERMA</a>
+    <a href="prestations-cerma.html" class="sub-link"><i class="ph-bold ph-stethoscope"></i> Nos prestations</a>
 
-    <a href="contact.html"><i class="fa-solid fa-envelope"></i> Contact</a>
-  </div>
-</div>
+    <div class="drawer-section-label">Actualités &amp; Médias</div>
+    <a href="actualites.html" class="sub-link"><i class="ph-bold ph-newspaper"></i> Toutes les actualités (15)</a>
+    <a href="magazine-aerien.html" class="sub-link"><i class="ph-bold ph-video-camera"></i> Magazine L'Aérien (Presse &amp; Vidéo)</a>
+
+    <a href="contact.html"><i class="ph-bold ph-envelope-simple"></i> Contact</a>
+  </nav>
+</aside>
+
+
 
 
 <section class="meteo-hero">
   <div class="container">
     <div style="display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:16px; margin-bottom:24px;">
       <div>
-        <span style="display:inline-block; font-size:11px; font-weight:800; letter-spacing:1.5px; text-transform:uppercase; color:#FDBA74; background:rgba(242,106,33,0.22); padding:5px 14px; border-radius:9999px; margin-bottom:12px; border:1px solid rgba(242,106,33,0.4);">
-          <i class="fa-solid fa-satellite-dish" style="margin-right:6px;"></i> Direction de la Météorologie Nationale (DMN)
+        <span style="display:inline-block; font-size:12px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; color:#FDBA74; background:rgba(242,106,33,0.22); padding:4px 12px; border-radius:9999px; margin-bottom:12px; border:1px solid rgba(242,106,33,0.4);">
+          <i class="ph-bold ph-cell-signal-full" style="margin-right:4px;"></i> Direction de la Météorologie Nationale (DMN)
         </span>
-        <h1 style="font-size:clamp(1.9rem, 3.4vw, 2.8rem); font-weight:800; letter-spacing:-0.5px;">Prévisions Météo &amp; Climat en Direct</h1>
+        <h1 style="font-size:clamp(30px, 3.4vw, 48px); font-weight:700; letter-spacing:-0.5px;">Prévisions météo &amp; climat en direct</h1>
       </div>
-      <div style="font-size:13px; color:#D6D3D1; text-align:right;">
-        <span><i class="fa-regular fa-clock"></i> Relevé synoptique officiel : <strong id="liveUpdateTime">Aujourd'hui à 12:00 UTC</strong></span>
+      <div style="font-size:14px; color:#D6D3D1; text-align:right;">
+        <span><i class="ph-bold ph-clock"></i> Relevé synoptique officiel : <strong id="liveUpdateTime">Aujourd'hui à 12:00 UTC</strong></span>
       </div>
     </div>
 
     <!-- Sélecteur de ville -->
     <div class="city-selector-bar">
-      <button type="button" class="city-pill active" onclick="selectCity('abidjan')"><i class="fa-solid fa-location-dot"></i> Abidjan (Hub)</button>
-      <button type="button" class="city-pill" onclick="selectCity('yamoussoukro')"><i class="fa-solid fa-location-dot"></i> Yamoussoukro</button>
-      <button type="button" class="city-pill" onclick="selectCity('bouake')"><i class="fa-solid fa-location-dot"></i> Bouaké</button>
-      <button type="button" class="city-pill" onclick="selectCity('korhogo')"><i class="fa-solid fa-location-dot"></i> Korhogo</button>
-      <button type="button" class="city-pill" onclick="selectCity('sanpedro')"><i class="fa-solid fa-location-dot"></i> San Pedro</button>
-      <button type="button" class="city-pill" onclick="selectCity('man')"><i class="fa-solid fa-location-dot"></i> Man</button>
-      <button type="button" class="city-pill" onclick="selectCity('daloa')"><i class="fa-solid fa-location-dot"></i> Daloa</button>
-      <button type="button" class="city-pill" onclick="selectCity('odienne')"><i class="fa-solid fa-location-dot"></i> Odienné</button>
-      <button type="button" class="city-pill" onclick="selectCity('bondoukou')"><i class="fa-solid fa-location-dot"></i> Bondoukou</button>
-      <button type="button" class="city-pill" onclick="selectCity('tabou')"><i class="fa-solid fa-location-dot"></i> Tabou</button>
+      <button type="button" class="city-pill active" onclick="selectCity('abidjan')"><i class="ph-bold ph-map-pin"></i> Abidjan (Hub)</button>
+      <button type="button" class="city-pill" onclick="selectCity('yamoussoukro')"><i class="ph-bold ph-map-pin"></i> Yamoussoukro</button>
+      <button type="button" class="city-pill" onclick="selectCity('bouake')"><i class="ph-bold ph-map-pin"></i> Bouaké</button>
+      <button type="button" class="city-pill" onclick="selectCity('korhogo')"><i class="ph-bold ph-map-pin"></i> Korhogo</button>
+      <button type="button" class="city-pill" onclick="selectCity('sanpedro')"><i class="ph-bold ph-map-pin"></i> San Pedro</button>
+      <button type="button" class="city-pill" onclick="selectCity('man')"><i class="ph-bold ph-map-pin"></i> Man</button>
+      <button type="button" class="city-pill" onclick="selectCity('daloa')"><i class="ph-bold ph-map-pin"></i> Daloa</button>
+      <button type="button" class="city-pill" onclick="selectCity('odienne')"><i class="ph-bold ph-map-pin"></i> Odienné</button>
+      <button type="button" class="city-pill" onclick="selectCity('bondoukou')"><i class="ph-bold ph-map-pin"></i> Bondoukou</button>
+      <button type="button" class="city-pill" onclick="selectCity('tabou')"><i class="ph-bold ph-map-pin"></i> Tabou</button>
     </div>
   </div>
 </section>
@@ -859,29 +861,29 @@ body {
         <div style="display:flex; align-items:baseline; gap:16px; margin-bottom:8px;">
           <span class="current-temp-huge" id="cityTemp">29</span>
           <span class="current-temp-unit">°C</span>
-          <div style="font-size:38px; color:var(--orange);" id="cityMainIcon">
-            <i class="fa-solid fa-cloud-sun"></i>
+          <div style="font-size:36px; color:var(--orange-text);" id="cityMainIcon">
+            <i class="ph-bold ph-cloud-sun"></i>
           </div>
         </div>
         <div class="weather-condition-title" id="cityCondition">Éclaircies &amp; Brume côtière</div>
         <div class="weather-feels-like">
-          Ressenti : <strong id="cityFeels">33°C</strong> • Min : <span id="cityMin">24°C</span> / Max : <span id="cityMax">31°C</span> • Ville : <strong id="cityName" style="color:var(--orange);">Abidjan Port-Bouët</strong>
+          Ressenti : <strong id="cityFeels">33°C</strong> • Min : <span id="cityMin">24°C</span> / Max : <span id="cityMax">31°C</span> • Ville : <strong id="cityName" style="color:var(--orange-text);">Abidjan Port-Bouët</strong>
         </div>
       </div>
 
-      <div style="background:var(--bg-subtle); border-radius:18px; padding:20px; border:1px solid var(--border-light);">
+      <div style="background:var(--bg-subtle); border-radius:16px; padding:16px; border:1px solid var(--border-light);">
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
-          <span style="font-size:12px; font-weight:800; text-transform:uppercase; color:var(--orange); letter-spacing:0.8px;">
-            <i class="fa-solid fa-shield-halved"></i> Statut Vigilance Vigiclim
+          <span style="font-size:12px; font-weight:700; text-transform:uppercase; color:var(--orange-text); letter-spacing:0.8px;">
+            <i class="ph-bold ph-shield"></i> Statut Vigilance Vigiclim
           </span>
-          <span class="vig-badge" id="vigBadge" style="background:#1E7A3C; color:white; font-size:10px;">VERT • NORMALE</span>
+          <span class="vig-badge" id="vigBadge" style="background:#1E7A3C; color:white; font-size:12px;">VERT • NORMALE</span>
         </div>
-        <p style="font-size:13px; color:var(--text-muted); line-height:1.5;" id="vigSummary">
+        <p style="font-size:14px; color:var(--text-muted); line-height:1.5;" id="vigSummary">
           Aucun phénomène dangereux. Activité orageuse locale possible en fin d'après-midi.
         </p>
-        <div style="margin-top:14px; font-size:12px; color:var(--text-muted); display:flex; justify-content:space-between;">
+        <div style="margin-top:12px; font-size:12px; color:var(--text-muted); display:flex; justify-content:space-between;">
           <span>Indice de confiance DMN : <strong>95%</strong></span>
-          <a href="#vigilance-detail" style="color:var(--orange); font-weight:700;">Voir les clés de vigilance →</a>
+          <a href="#vigilance-detail" style="color:var(--orange-text); font-weight:700;">Voir les clés de vigilance →</a>
         </div>
       </div>
     </div>
@@ -889,7 +891,7 @@ body {
     <!-- Frise horaire 24h -->
     <div class="hourly-scroll-container">
       <div class="hourly-title">
-        <i class="fa-solid fa-clock-rotate-left" style="color:var(--orange);"></i> Prévisions heure par heure (Prochaines 24 heures)
+        <i class="ph-bold ph-clock-counter-clockwise" style="color:var(--orange-text);"></i> Prévisions heure par heure (Prochaines 24 heures)
       </div>
       <div class="hourly-track" id="hourlyTrack">
         <!-- Rempli dynamiquement en JS -->
@@ -899,49 +901,49 @@ body {
     <!-- Grille des 8 indicateurs environnementaux -->
     <div class="metrics-bento-grid">
       <div class="metric-box">
-        <span class="metric-box-label"><i class="fa-solid fa-wind" style="color:var(--orange);"></i> Vent &amp; Direction</span>
+        <span class="metric-box-label"><i class="ph-bold ph-wind" style="color:var(--orange-text);"></i> Vent &amp; Direction</span>
         <span class="metric-box-val" id="metricWind">14 km/h</span>
         <span class="metric-box-sub" id="metricWindDir">Sud-Ouest (210°) • Rafales 22 km/h</span>
       </div>
 
       <div class="metric-box">
-        <span class="metric-box-label"><i class="fa-solid fa-droplet" style="color:#0284C7;"></i> Humidité Relative</span>
+        <span class="metric-box-label"><i class="ph-bold ph-drop" style="color:var(--blue-text);"></i> Humidité Relative</span>
         <span class="metric-box-val" id="metricHumidity">82%</span>
         <span class="metric-box-sub" id="metricDew">Point de rosée : 25°C</span>
       </div>
 
       <div class="metric-box">
-        <span class="metric-box-label"><i class="fa-solid fa-sun" style="color:#EAB308;"></i> Indice UV</span>
+        <span class="metric-box-label"><i class="ph-bold ph-sun" style="color:#EAB308;"></i> Indice UV</span>
         <span class="metric-box-val" id="metricUV">9 sur 11</span>
-        <span class="metric-box-sub" style="color:#EA580C; font-weight:600;">Très élevé • Protection requise</span>
+        <span class="metric-box-sub" style="color:var(--orange-text); font-weight:600;">Très élevé • Protection requise</span>
       </div>
 
       <div class="metric-box">
-        <span class="metric-box-label"><i class="fa-solid fa-leaf" style="color:var(--green);"></i> Qualité de l'Air (IQA)</span>
+        <span class="metric-box-label"><i class="ph-bold ph-leaf" style="color:var(--green);"></i> Qualité de l'Air (IQA)</span>
         <span class="metric-box-val" id="metricAQI">42 • Bon</span>
         <span class="metric-box-sub">Particules PM2.5 : 10.4 µg/m³</span>
       </div>
 
       <div class="metric-box">
-        <span class="metric-box-label"><i class="fa-solid fa-gauge-high" style="color:var(--text-muted);"></i> Pression Atmosphérique</span>
+        <span class="metric-box-label"><i class="ph-bold ph-gauge" style="color:var(--text-muted);"></i> Pression Atmosphérique</span>
         <span class="metric-box-val" id="metricPressure">1012 hPa</span>
         <span class="metric-box-sub">Stable au niveau de la mer</span>
       </div>
 
       <div class="metric-box">
-        <span class="metric-box-label"><i class="fa-solid fa-eye" style="color:var(--orange);"></i> Visibilité Horizontale</span>
+        <span class="metric-box-label"><i class="ph-bold ph-eye" style="color:var(--orange-text);"></i> Visibilité Horizontale</span>
         <span class="metric-box-val" id="metricVisibility">10 km</span>
         <span class="metric-box-sub">Conditions CAVOK idéales</span>
       </div>
 
       <div class="metric-box">
-        <span class="metric-box-label"><i class="fa-solid fa-cloud-rain" style="color:#0284C7;"></i> Précipitations (24h)</span>
+        <span class="metric-box-label"><i class="ph-bold ph-cloud-rain" style="color:var(--blue-text);"></i> Précipitations (24h)</span>
         <span class="metric-box-val" id="metricRain">0.8 mm</span>
         <span class="metric-box-sub">Probabilité de pluie : 20%</span>
       </div>
 
       <div class="metric-box">
-        <span class="metric-box-label"><i class="fa-solid fa-sun-plant-wilt" style="color:#F59E0B;"></i> Éphéméride &amp; Soleil</span>
+        <span class="metric-box-label"><i class="ph-bold ph-sun-dim" style="color:var(--yellow-text);"></i> Éphéméride &amp; Soleil</span>
         <span class="metric-box-val" style="font-size:16px;">Lever : 06h02 • Coucher : 18h14</span>
         <span class="metric-box-sub">Phase lunaire : Premier quartier</span>
       </div>
@@ -950,13 +952,13 @@ body {
 
   <!-- Prévisions à 10 jours -->
   <section class="daily-forecast-section">
-    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:20px; flex-wrap:wrap; gap:12px;">
+    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:16px; flex-wrap:wrap; gap:12px;">
       <div>
-        <h2 style="font-size:22px; font-weight:800; color:#1C1917;">Prévisions sur 10 Jours (Tendance Nationale)</h2>
-        <p style="font-size:13.5px; color:var(--text-muted);">Calculé par les modèles météorologiques opérationnels de la SODEXAM / DMN</p>
+        <h2 style="font-size:24px; font-weight:700; color:#1C1917;">Prévisions sur 10 jours (tendance nationale)</h2>
+        <p style="font-size:14px; color:var(--text-muted);">Calculé par les modèles météorologiques opérationnels de la SODEXAM / DMN</p>
       </div>
       <a href="documentation.html" class="city-pill" style="background:var(--bg-subtle); color:var(--text-main); border-color:var(--border-light);">
-        <i class="fa-solid fa-file-pdf" style="color:var(--orange);"></i> Consulter les bulletins décadaires
+        <i class="ph-bold ph-file-pdf" style="color:var(--orange-text);"></i> Consulter les bulletins décadaires
       </a>
     </div>
 
@@ -969,12 +971,9 @@ body {
   <section class="vigilance-widget-section" id="vigilance-detail">
     <div style="display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:16px; margin-bottom:12px;">
       <div>
-        <span style="font-size:11px; font-weight:800; letter-spacing:1px; text-transform:uppercase; color:var(--orange); background:var(--orange-subtle); padding:4px 12px; border-radius:9999px;">
-          Réglementation &amp; Protection Civile
-        </span>
-        <h2 style="font-size:24px; font-weight:800; color:#1C1917; margin-top:8px;">Échelle de Vigilance &amp; Clés de Lecture Météo</h2>
+<h2 style="font-size:24px; font-weight:700; color:#1C1917; margin-top:8px;">Échelle de vigilance &amp; clés de lecture météo</h2>
       </div>
-      <span style="font-size:13px; color:var(--text-muted);">Protocole officiel SODEXAM / ONPC (Office National de la Protection Civile)</span>
+      <span style="font-size:14px; color:var(--text-muted);">Protocole officiel SODEXAM / ONPC (Office National de la Protection Civile)</span>
     </div>
     <p style="font-size:14px; color:var(--text-muted); max-width:850px; line-height:1.6;">
       L'échelle de vigilance météorologique nationale informe les citoyens, les opérateurs aéroportuaires et les services de secours de l'intensité des risques climatiques prévus sur les prochaines 24 à 48 heures.
@@ -1013,63 +1012,65 @@ body {
   <div class="container">
     <div class="footer-grid">
       <div>
-        <div style="margin-bottom:20px;">
+        <div style="margin-bottom:16px;">
           <a href="index.html" title="SODEXAM — Retour à l'accueil">
-            <img src="images/logo-sodexam.png" alt="SODEXAM" style="height: 48px; width: auto; display: block; filter: brightness(0) invert(1);">
+            <img src="images/logo-sodexam.webp" alt="SODEXAM" style="height: 46px; width: auto; display: block; filter: brightness(0) invert(1);">
           </a>
         </div>
-        <p style="line-height:1.7; margin-bottom:20px; color:#A8A29E; font-size:14px;">
+        <p style="line-height:1.7; margin-bottom:16px; color:var(--text-subtle); font-size:14px;">
           Société d'Exploitation et de Développement Aéroportuaire, Aéronautique et Météorologique de Côte d'Ivoire (Décret n°97-228 du 16 avril 1997). Établissement public garant de la sécurité aérienne et de la prévision météorologique nationale.
         </p>
-        <div style="display:flex; gap:12px; font-size:15px;">
-          <a href="https://www.facebook.com/sodexam.ci" target="_blank" rel="noopener" style="width:36px; height:36px; border-radius:50%; background:rgba(255,255,255,0.08); display:flex; align-items:center; justify-content:center; color:#CBD5E1; transition:all 0.2s;" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-          <a href="https://x.com/sodexam" target="_blank" rel="noopener" style="width:36px; height:36px; border-radius:50%; background:rgba(255,255,255,0.08); display:flex; align-items:center; justify-content:center; color:#CBD5E1; transition:all 0.2s;" title="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
-          <a href="https://www.linkedin.com/company/sodexam" target="_blank" rel="noopener" style="width:36px; height:36px; border-radius:50%; background:rgba(255,255,255,0.08); display:flex; align-items:center; justify-content:center; color:#CBD5E1; transition:all 0.2s;" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-          <a href="https://www.youtube.com/@sodexamci7057" target="_blank" rel="noopener" style="width:36px; height:36px; border-radius:50%; background:rgba(255,255,255,0.08); display:flex; align-items:center; justify-content:center; color:#CBD5E1; transition:all 0.2s;" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        <div style="display:flex; gap:12px; font-size:16px;">
+          <a href="https://www.facebook.com/sodexam.ci" target="_blank" rel="noopener" style="width:36px; height:36px; border-radius:50%; background:rgba(255,255,255,0.08); display:flex; align-items:center; justify-content:center; color:#CBD5E1; transition:all 0.2s;" title="Facebook"><i class="ph-bold ph-facebook-logo"></i></a>
+          <a href="https://x.com/sodexam" target="_blank" rel="noopener" style="width:36px; height:36px; border-radius:50%; background:rgba(255,255,255,0.08); display:flex; align-items:center; justify-content:center; color:#CBD5E1; transition:all 0.2s;" title="X (Twitter)"><i class="ph-bold ph-x-logo"></i></a>
+          <a href="https://www.linkedin.com/company/sodexam" target="_blank" rel="noopener" style="width:36px; height:36px; border-radius:50%; background:rgba(255,255,255,0.08); display:flex; align-items:center; justify-content:center; color:#CBD5E1; transition:all 0.2s;" title="LinkedIn"><i class="ph-bold ph-linkedin-logo"></i></a>
+          <a href="https://www.youtube.com/@sodexamci7057" target="_blank" rel="noopener" style="width:36px; height:36px; border-radius:50%; background:rgba(255,255,255,0.08); display:flex; align-items:center; justify-content:center; color:#CBD5E1; transition:all 0.2s;" title="YouTube"><i class="ph-bold ph-youtube-logo"></i></a>
         </div>
       </div>
 
       <div>
         <div class="footer-col-title">Navigation Institutionnelle</div>
         <ul class="footer-links">
-          <li><a href="index.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Accueil</a></li>
-          <li><a href="presentation.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Présentation &amp; Film SODEXAM</a></li>
-          <li><a href="mot-du-dg.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Mot du Directeur Général</a></li>
-          <li><a href="gouvernance.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Conseil d'Administration</a></li>
-          <li><a href="comite-direction.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Comité de Direction (CODIR)</a></li>
-          <li><a href="navigation-aeroports.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Aéroports de Côte d'Ivoire</a></li>
+          <li><a href="index.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Accueil</a></li>
+          <li><a href="presentation.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Présentation &amp; Film SODEXAM</a></li>
+          <li><a href="video-presentation.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Vidéo Officielle (30s)</a></li>
+          <li><a href="mot-du-dg.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Mot du Directeur Général</a></li>
+          <li><a href="gouvernance.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Conseil d'Administration</a></li>
+          <li><a href="comite-direction.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Comité de Direction (CODIR)</a></li>
+          <li><a href="navigation-aeroports.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Aéroports de Côte d'Ivoire</a></li>
         </ul>
       </div>
 
       <div>
         <div class="footer-col-title">Météorologie &amp; Médecine</div>
         <ul class="footer-links">
-          <li><a href="meteo.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Météo Prévisions &amp; Vigilance</a></li>
-          <li><a href="nos-stations.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Nos stations d'observation</a></li>
-          <li><a href="documentation.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Notre documentation officielle</a></li>
-          <li><a href="presentation-cerma.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Présentation du CERMA</a></li>
-          <li><a href="prestations-cerma.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Prestations médicales navigants</a></li>
-          <li><a href="documentation.html#iso9001"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Certification ISO 9001:2015</a></li>
+          <li><a href="meteo.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Météo Prévisions &amp; Vigilance</a></li>
+          <li><a href="nos-stations.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Nos stations d'observation</a></li>
+          <li><a href="documentation.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Notre documentation officielle</a></li>
+          <li><a href="presentation-cerma.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Présentation du CERMA</a></li>
+          <li><a href="prestations-cerma.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Prestations médicales navigants</a></li>
+          <li><a href="documentation.html#iso9001"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Certification ISO 9001:2015</a></li>
         </ul>
       </div>
 
       <div>
         <div class="footer-col-title">Actualités &amp; Contacts</div>
         <ul class="footer-links">
-          <li><a href="actualites.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Dernières Actualités</a></li>
-          <li><a href="magazine-aerien.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Magazine L'Aérien (Presse &amp; Vidéo)</a></li>
-          <li><a href="documentation.html#feux"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Bulletins Feux de Brousse</a></li>
-          <li><a href="documentation.html#decades"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Bulletins Décadaires Agrométéo</a></li>
-          <li><a href="contact.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Contact &amp; Service Presse</a></li>
-          <li><a href="contact.html#urgence"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Urgences Aéronautiques SSLIA</a></li>
+          <li><a href="actualites.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Dernières Actualités</a></li>
+          <li><a href="magazine-aerien.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Magazine L'Aérien (Presse &amp; Vidéo)</a></li>
+          <li><a href="documentation.html#feux"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Bulletins Feux de Brousse</a></li>
+          <li><a href="documentation.html#decades"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Bulletins Décadaires Agrométéo</a></li>
+          <li><a href="contact.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Contact &amp; Service Presse</a></li>
+          <li><a href="contact.html#urgence"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Urgences Aéronautiques SSLIA</a></li>
         </ul>
       </div>
     </div>
 
     <div class="footer-bottom">
       <div>&copy; 2026 SODEXAM — Tous droits réservés. République de Côte d'Ivoire.</div>
-      <div style="display:flex; gap:20px;">
+      <div style="display:flex; gap:16px; flex-wrap:wrap;">
         <a href="presentation.html">Mentions Légales</a>
+        <a href="admin/index.html" rel="nofollow">Espace administration</a>
         <a href="documentation.html">Réglementation &amp; Qualité</a>
         <a href="contact.html">Plan d'Accès</a>
       </div>
@@ -1080,21 +1081,7 @@ body {
 
 <script>
 
-// Mobile drawer toggle
-const burgerToggle = document.getElementById('burgerToggle');
-const mobileDrawer = document.getElementById('mobileDrawer');
-const drawerClose = document.getElementById('drawerClose');
 
-if (burgerToggle && mobileDrawer) {
-  burgerToggle.addEventListener('click', () => {
-    mobileDrawer.classList.add('open');
-  });
-}
-if (drawerClose && mobileDrawer) {
-  drawerClose.addEventListener('click', () => {
-    mobileDrawer.classList.remove('open');
-  });
-}
 
 
 // Données Météorologiques pour les Villes Ivoiriennes (Format Style MSN Météo)
@@ -1102,7 +1089,7 @@ const cityWeatherData = {
   'abidjan': {
     name: 'Abidjan Port-Bouët',
     temp: 29, feels: 33, min: 24, max: 31,
-    condition: 'Éclaircies & Brume côtière', icon: 'fa-cloud-sun',
+    condition: 'Éclaircies & Brume côtière', icon: 'ph-cloud-sun',
     vigBadge: 'VERT • NORMALE', vigColor: '#1E7A3C',
     vigSummary: 'Aucun phénomène dangereux. Activité orageuse locale possible en fin d\'après-midi.',
     wind: '14 km/h', windDir: 'Sud-Ouest (210°) • Rafales 22 km/h',
@@ -1114,7 +1101,7 @@ const cityWeatherData = {
   'yamoussoukro': {
     name: 'Yamoussoukro (Capitale)',
     temp: 32, feels: 36, min: 23, max: 34,
-    condition: 'Ensoleillé & Ciel voilé', icon: 'fa-sun',
+    condition: 'Ensoleillé & Ciel voilé', icon: 'ph-sun',
     vigBadge: 'VERT • NORMALE', vigColor: '#1E7A3C',
     vigSummary: 'Temps chaud et stable sur le district des Lacs. Faible brise de sud.',
     wind: '10 km/h', windDir: 'Sud (180°) • Brise légère',
@@ -1126,7 +1113,7 @@ const cityWeatherData = {
   'bouake': {
     name: 'Bouaké (Gbêkê)',
     temp: 31, feels: 34, min: 22, max: 33,
-    condition: 'Nuages épars & Éclaircies', icon: 'fa-cloud-sun',
+    condition: 'Nuages épars & Éclaircies', icon: 'ph-cloud-sun',
     vigBadge: 'VERT • NORMALE', vigColor: '#1E7A3C',
     vigSummary: 'Ciel changeant avec passages nuageux sans précipitation notable.',
     wind: '12 km/h', windDir: 'Sud-Sud-Est (160°)',
@@ -1138,7 +1125,7 @@ const cityWeatherData = {
   'korhogo': {
     name: 'Korhogo (Savanes)',
     temp: 35, feels: 38, min: 24, max: 37,
-    condition: 'Chaud & Ciel dégagé', icon: 'fa-sun',
+    condition: 'Chaud & Ciel dégagé', icon: 'ph-sun',
     vigBadge: 'JAUNE • VIGILANCE CHALEUR', vigColor: '#CA8A04',
     vigSummary: 'Chaleur intense dans le district des Savanes. Risque de déshydratation.',
     wind: '16 km/h', windDir: 'Nord-Est / Harmattan doux',
@@ -1150,7 +1137,7 @@ const cityWeatherData = {
   'sanpedro': {
     name: 'San Pedro (Bas-Sassandra)',
     temp: 28, feels: 32, min: 24, max: 30,
-    condition: 'Averses orageuses côtières', icon: 'fa-cloud-showers-heavy',
+    condition: 'Averses orageuses côtières', icon: 'ph-cloud-rain',
     vigBadge: 'JAUNE • ORAGES CÔTIERS', vigColor: '#CA8A04',
     vigSummary: 'Ondes orageuses marines touchant la côte Sud-Ouest. Mer peu agitée.',
     wind: '20 km/h', windDir: 'Sud-Ouest (225°) • Rafales 35 km/h',
@@ -1162,7 +1149,7 @@ const cityWeatherData = {
   'man': {
     name: 'Man (Région des Montagnes)',
     temp: 26, feels: 28, min: 20, max: 28,
-    condition: 'Brouillard matinal & Averses', icon: 'fa-smog',
+    condition: 'Brouillard matinal & Averses', icon: 'ph-cloud-fog',
     vigBadge: 'JAUNE • BROUILLARD & RELIEF', vigColor: '#CA8A04',
     vigSummary: 'Visibilité réduite sur les cols montagneux. Prudence sur les axes routiers.',
     wind: '8 km/h', windDir: 'Ouest (270°)',
@@ -1174,7 +1161,7 @@ const cityWeatherData = {
   'daloa': {
     name: 'Daloa (Haut-Sassandra)',
     temp: 30, feels: 33, min: 22, max: 32,
-    condition: 'Ciel variable & Risque d\'orage', icon: 'fa-cloud-bolt',
+    condition: 'Ciel variable & Risque d\'orage', icon: 'ph-cloud-lightning',
     vigBadge: 'VERT • NORMALE', vigColor: '#1E7A3C',
     vigSummary: 'Temps lourd en journée, orages isolés probables en début de nuit.',
     wind: '11 km/h', windDir: 'Sud-Ouest (200°)',
@@ -1186,7 +1173,7 @@ const cityWeatherData = {
   'odienne': {
     name: 'Odienné (Denguélé)',
     temp: 34, feels: 37, min: 23, max: 36,
-    condition: 'Soleil & Vent sec', icon: 'fa-sun',
+    condition: 'Soleil & Vent sec', icon: 'ph-sun',
     vigBadge: 'VERT • NORMALE', vigColor: '#1E7A3C',
     vigSummary: 'Conditions stables et sèches typiques du Nord-Ouest ivoirien.',
     wind: '14 km/h', windDir: 'Nord-Est (050°)',
@@ -1198,7 +1185,7 @@ const cityWeatherData = {
   'bondoukou': {
     name: 'Bondoukou (Gontougo)',
     temp: 31, feels: 34, min: 22, max: 33,
-    condition: 'Ensoleillé avec passages nuageux', icon: 'fa-cloud-sun',
+    condition: 'Ensoleillé avec passages nuageux', icon: 'ph-cloud-sun',
     vigBadge: 'VERT • NORMALE', vigColor: '#1E7A3C',
     vigSummary: 'Beau temps d\'ensemble dans l\'Est. Brise agréable.',
     wind: '10 km/h', windDir: 'Sud-Est (130°)',
@@ -1210,7 +1197,7 @@ const cityWeatherData = {
   'tabou': {
     name: 'Tabou (Bas-Sassandra Sud)',
     temp: 27, feels: 30, min: 24, max: 29,
-    condition: 'Bruine & Humidité maritime', icon: 'fa-cloud-rain',
+    condition: 'Bruine & Humidité maritime', icon: 'ph-cloud-rain',
     vigBadge: 'VERT • NORMALE', vigColor: '#1E7A3C',
     vigSummary: 'Vents océaniques soutenus et petites pluies éparses.',
     wind: '22 km/h', windDir: 'Sud-Sud-Ouest (210°)',
@@ -1237,22 +1224,22 @@ function renderHourlyTrack(baseTemp) {
     const offset = Math.round(Math.sin((h - 5) * Math.PI / 12) * 4);
     const temp = baseTemp + offset;
     
-    let icon = 'fa-sun';
+    let icon = 'ph-sun';
     let rain = '0%';
     if (h >= 19 || h <= 6) {
-      icon = (h % 3 === 0) ? 'fa-cloud-moon' : 'fa-moon';
+      icon = (h % 3 === 0) ? 'ph-cloud-moon' : 'ph-moon';
     } else if (h >= 13 && h <= 17) {
-      icon = (i % 2 === 0) ? 'fa-cloud-sun' : 'fa-cloud-showers-heavy';
+      icon = (i % 2 === 0) ? 'ph-cloud-sun' : 'ph-cloud-rain';
       rain = (i % 2 === 0) ? '15%' : '45%';
     } else {
-      icon = 'fa-sun';
+      icon = 'ph-sun';
     }
 
     const div = document.createElement('div');
     div.className = 'hourly-item' + (i === 0 ? ' now' : '');
     div.innerHTML = `
       <span class="hourly-time">${hourLabel}</span>
-      <i class="fa-solid ${icon} hourly-icon"></i>
+      <i class="ph-bold ${icon} hourly-icon"></i>
       <span class="hourly-temp">${temp}°</span>
       <span class="hourly-rain">${rain}</span>
     `;
@@ -1268,16 +1255,16 @@ function renderDailyTable(baseMin, baseMax) {
 
   const days = ['Aujourd\'hui', 'Demain', 'Mercredi', 'Jeudi', 'Vendredi', 'Samedi', 'Dimanche', 'Lundi prochain', 'Mardi prochain', 'Mercredi prochain'];
   const conditions = [
-    { icon: 'fa-cloud-sun', label: 'Éclaircies', rain: '20%' },
-    { icon: 'fa-sun', label: 'Ensoleillé', rain: '10%' },
-    { icon: 'fa-cloud-showers-heavy', label: 'Orages isolés', rain: '65%' },
-    { icon: 'fa-cloud-rain', label: 'Pluie modérée', rain: '50%' },
-    { icon: 'fa-cloud-sun', label: 'Nuages et soleil', rain: '25%' },
-    { icon: 'fa-sun', label: 'Ciel bleu', rain: '5%' },
-    { icon: 'fa-sun', label: 'Chaud et sec', rain: '5%' },
-    { icon: 'fa-cloud-sun', label: 'Brume matinale', rain: '20%' },
-    { icon: 'fa-cloud-showers-heavy', label: 'Averses éparses', rain: '40%' },
-    { icon: 'fa-cloud', label: 'Très nuageux', rain: '30%' }
+    { icon: 'ph-cloud-sun', label: 'Éclaircies', rain: '20%' },
+    { icon: 'ph-sun', label: 'Ensoleillé', rain: '10%' },
+    { icon: 'ph-cloud-rain', label: 'Orages isolés', rain: '65%' },
+    { icon: 'ph-cloud-rain', label: 'Pluie modérée', rain: '50%' },
+    { icon: 'ph-cloud-sun', label: 'Nuages et soleil', rain: '25%' },
+    { icon: 'ph-sun', label: 'Ciel bleu', rain: '5%' },
+    { icon: 'ph-sun', label: 'Chaud et sec', rain: '5%' },
+    { icon: 'ph-cloud-sun', label: 'Brume matinale', rain: '20%' },
+    { icon: 'ph-cloud-rain', label: 'Averses éparses', rain: '40%' },
+    { icon: 'ph-cloud', label: 'Très nuageux', rain: '30%' }
   ];
 
   for (let i = 0; i < 10; i++) {
@@ -1289,13 +1276,13 @@ function renderDailyTable(baseMin, baseMax) {
     row.className = 'daily-row';
     row.innerHTML = `
       <div class="daily-day">${days[i]}</div>
-      <div class="daily-icon"><i class="fa-solid ${cond.icon}"></i></div>
+      <div class="daily-icon"><i class="ph-bold ${cond.icon}"></i></div>
       <div class="daily-bar-wrap">
         <span style="color:var(--text-muted); width:28px;">${min}°</span>
         <div class="daily-temp-bar"></div>
         <span style="color:#1C1917; width:28px;">${max}°</span>
       </div>
-      <div class="daily-rain-prob"><i class="fa-solid fa-droplet" style="font-size:10px;"></i> ${cond.rain}</div>
+      <div class="daily-rain-prob"><i class="ph-bold ph-drop" style="font-size:12px;"></i> ${cond.rain}</div>
     `;
     table.appendChild(row);
   }
@@ -1326,7 +1313,7 @@ function selectCity(cityKey) {
   }
 
   const iconEl = document.getElementById('cityMainIcon');
-  if (iconEl) iconEl.innerHTML = `<i class="fa-solid ${data.icon}"></i>`;
+  if (iconEl) iconEl.innerHTML = `<i class="ph-bold ${data.icon}"></i>`;
 
   setT('metricWind', data.wind);
   setT('metricWindDir', data.windDir);
@@ -1346,5 +1333,6 @@ window.addEventListener('DOMContentLoaded', () => {
   selectCity('abidjan');
 });
 </script>
+<script src="assets/uniform-site.js"></script>
 </body>
 </html>

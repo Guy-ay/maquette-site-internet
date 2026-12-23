@@ -7,8 +7,8 @@
 <meta name="description" content="Consultez et téléchargez les publications officielles de la SODEXAM : Bulletins agrométéorologiques, surveillance des feux de brousse, certification ISO 9001:2015, rapports d'activités.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/phosphor/style.css" />
 <style>
 
 /* ============================================================
@@ -62,8 +62,8 @@
 .flash-label {
   background: #EF4444;
   color: white;
-  font-weight: 800;
-  font-size: 11px;
+  font-weight: 700;
+  font-size: 12px;
   padding: 0 16px;
   height: 100%;
   display: flex;
@@ -89,7 +89,7 @@
   display: flex;
   white-space: nowrap;
   animation: flashTicker 42s linear infinite;
-  font-size: 12.5px;
+  font-size: 12px;
   font-weight: 500;
   color: #F4F4F5;
 }
@@ -101,7 +101,7 @@
 }
 .flash-track span::before {
   content: "•";
-  color: var(--orange);
+  color: var(--orange-text);
   font-size: 18px;
   margin-right: 12px;
 }
@@ -128,7 +128,7 @@
   align-items: center;
   justify-content: space-between;
   height: 68px !important;
-  gap: 20px;
+  gap: 16px;
 }
 .logo-wrap {
   display: flex;
@@ -149,7 +149,7 @@
   gap: 4px;
 }
 .nav-link {
-  font-size: 13.5px;
+  font-size: 14px;
   font-weight: 600;
   color: var(--text-main);
   padding: 8px 12px;
@@ -157,11 +157,11 @@
   transition: all var(--dur-fast) var(--ease-spring);
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 4px;
   white-space: nowrap;
 }
 .nav-link:hover, .nav-link.active {
-  color: var(--orange);
+  color: var(--orange-text);
   background: var(--orange-subtle);
 }
 .nav-item-dropdown {
@@ -178,7 +178,7 @@
   left: 0;
   background: white;
   min-width: 260px;
-  border-radius: 14px;
+  border-radius: 12px;
   border: 1px solid var(--border-light);
   box-shadow: 0 20px 40px -10px rgba(28, 25, 23, 0.12);
   padding: 8px;
@@ -192,9 +192,9 @@
   gap: 2px;
 }
 .dropdown-panel a {
-  padding: 9px 14px;
+  padding: 8px 12px;
   border-radius: 8px;
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 600;
   color: var(--text-muted);
   transition: all var(--dur-fast) var(--ease-spring);
@@ -204,11 +204,11 @@
 }
 .dropdown-panel a:hover, .dropdown-panel a.active-item {
   background: var(--orange-subtle);
-  color: var(--orange);
+  color: var(--orange-text);
   transform: translateX(3px);
 }
 .chev {
-  font-size: 9px;
+  font-size: 12px;
   transition: transform var(--dur-fast);
   opacity: 0.6;
 }
@@ -225,7 +225,7 @@
   display: none;
   flex-direction: column;
   justify-content: center;
-  gap: 5px;
+  gap: 4px;
   width: 38px;
   height: 38px;
   border: 1px solid var(--border-light);
@@ -288,14 +288,14 @@
 .drawer-links {
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 4px;
 }
 .drawer-links a {
   display: flex;
   align-items: center;
   gap: 12px;
-  padding: 10px 14px;
-  border-radius: 10px;
+  padding: 8px 12px;
+  border-radius: 8px;
   font-size: 14px;
   font-weight: 600;
   color: var(--text-main);
@@ -304,7 +304,7 @@
 }
 .drawer-links a.active, .drawer-links a:hover {
   background: var(--orange-subtle);
-  color: var(--orange);
+  color: var(--orange-text);
 }
 
 /* ============================================================
@@ -312,10 +312,10 @@
    ============================================================ */
 .footer {
   background: #18181B;
-  color: #A8A29E;
-  padding: 64px 0 28px;
+  color: var(--text-subtle);
+  padding: 64px 0 24px;
   font-size: 14px;
-  border-top: 3px solid var(--orange);
+  border-top: 3px solid var(--action);
 }
 .footer-grid {
   display: grid;
@@ -327,7 +327,7 @@
   color: white;
   font-size: 16px;
   font-weight: 700;
-  margin-bottom: 20px;
+  margin-bottom: 16px;
   position: relative;
   padding-bottom: 8px;
 }
@@ -338,42 +338,42 @@
   left: 0;
   width: 30px;
   height: 2px;
-  background: var(--orange);
+  background: var(--action);
 }
 .footer-links {
   list-style: none;
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 8px;
   padding: 0;
   margin: 0;
 }
 .footer-links a {
-  color: #A8A29E;
+  color: var(--text-subtle);
   transition: all var(--dur-fast) var(--ease-spring);
   display: inline-block;
 }
 .footer-links a:hover {
-  color: var(--orange);
+  color: var(--orange-text);
   transform: translateX(4px);
 }
 .footer-bottom {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding-top: 28px;
+  padding-top: 24px;
   border-top: 1px solid rgba(255,255,255,0.08);
-  font-size: 13px;
+  font-size: 14px;
   flex-wrap: wrap;
   gap: 16px;
   color: #57534E;
 }
 .footer-bottom a {
-  color: #A8A29E;
+  color: var(--text-subtle);
   transition: color var(--dur-fast);
 }
 .footer-bottom a:hover {
-  color: var(--orange);
+  color: var(--orange-text);
 }
 
 @media (max-width: 991px) {
@@ -398,10 +398,10 @@ body {
 
 /* Hero Documentation */
 .doc-hero {
-  background: linear-gradient(135deg, #18181B 0%, #27201C 60%, #1C1917 100%);
+  background: linear-gradient(#18181B, #18181B);
   color: white;
-  padding: 46px 0 38px;
-  border-bottom: 3px solid var(--orange);
+  padding: 48px 0 40px;
+  border-bottom: 3px solid var(--action);
   position: relative;
   overflow: hidden;
 }
@@ -410,7 +410,7 @@ body {
   position: absolute;
   top: -40px; right: -40px;
   width: 420px; height: 420px;
-  background: radial-gradient(circle, rgba(242,106,33,0.14) 0%, transparent 70%);
+  background: linear-gradient(transparent, transparent);
   border-radius: 50%;
   pointer-events: none;
 }
@@ -418,24 +418,24 @@ body {
   display: flex;
   align-items: center;
   gap: 8px;
-  font-size: 13px;
+  font-size: 14px;
   color: #A1A1AA;
-  margin-bottom: 14px;
+  margin-bottom: 12px;
 }
 .doc-breadcrumb a { color: #D4D4D8; text-decoration: none; transition: color 0.2s; }
-.doc-breadcrumb a:hover { color: var(--orange); }
+.doc-breadcrumb a:hover { color: var(--orange-text); }
 .doc-hero-title {
-  font-family: 'Playfair Display', Georgia, serif;
-  font-size: 34px;
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  font-size: 36px;
   font-weight: 700;
   line-height: 1.2;
-  margin-bottom: 10px;
+  margin-bottom: 8px;
   color: #FFFFFF;
 }
-.doc-hero-title span { color: var(--orange); }
+.doc-hero-title span { color: var(--orange-text); }
 .doc-hero-subtitle {
   color: #D4D4D8;
-  font-size: 15px;
+  font-size: 16px;
   max-width: 780px;
   line-height: 1.6;
 }
@@ -449,20 +449,20 @@ body {
 .doc-stats-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 20px;
+  gap: 16px;
 }
 .doc-stat-card {
   display: flex;
   align-items: center;
-  gap: 14px;
+  gap: 12px;
   padding: 8px 12px;
 }
 .doc-stat-icon {
   width: 42px;
   height: 42px;
-  border-radius: 10px;
+  border-radius: 8px;
   background: rgba(242,106,33,0.1);
-  color: var(--orange);
+  color: var(--orange-text);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -471,7 +471,7 @@ body {
 }
 .doc-stat-val {
   font-size: 18px;
-  font-weight: 800;
+  font-weight: 700;
   color: var(--text-main);
   line-height: 1.2;
 }
@@ -480,42 +480,170 @@ body {
   color: var(--text-muted);
 }
 
-/* Main layout */
+/* ============================================================
+   CATALOGUE OFFICIEL STYLE ANAC (#typedoc) + LECTEUR PDF INTÉGRÉ
+   ============================================================ */
 .doc-main-section {
-  padding: 36px 0 60px;
+  padding: 32px 0 64px;
 }
-.doc-controls-bar {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  padding: 20px 24px;
-  margin-bottom: 28px;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+.anac-layout {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 24px;
+  align-items: start;
 }
-.doc-search-row {
+.anac-sidebar {
   display: flex;
+  flex-direction: column;
   gap: 16px;
+  position: sticky;
+  top: 88px;
+}
+.anac-side-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-light);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(28, 25, 23, 0.04);
+}
+.anac-side-head {
+  background: #18181B;
+  color: #FFFFFF;
+  padding: 12px 16px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.9px;
+  display: flex;
   align-items: center;
-  margin-bottom: 18px;
+  gap: 8px;
+  border-bottom: 2px solid var(--action);
+}
+.anac-side-head.is-green {
+  border-bottom-color: var(--green);
+}
+.anac-side-list {
+  display: flex;
+  flex-direction: column;
+  padding: 8px;
+  gap: 4px;
+}
+.anac-side-btn {
+  width: 100%;
+  text-align: left;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--text-main);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  transition: all 0.2s ease;
+  font-family: inherit;
+}
+.anac-side-btn:hover {
+  background: var(--bg-page);
+  color: var(--orange-text);
+}
+.anac-side-btn.active {
+  background: var(--orange-subtle);
+  border-color: rgba(242, 106, 33, 0.35);
+  color: var(--orange-text);
+  font-weight: 700;
+}
+.anac-side-btn .side-left {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+.anac-side-btn .side-count {
+  font-size: 12px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 9999px;
+  background: var(--bg-subtle);
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+.anac-side-btn.active .side-count {
+  background: var(--action);
+  color: #FFFFFF;
+}
+
+/* Main catalog panel */
+.anac-catalog-panel {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-light);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 28px -10px rgba(28, 25, 23, 0.07);
+}
+.anac-catalog-header {
+  padding: 16px 24px;
+  border-bottom: 1px solid var(--border-light);
+  background: linear-gradient(#FFFFFF, #FFFFFF);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.anac-catalog-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.anac-catalog-title {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text-main);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.anac-catalog-pill {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+  padding: 4px 8px;
+  border-radius: 9999px;
+  background: rgba(220, 38, 38, 0.1);
+  color: #DC2626;
+}
+.anac-toolbar {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
 }
 .doc-search-box {
   flex: 1;
+  min-width: 220px;
   position: relative;
 }
 .doc-search-box i {
   position: absolute;
-  left: 16px;
+  left: 14px;
   top: 50%;
   transform: translateY(-50%);
   color: #A1A1AA;
-  font-size: 15px;
+  font-size: 14px;
 }
 .doc-search-input {
   width: 100%;
-  padding: 12px 16px 12px 44px;
-  border: 1px solid var(--border);
+  padding: 8px 12px 8px 40px;
+  border: 1px solid var(--border-light);
   border-radius: 8px;
-  background: var(--bg-page);
+  background: #FFFFFF;
   color: var(--text-main);
   font-size: 14px;
   font-family: inherit;
@@ -523,264 +651,443 @@ body {
 }
 .doc-search-input:focus {
   outline: none;
-  border-color: var(--orange);
-  box-shadow: 0 0 0 3px rgba(242,106,33,0.15);
+  border-color: var(--action);
+  box-shadow: 0 0 0 3px rgba(242,106,33,0.14);
 }
 .doc-year-select {
-  padding: 12px 18px;
-  border: 1px solid var(--border);
+  padding: 8px 12px;
+  border: 1px solid var(--border-light);
   border-radius: 8px;
-  background: var(--bg-page);
+  background: #FFFFFF;
   color: var(--text-main);
   font-size: 14px;
+  font-weight: 600;
   font-family: inherit;
   cursor: pointer;
 }
-.doc-year-select:focus {
-  outline: none;
-  border-color: var(--orange);
+.anac-view-switch {
+  display: inline-flex;
+  background: var(--bg-subtle);
+  padding: 2px;
+  border-radius: 8px;
+  gap: 2px;
 }
-
-.doc-cat-filters {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-.doc-filter-btn {
-  padding: 8px 14px;
-  border-radius: 20px;
-  border: 1px solid var(--border);
-  background: var(--bg-page);
+.anac-view-btn {
+  border: none;
+  background: transparent;
   color: var(--text-muted);
-  font-size: 13px;
-  font-weight: 600;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 700;
   cursor: pointer;
-  transition: all 0.2s ease;
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 4px;
+  font-family: inherit;
 }
-.doc-filter-btn:hover {
-  border-color: var(--orange);
-  color: var(--orange);
-}
-.doc-filter-btn.active {
-  background: var(--orange);
-  border-color: var(--orange);
-  color: white;
-}
-.doc-filter-count {
-  font-size: 11px;
-  padding: 2px 6px;
-  border-radius: 10px;
-  background: rgba(0,0,0,0.08);
-}
-.doc-filter-btn.active .doc-filter-count {
-  background: rgba(255,255,255,0.25);
-  color: white;
+.anac-view-btn.active {
+  background: #FFFFFF;
+  color: var(--orange-text);
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
 }
 
-/* Grid of docs */
-.doc-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
-  gap: 22px;
+/* Official ANAC-style Document Table */
+.anac-table-wrap {
+  width: 100%;
+  overflow-x: auto;
 }
-.doc-card {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  padding: 22px;
+.anac-doc-table {
+  width: 100%;
+  border-collapse: collapse;
+  display: table !important;
+}
+.anac-doc-table thead th {
+  background: #F7F4F0;
+  color: var(--text-muted);
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--border-light);
+  white-space: nowrap;
+}
+.anac-doc-table tbody tr {
+  border-bottom: 1px solid var(--border-light);
+  transition: background 0.18s ease;
+}
+.anac-doc-table tbody tr:hover {
+  background: #FFFBF7;
+}
+.anac-doc-table tbody td {
+  padding: 16px 16px;
+  vertical-align: middle;
+  font-size: 14px;
+  color: var(--text-main);
+}
+.anac-doc-cell {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+.anac-pdf-icon {
+  width: 40px;
+  height: 44px;
+  border-radius: 8px;
+  background: linear-gradient(#FEF2F2, #FEF2F2);
+  border: 1px solid rgba(220, 38, 38, 0.22);
+  color: #DC2626;
   display: flex;
   flex-direction: column;
-  transition: all 0.25s ease;
-  position: relative;
-  overflow: hidden;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 16px;
+  line-height: 1;
+  gap: 2px;
 }
-.doc-card:hover {
-  transform: translateY(-3px);
-  border-color: rgba(242,106,33,0.4);
-  box-shadow: 0 10px 24px rgba(0,0,0,0.06);
+.anac-pdf-icon span {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+.anac-doc-title-link {
+  background: none;
+  border: none;
+  padding: 0;
+  text-align: left;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-main);
+  line-height: 1.35;
+  cursor: pointer;
+  transition: color 0.18s ease;
+}
+.anac-doc-title-link:hover {
+  color: var(--orange-text);
+  text-decoration: underline;
+}
+.anac-doc-sub {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-top: 4px;
+  line-height: 1.45;
+}
+.anac-ref-code {
+  display: inline-block;
+  margin-top: 4px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text-muted);
+  background: var(--bg-subtle);
+  padding: 2px 8px;
+  border-radius: 4px;
 }
 .doc-card-badge {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  font-size: 11px;
+  gap: 4px;
+  font-size: 12px;
   font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.5px;
-  padding: 4px 10px;
+  letter-spacing: 0.4px;
+  padding: 4px 8px;
   border-radius: 6px;
-  margin-bottom: 14px;
-  width: fit-content;
+  white-space: nowrap;
 }
-.badge-agrometeo { background: rgba(30,122,60,0.12); color: #1E7A3C; }
-.badge-feux { background: rgba(239,68,68,0.12); color: #DC2626; }
-.badge-iso { background: rgba(242,106,33,0.12); color: var(--orange); }
-.badge-climat { background: rgba(13,148,136,0.12); color: #0D9488; }
-.badge-reglement { background: rgba(107,114,128,0.12); color: #4B5563; }
+.badge-vigilance { background: rgba(242,106,33,0.12); color: var(--orange-text); }
+.badge-feux { background: rgba(220,38,38,0.11); color: #DC2626; }
+.badge-climat { background: rgba(13,148,136,0.12); color: #0F766E; }
+.badge-env { background: rgba(30,122,60,0.12); color: #1E7A3C; }
 
+.anac-pages-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 8px;
+  border-radius: 9999px;
+  background: rgba(30, 122, 60, 0.1);
+  color: var(--green);
+  white-space: nowrap;
+}
+.anac-pages-pill.is-4p {
+  background: rgba(242, 106, 33, 0.14);
+  color: var(--orange-text);
+  border: 1px solid rgba(242, 106, 33, 0.3);
+}
+.anac-size-sub {
+  display: block;
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-top: 4px;
+  white-space: nowrap;
+}
+.anac-actions-cell {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+  white-space: nowrap;
+}
+.doc-btn {
+  padding: 8px 12px;
+  font-size: 12px;
+  font-weight: 700;
+  border-radius: 6px;
+  text-align: center;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  font-family: inherit;
+}
+.doc-btn-preview {
+  background: #FFFFFF;
+  border: 1px solid var(--border-light);
+  color: var(--text-main);
+}
+.doc-btn-preview:hover {
+  border-color: var(--action);
+  color: var(--orange-text);
+  background: var(--orange-subtle);
+}
+.doc-btn-download {
+  background: var(--action);
+  border: 1px solid var(--action);
+  color: #FFFFFF;
+}
+.doc-btn-download:hover {
+  background: var(--action-hover);
+  color: #FFFFFF;
+}
+
+/* Grid View (optional toggle) */
+.doc-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  padding: 16px;
+}
+.doc-card {
+  background: var(--bg-page);
+  border: 1px solid var(--border-light);
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: all 0.2s ease;
+}
+.doc-card:hover {
+  border-color: rgba(242, 106, 33, 0.45);
+  background: #FFFFFF;
+  box-shadow: 0 10px 24px rgba(28, 25, 23, 0.06);
+}
 .doc-card-title {
   font-size: 16px;
   font-weight: 700;
   color: var(--text-main);
   line-height: 1.35;
-  margin-bottom: 10px;
 }
 .doc-card-desc {
-  font-size: 13px;
+  font-size: 12px;
   color: var(--text-muted);
-  line-height: 1.55;
-  margin-bottom: 18px;
+  line-height: 1.5;
   flex-grow: 1;
 }
 .doc-card-meta {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding-top: 14px;
-  border-top: 1px solid var(--border);
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-top: 8px;
+  border-top: 1px solid var(--border-light);
   font-size: 12px;
   color: var(--text-muted);
-  margin-bottom: 16px;
-}
-.doc-meta-item {
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
 }
 .doc-card-actions {
   display: flex;
-  gap: 10px;
+  gap: 8px;
 }
-.doc-btn {
+.doc-card-actions .doc-btn {
   flex: 1;
-  padding: 9px 12px;
-  font-size: 12.5px;
-  font-weight: 600;
-  border-radius: 6px;
-  text-align: center;
-  cursor: pointer;
-  display: inline-flex;
+}
+
+/* Pagination bar (ANAC style) */
+.anac-pagination-bar {
+  padding: 12px 24px;
+  border-top: 1px solid var(--border-light);
+  background: #FAF8F5;
+  display: flex;
   align-items: center;
-  justify-content: center;
-  gap: 6px;
-  text-decoration: none;
-  transition: all 0.2s ease;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 12px;
+  color: var(--text-muted);
 }
-.doc-btn-preview {
-  background: var(--bg-page);
-  border: 1px solid var(--border);
+.anac-page-btns {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.anac-page-btn {
+  min-width: 34px;
+  height: 34px;
+  padding: 0 8px;
+  border-radius: 6px;
+  border: 1px solid var(--border-light);
+  background: #FFFFFF;
   color: var(--text-main);
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: inherit;
 }
-.doc-btn-preview:hover {
-  background: var(--surface);
-  border-color: var(--orange);
-  color: var(--orange);
+.anac-page-btn:hover:not(:disabled) {
+  border-color: var(--action);
+  color: var(--orange-text);
 }
-.doc-btn-download {
-  background: var(--orange);
-  border: 1px solid var(--orange);
-  color: white;
+.anac-page-btn.active {
+  background: var(--action);
+  border-color: var(--action);
+  color: #FFFFFF;
 }
-.doc-btn-download:hover {
-  background: #E05A13;
+.anac-page-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
 }
 
 /* Empty state */
 .doc-empty-state {
-  grid-column: 1 / -1;
   text-align: center;
-  padding: 60px 20px;
-  background: var(--surface);
-  border: 1px dashed var(--border);
-  border-radius: 12px;
+  padding: 48px 16px;
 }
 .doc-empty-state i {
-  font-size: 42px;
+  font-size: 36px;
   color: #A1A1AA;
-  margin-bottom: 14px;
+  margin-bottom: 12px;
 }
 .doc-empty-title {
   font-size: 18px;
   font-weight: 700;
-  margin-bottom: 6px;
+  margin-bottom: 4px;
 }
 .doc-empty-sub {
   color: var(--text-muted);
   font-size: 14px;
 }
 
-/* Preview Modal */
+/* Embedded PDF Viewer Modal */
 .doc-modal-overlay {
   position: fixed;
-  top: 0; left: 0; right: 0; bottom: 0;
-  background: rgba(0,0,0,0.65);
-  backdrop-filter: blur(4px);
+  inset: 0;
+  background: rgba(15, 23, 42, 0.78);
+  backdrop-filter: blur(5px);
   z-index: 9999;
   display: none;
   align-items: center;
   justify-content: center;
-  padding: 20px;
+  padding: 16px;
 }
 .doc-modal-overlay.active { display: flex; }
 .doc-modal-card {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 14px;
-  max-width: 680px;
+  background: #FFFFFF;
+  border-radius: 12px;
+  max-width: 1040px;
   width: 100%;
-  max-height: 90vh;
-  overflow-y: auto;
-  box-shadow: 0 20px 40px rgba(0,0,0,0.25);
-  animation: modalIn 0.25s ease-out;
+  height: 88vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.4);
+  animation: modalIn 0.22s ease-out;
 }
 @keyframes modalIn {
-  from { opacity: 0; transform: scale(0.96) translateY(10px); }
+  from { opacity: 0; transform: scale(0.97) translateY(8px); }
   to { opacity: 1; transform: scale(1) translateY(0); }
 }
 .doc-modal-header {
-  padding: 20px 24px;
-  border-bottom: 1px solid var(--border);
+  padding: 16px 16px;
+  border-bottom: 1px solid var(--border-light);
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 12px;
+  background: #18181B;
+  color: #FFFFFF;
+}
+.doc-modal-title-wrap {
+  min-width: 0;
 }
 .doc-modal-title {
-  font-size: 17px;
+  font-size: 16px;
   font-weight: 700;
-  color: var(--text-main);
+  color: #FFFFFF;
+  line-height: 1.3;
+}
+.doc-modal-meta {
+  font-size: 12px;
+  color: #D4D4D8;
+  margin-top: 2px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
 }
 .doc-modal-close {
-  background: none;
+  background: rgba(255,255,255,0.12);
   border: none;
-  font-size: 20px;
-  color: var(--text-muted);
+  font-size: 18px;
+  color: #FFFFFF;
   cursor: pointer;
-  width: 32px;
-  height: 32px;
-  display: flex;
+  width: 36px;
+  height: 36px;
+  display: inline-flex;
   align-items: center;
   justify-content: center;
-  border-radius: 6px;
+  border-radius: 8px;
+  flex-shrink: 0;
 }
 .doc-modal-close:hover {
-  background: var(--bg-page);
-  color: var(--text-main);
+  background: var(--action);
 }
 .doc-modal-body {
-  padding: 24px;
+  flex: 1;
+  background: #3F3F46;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.pdf-iframe-viewer {
+  width: 100%;
+  height: 100%;
+  border: none;
+  background: #52525B;
 }
 .doc-modal-footer {
-  padding: 16px 24px;
-  border-top: 1px solid var(--border);
-  background: var(--bg-page);
+  padding: 12px 16px;
+  border-top: 1px solid var(--border-light);
+  background: #FAF8F5;
   display: flex;
-  justify-content: flex-end;
-  gap: 12px;
-  border-bottom-left-radius: 14px;
-  border-bottom-right-radius: 14px;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.doc-modal-footer-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
 }
 
 /* Toast notification */
@@ -790,39 +1097,83 @@ body {
   right: 24px;
   background: #18181B;
   color: white;
-  padding: 14px 20px;
+  padding: 12px 16px;
   border-radius: 8px;
   box-shadow: 0 8px 24px rgba(0,0,0,0.2);
   display: flex;
   align-items: center;
   gap: 12px;
-  font-size: 13.5px;
+  font-size: 14px;
   font-weight: 600;
   z-index: 10000;
   opacity: 0;
   transform: translateY(20px);
   transition: all 0.3s ease;
   pointer-events: none;
-  border-left: 4px solid var(--orange);
+  border: 1px solid var(--action);
 }
 .doc-toast.visible {
   opacity: 1;
   transform: translateY(0);
 }
 
-@media (max-width: 900px) {
+@media (max-width: 991px) {
+  .anac-layout {
+    grid-template-columns: 1fr;
+  }
+  .anac-sidebar {
+    position: static;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
   .doc-stats-grid { grid-template-columns: repeat(2, 1fr); }
   .doc-grid { grid-template-columns: 1fr; }
-  .doc-search-row { flex-direction: column; }
+}
+@media (max-width: 768px) {
+  .anac-sidebar {
+    grid-template-columns: 1fr;
+  }
+  .anac-doc-table,
+  .anac-doc-table tbody,
+  .anac-doc-table tr,
+  .anac-doc-table td {
+    display: block !important;
+    width: 100% !important;
+  }
+  .anac-doc-table thead {
+    display: none !important;
+  }
+  .anac-doc-table tbody tr {
+    padding: 12px 16px;
+    display: flex !important;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .anac-doc-table tbody td {
+    padding: 0 !important;
+    border: none !important;
+  }
+  .anac-actions-cell {
+    justify-content: stretch;
+  }
+  .anac-actions-cell .doc-btn {
+    flex: 1;
+  }
+  .doc-modal-card {
+    height: 92vh;
+  }
 }
 @media (max-width: 600px) {
   .doc-stats-grid { grid-template-columns: 1fr; }
 }
 </style>
+<link rel="stylesheet" href="assets/uniform-site.css">
+<script src="assets/demo-store.js"></script>
 </head>
 <body>
 
-<!-- Top Bar Alertes Flash -->
+<!-- Top Bar Alertes Flash Uniforme -->
 <div class="flash-bar">
   <div class="flash-label">
     <span class="flash-pulse"></span>
@@ -831,46 +1182,44 @@ body {
   <div class="flash-track">
     <span>Monsieur Abdul Adam SYLLA officiellement confirmé Directeur Général de la SODEXAM par le Conseil d'Administration</span>
     <span>Inauguration du nouveau siège « Général Abdoulaye Coulibaly » : 28 ans d'excellence aéroportuaire et météorologique</span>
-    <span>Avis de fortes pluies orageuses sur le Littoral et le Sud-Forestier — Suivez les bulletins météo quotidiens</span>
-    <span>Modernisation des plates-formes aéroportuaires régionales : focus sur l'Aéroport de San Pedro et de Kong</span>
+    <span>Avis météorologique national — Suivez les bulletins météo quotidiens et la vigilance VIGICLIM</span>
+    <span>Modernisation des plates-formes aéroportuaires régionales : focus sur San Pedro, Bouaké, Korhogo et Kong</span>
     <span>Programme de bourses Dominique Ouattara : la SODEXAM accompagne 20 nouvelles bachelières vers l'aviation civile</span>
   </div>
 </div>
 
-<!-- Header Principal -->
+<!-- Header Principal Uniforme -->
 <header class="main-header">
   <div class="container header-inner">
     <a href="index.html" class="logo-wrap" title="SODEXAM — Retour à l'accueil">
-      <img src="images/logo-sodexam.png" alt="SODEXAM Logo Officiel" class="header-logo-img">
+      <img src="images/logo-sodexam.webp" alt="SODEXAM Logo Officiel" class="header-logo-img">
     </a>
 
-    <nav class="main-nav">
+    <nav class="main-nav" aria-label="Navigation principale">
       <a href="index.html" class="nav-link">
-        <i class="fa-solid fa-house" style="font-size:12px;"></i> Accueil
+        <i class="ph-bold ph-house" style="font-size:12px;"></i> Accueil
       </a>
-      
-      <!-- Qui sommes-nous -->
+
       <div class="nav-item-dropdown">
         <a href="presentation.html" class="nav-link">
-          Qui sommes-nous <span class="chev"><i class="fa-solid fa-chevron-down"></i></span>
+          Qui sommes-nous <span class="chev"><i class="ph-bold ph-caret-down"></i></span>
         </a>
         <div class="dropdown-panel">
           <a href="presentation.html">Présentation de la SODEXAM</a>
+          <a href="video-presentation.html"><i class="ph-bold ph-play" style="font-size:12px; color:var(--orange-text);"></i> Vidéo Officielle (30s)</a>
           <a href="mot-du-dg.html">Mot du Directeur Général</a>
           <a href="gouvernance.html">Conseil d'Administration</a>
           <a href="comite-direction.html">Comité de Direction</a>
         </div>
       </div>
 
-      <!-- Aéroports -->
       <a href="navigation-aeroports.html" class="nav-link">
         Aéroports
       </a>
 
-      <!-- Météorologie -->
       <div class="nav-item-dropdown">
         <a href="meteo.html" class="nav-link active">
-          Météorologie <span class="chev"><i class="fa-solid fa-chevron-down"></i></span>
+          Météorologie <span class="chev"><i class="ph-bold ph-caret-down"></i></span>
         </a>
         <div class="dropdown-panel">
           <a href="meteo.html">Météo (Prévisions &amp; Vigilance)</a>
@@ -879,10 +1228,9 @@ body {
         </div>
       </div>
 
-      <!-- Médecine (ex-CERMA) -->
       <div class="nav-item-dropdown">
         <a href="presentation-cerma.html" class="nav-link">
-          Médecine <span class="chev"><i class="fa-solid fa-chevron-down"></i></span>
+          Médecine <span class="chev"><i class="ph-bold ph-caret-down"></i></span>
         </a>
         <div class="dropdown-panel">
           <a href="presentation-cerma.html">Présentation du CERMA</a>
@@ -890,10 +1238,9 @@ body {
         </div>
       </div>
 
-      <!-- Actualités -->
       <div class="nav-item-dropdown">
         <a href="actualites.html" class="nav-link">
-          Actualités <span class="chev"><i class="fa-solid fa-chevron-down"></i></span>
+          Actualités <span class="chev"><i class="ph-bold ph-caret-down"></i></span>
         </a>
         <div class="dropdown-panel">
           <a href="actualites.html">Toutes les actualités (15)</a>
@@ -901,66 +1248,70 @@ body {
         </div>
       </div>
 
-      <!-- Contact -->
       <a href="contact.html" class="nav-link">
         Contact
       </a>
     </nav>
 
     <div class="header-actions">
-      <button class="burger-btn" id="burgerToggle" aria-label="Menu Mobile">
+      <button type="button" class="burger-btn" id="burgerToggle" aria-label="Ouvrir le menu mobile" aria-controls="mobileDrawer" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
     </div>
   </div>
 </header>
 
-<!-- Mobile Drawer Overlay -->
-<div class="mobile-drawer" id="mobileDrawer">
+<!-- Mobile Drawer Backdrop & Menu Uniforme -->
+<div class="mobile-drawer-backdrop" id="mobileDrawerBackdrop"></div>
+<aside class="mobile-drawer" id="mobileDrawer" aria-label="Menu mobile" aria-hidden="true">
   <div class="drawer-header">
-    <img src="images/logo-sodexam.png" alt="SODEXAM" class="header-logo-img">
-    <button class="drawer-close" id="drawerClose" aria-label="Fermer le menu"><i class="fa-solid fa-xmark"></i></button>
+    <a href="index.html" title="SODEXAM"><img src="images/logo-sodexam.webp" alt="SODEXAM" class="header-logo-img"></a>
+    <button type="button" class="drawer-close" id="drawerClose" aria-label="Fermer le menu"><i class="ph-bold ph-x"></i></button>
   </div>
-  <div class="drawer-links">
-    <a href="index.html"><i class="fa-solid fa-house"></i> Accueil</a>
-    <div style="padding: 8px 16px; font-size:11px; font-weight:800; text-transform:uppercase; color:var(--orange); letter-spacing:1px;">Qui sommes-nous</div>
-    <a href="presentation.html" style="padding-left:28px;"><i class="fa-solid fa-building"></i> Présentation de la SODEXAM</a>
-    <a href="mot-du-dg.html" style="padding-left:28px;"><i class="fa-solid fa-user-tie"></i> Mot du Directeur Général</a>
-    <a href="gouvernance.html" style="padding-left:28px;"><i class="fa-solid fa-users-gear"></i> Conseil d'Administration</a>
-    <a href="comite-direction.html" style="padding-left:28px;"><i class="fa-solid fa-sitemap"></i> Comité de Direction</a>
+  <nav class="drawer-links" aria-label="Navigation mobile">
+    <a href="index.html"><i class="ph-bold ph-house"></i> Accueil</a>
 
-    <div style="padding: 8px 16px; font-size:11px; font-weight:800; text-transform:uppercase; color:var(--orange); letter-spacing:1px;">Aviation &amp; Navigation</div>
-    <a href="navigation-aeroports.html"><i class="fa-solid fa-plane-departure"></i> Aéroports de Côte d'Ivoire</a>
+    <div class="drawer-section-label">Qui sommes-nous</div>
+    <a href="presentation.html" class="sub-link"><i class="ph-bold ph-buildings"></i> Présentation de la SODEXAM</a>
+    <a href="video-presentation.html" class="sub-link"><i class="ph-bold ph-play"></i> Vidéo Officielle (30s)</a>
+    <a href="mot-du-dg.html" class="sub-link"><i class="ph-bold ph-user"></i> Mot du Directeur Général</a>
+    <a href="gouvernance.html" class="sub-link"><i class="ph-bold ph-users-three"></i> Conseil d'Administration</a>
+    <a href="comite-direction.html" class="sub-link"><i class="ph-bold ph-tree-structure"></i> Comité de Direction</a>
 
-    <div style="padding: 8px 16px; font-size:11px; font-weight:800; text-transform:uppercase; color:var(--orange); letter-spacing:1px;">Météorologie</div>
-    <a href="meteo.html" style="padding-left:28px;"><i class="fa-solid fa-cloud-sun-rain"></i> Météo (Prévisions &amp; Vigilance)</a>
-    <a href="nos-stations.html" style="padding-left:28px;"><i class="fa-solid fa-tower-broadcast"></i> Nos stations</a>
-    <a href="documentation.html" class="active" style="padding-left:28px;"><i class="fa-solid fa-book"></i> Notre documentation</a>
+    <div class="drawer-section-label">Aviation &amp; Navigation</div>
+    <a href="navigation-aeroports.html"><i class="ph-bold ph-airplane-takeoff"></i> Aéroports de Côte d'Ivoire</a>
 
-    <div style="padding: 8px 16px; font-size:11px; font-weight:800; text-transform:uppercase; color:var(--orange); letter-spacing:1px;">Médecine (CERMA)</div>
-    <a href="presentation-cerma.html" style="padding-left:28px;"><i class="fa-solid fa-heart-pulse"></i> Présentation du CERMA</a>
-    <a href="prestations-cerma.html" style="padding-left:28px;"><i class="fa-solid fa-stethoscope"></i> Nos prestations</a>
+    <div class="drawer-section-label">Météorologie</div>
+    <a href="meteo.html" class="sub-link"><i class="ph-bold ph-cloud-rain"></i> Météo (Prévisions &amp; Vigilance)</a>
+    <a href="nos-stations.html" class="sub-link"><i class="ph-bold ph-broadcast"></i> Nos stations</a>
+    <a href="documentation.html" class="sub-link active"><i class="ph-bold ph-book"></i> Notre documentation</a>
 
-    <div style="padding: 8px 16px; font-size:11px; font-weight:800; text-transform:uppercase; color:var(--orange); letter-spacing:1px;">Actualités &amp; Médias</div>
-    <a href="actualites.html" style="padding-left:28px;"><i class="fa-regular fa-newspaper"></i> Toutes les actualités</a>
-    <a href="magazine-aerien.html" style="padding-left:28px;"><i class="fa-solid fa-video"></i> Magazine L'Aérien (Presse &amp; Vidéo)</a>
+    <div class="drawer-section-label">Médecine (CERMA)</div>
+    <a href="presentation-cerma.html" class="sub-link"><i class="ph-bold ph-heartbeat"></i> Présentation du CERMA</a>
+    <a href="prestations-cerma.html" class="sub-link"><i class="ph-bold ph-stethoscope"></i> Nos prestations</a>
 
-    <a href="contact.html"><i class="fa-solid fa-envelope"></i> Contact</a>
-  </div>
-</div>
+    <div class="drawer-section-label">Actualités &amp; Médias</div>
+    <a href="actualites.html" class="sub-link"><i class="ph-bold ph-newspaper"></i> Toutes les actualités (15)</a>
+    <a href="magazine-aerien.html" class="sub-link"><i class="ph-bold ph-video-camera"></i> Magazine L'Aérien (Presse &amp; Vidéo)</a>
+
+    <a href="contact.html"><i class="ph-bold ph-envelope-simple"></i> Contact</a>
+  </nav>
+</aside>
+
+
 
 
 <!-- Hero Documentation -->
 <section class="doc-hero">
   <div class="container">
     <div class="doc-breadcrumb">
-      <a href="index.html"><i class="fa-solid fa-house"></i> Accueil</a>
-      <span><i class="fa-solid fa-chevron-right" style="font-size:10px;"></i></span>
+      <a href="index.html"><i class="ph-bold ph-house"></i> Accueil</a>
+      <span><i class="ph-bold ph-caret-right" style="font-size:12px;"></i></span>
       <a href="meteorologie.html">Météorologie</a>
-      <span><i class="fa-solid fa-chevron-right" style="font-size:10px;"></i></span>
+      <span><i class="ph-bold ph-caret-right" style="font-size:12px;"></i></span>
       <span style="color:#FFFFFF; font-weight:600;">Notre Documentation</span>
     </div>
-    <h1 class="doc-hero-title">Centre de Documentation & <span>Publications</span></h1>
+    <h1 class="doc-hero-title">Centre de documentation & <span>publications</span></h1>
     <p class="doc-hero-subtitle">
       Accédez en libre consultation aux bulletins agrométéorologiques décadaires, alertes feux de brousse, rapports climatiques annuels, certifications de management de la qualité ISO 9001:2015 et documents réglementaires publiés par la SODEXAM.
     </p>
@@ -972,107 +1323,177 @@ body {
   <div class="container">
     <div class="doc-stats-grid">
       <div class="doc-stat-card">
-        <div class="doc-stat-icon"><i class="fa-solid fa-file-lines"></i></div>
+        <div class="doc-stat-icon"><i class="ph-bold ph-file-pdf"></i></div>
         <div>
-          <div class="doc-stat-val">18 Publications</div>
-          <div class="doc-stat-lbl">Documents officiels vérifiés</div>
+          <div class="doc-stat-val">12 PDF Officiels</div>
+          <div class="doc-stat-lbl">Publications réelles SODEXAM</div>
         </div>
       </div>
       <div class="doc-stat-card">
-        <div class="doc-stat-icon"><i class="fa-solid fa-award"></i></div>
+        <div class="doc-stat-icon"><i class="ph-bold ph-book-open"></i></div>
         <div>
-          <div class="doc-stat-val">ISO 9001:2015</div>
-          <div class="doc-stat-lbl">Certification AFAQ AFNOR</div>
+          <div class="doc-stat-val">4 Dossiers 4 Pages</div>
+          <div class="doc-stat-lbl">Feux de brousse &amp; Climat</div>
         </div>
       </div>
       <div class="doc-stat-card">
-        <div class="doc-stat-icon"><i class="fa-solid fa-seedling"></i></div>
+        <div class="doc-stat-icon"><i class="ph-bold ph-eye"></i></div>
         <div>
-          <div class="doc-stat-val">Agrométéo & Feux</div>
-          <div class="doc-stat-lbl">Suivi décadaire et satellite</div>
+          <div class="doc-stat-val">Lecteur Intégré</div>
+          <div class="doc-stat-lbl">Consultation directe en ligne</div>
         </div>
       </div>
       <div class="doc-stat-card">
-        <div class="doc-stat-icon"><i class="fa-solid fa-shield-halved"></i></div>
+        <div class="doc-stat-icon"><i class="ph-bold ph-download-simple"></i></div>
         <div>
-          <div class="doc-stat-val">Décret N° 97-228</div>
-          <div class="doc-stat-lbl">Textes d'utilité publique</div>
+          <div class="doc-stat-val">Accès Libre PDF</div>
+          <div class="doc-stat-lbl">Téléchargement immédiat</div>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- Documentation Main Content -->
-<section class="doc-main-section">
+<!-- Documentation Main Content (Architecture Réglementaire Style ANAC #typedoc) -->
+<section class="doc-main-section" id="typedoc">
   <div class="container">
-    
-    <!-- Controls (Search & Filters) -->
-    <div class="doc-controls-bar">
-      <div class="doc-search-row">
-        <div class="doc-search-box">
-          <i class="fa-solid fa-magnifying-glass"></i>
-          <input type="text" id="docSearchInput" class="doc-search-input" placeholder="Rechercher un document par titre, mot-clé, code ou thème (ex: feu de brousse, décade, ISO, PRESAGG)...">
+    <div class="anac-layout">
+
+      <!-- Sidebar Domaines & Types de documents -->
+      <aside class="anac-sidebar" aria-label="Filtres par domaine et type de document">
+        <div class="anac-side-card">
+          <div class="anac-side-head">
+            <i class="ph-bold ph-tree-view"></i> Domaines
+          </div>
+          <div class="anac-side-list" id="domainFilterList">
+            <button type="button" class="anac-side-btn active" data-domain="all">
+              <span class="side-left"><i class="ph-bold ph-stack"></i> Tous les domaines</span>
+              <span class="side-count" id="dom-count-all">12</span>
+            </button>
+            <button type="button" class="anac-side-btn" data-domain="feux">
+              <span class="side-left"><i class="ph-bold ph-fire"></i> Feux de Brousse &amp; Forêts</span>
+              <span class="side-count" id="dom-count-feux">3</span>
+            </button>
+            <button type="button" class="anac-side-btn" data-domain="vigilance">
+              <span class="side-left"><i class="ph-bold ph-shield"></i> Vigilance Météo 2026</span>
+              <span class="side-count" id="dom-count-vigilance">4</span>
+            </button>
+            <button type="button" class="anac-side-btn" data-domain="climat">
+              <span class="side-left"><i class="ph-bold ph-cloud-rain"></i> Climatologie &amp; Saisons</span>
+              <span class="side-count" id="dom-count-climat">4</span>
+            </button>
+            <button type="button" class="anac-side-btn" data-domain="env">
+              <span class="side-left"><i class="ph-bold ph-leaf"></i> Politique &amp; Qualité</span>
+              <span class="side-count" id="dom-count-env">1</span>
+            </button>
+          </div>
         </div>
-        <select id="docYearFilter" class="doc-year-select">
-          <option value="all">Toutes les années</option>
-          <option value="2024">Année 2024</option>
-          <option value="2023">Année 2023</option>
-          <option value="2022">Année 2022</option>
-          <option value="officiel">Textes Fondateurs</option>
-        </select>
+
+        <div class="anac-side-card">
+          <div class="anac-side-head is-green">
+            <i class="ph-bold ph-file-pdf"></i> Types de Documents
+          </div>
+          <div class="anac-side-list" id="typeFilterList">
+            <button type="button" class="anac-side-btn active" data-type="all">
+              <span class="side-left"><i class="ph-bold ph-file-text"></i> Tous les formats</span>
+              <span class="side-count">12</span>
+            </button>
+            <button type="button" class="anac-side-btn" data-type="4pages">
+              <span class="side-left"><i class="ph-bold ph-file-pdf" style="color:#DC2626;"></i> Documents 4 pages</span>
+              <span class="side-count">4</span>
+            </button>
+            <button type="button" class="anac-side-btn" data-type="bulletin-vigilance">
+              <span class="side-left"><i class="ph-bold ph-warning"></i> Bulletins Vigilance</span>
+              <span class="side-count">4</span>
+            </button>
+            <button type="button" class="anac-side-btn" data-type="note">
+              <span class="side-left"><i class="ph-bold ph-newspaper"></i> Notes &amp; Communiqués</span>
+              <span class="side-count">3</span>
+            </button>
+            <button type="button" class="anac-side-btn" data-type="politique">
+              <span class="side-left"><i class="ph-bold ph-medal"></i> Politique Officielle</span>
+              <span class="side-count">1</span>
+            </button>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Catalogue Principal (Tableau Officiel + Bascule Cartes + Pagination) -->
+      <div class="anac-catalog-panel">
+        <div class="anac-catalog-header">
+          <div class="anac-catalog-top">
+            <h2 class="anac-catalog-title">
+              <span id="catalogHeading">Publications &amp; bulletins officiels</span>
+              <span class="anac-catalog-pill" id="catalogResultCount">12 PDF</span>
+            </h2>
+            <div class="anac-view-switch" role="group" aria-label="Mode d'affichage">
+              <button type="button" class="anac-view-btn active" id="viewTableBtn" onclick="setViewMode('table')">
+                <i class="ph-bold ph-table"></i> Tableau
+              </button>
+              <button type="button" class="anac-view-btn" id="viewGridBtn" onclick="setViewMode('grid')">
+                <i class="ph-bold ph-dots-nine"></i> Cartes
+              </button>
+            </div>
+          </div>
+
+          <div class="anac-toolbar">
+            <div class="doc-search-box">
+              <i class="ph-bold ph-magnifying-glass"></i>
+              <input type="text" id="docSearchInput" class="doc-search-input" placeholder="Rechercher par titre, référence, thème (ex: feu de forêt, 4 pages, vigilance, Abidjan, climat)...">
+            </div>
+            <select id="docYearFilter" class="doc-year-select" aria-label="Filtrer par année">
+              <option value="all">Toutes les années</option>
+              <option value="2026">Année 2026</option>
+              <option value="2024">Année 2024</option>
+              <option value="2023">Année 2023</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="docCatalogContent">
+          <!-- Populated dynamically by JS -->
+        </div>
+
+        <div class="anac-pagination-bar" id="docPaginationBar">
+          <div id="docPaginationInfo">Affichage de 1 à 8 sur 12 documents officiels (PDF)</div>
+          <div class="anac-page-btns" id="docPaginationBtns"></div>
+        </div>
       </div>
 
-      <div class="doc-cat-filters" id="catFilterContainer">
-        <button class="doc-filter-btn active" data-cat="all">
-          <i class="fa-solid fa-layer-group"></i> Tous les documents <span class="doc-filter-count" id="count-all">18</span>
-        </button>
-        <button class="doc-filter-btn" data-cat="agrometeo">
-          <i class="fa-solid fa-wheat-awn"></i> Décades Agrométéo <span class="doc-filter-count" id="count-agrometeo">5</span>
-        </button>
-        <button class="doc-filter-btn" data-cat="feux">
-          <i class="fa-solid fa-fire-flame-curved"></i> Feux de Brousse <span class="doc-filter-count" id="count-feux">4</span>
-        </button>
-        <button class="doc-filter-btn" data-cat="iso">
-          <i class="fa-solid fa-certificate"></i> Certification ISO 9001 <span class="doc-filter-count" id="count-iso">3</span>
-        </button>
-        <button class="doc-filter-btn" data-cat="climat">
-          <i class="fa-solid fa-cloud-sun-rain"></i> Climatologie & PRESAGG <span class="doc-filter-count" id="count-climat">3</span>
-        </button>
-        <button class="doc-filter-btn" data-cat="reglement">
-          <i class="fa-solid fa-scale-balanced"></i> Textes & Rapports <span class="doc-filter-count" id="count-reglement">3</span>
-        </button>
-      </div>
     </div>
-
-    <!-- Document Grid -->
-    <div class="doc-grid" id="docGridContainer">
-      <!-- Generated by JS -->
-    </div>
-
   </div>
 </section>
 
-<!-- Modal Aperçu Document -->
-<div class="doc-modal-overlay" id="docModalOverlay">
+<!-- Modal Lecteur PDF Intégré -->
+<div class="doc-modal-overlay" id="docModalOverlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
   <div class="doc-modal-card">
     <div class="doc-modal-header">
-      <div class="doc-modal-title" id="modalTitle">Aperçu du document</div>
-      <button class="doc-modal-close" id="modalCloseBtn" aria-label="Fermer"><i class="fa-solid fa-xmark"></i></button>
+      <div class="doc-modal-title-wrap">
+        <div class="doc-modal-title" id="modalTitle">Lecteur PDF Officiel</div>
+        <div class="doc-modal-meta" id="modalMeta"></div>
+      </div>
+      <button type="button" class="doc-modal-close" id="modalCloseBtn" aria-label="Fermer le lecteur PDF"><i class="ph-bold ph-x"></i></button>
     </div>
     <div class="doc-modal-body" id="modalBody">
-      <!-- Dynamic modal content -->
+      <!-- Embedded PDF iframe injected on click -->
     </div>
     <div class="doc-modal-footer">
-      <button class="doc-btn doc-btn-preview" id="modalCloseActionBtn">Fermer</button>
-      <button class="doc-btn doc-btn-download" id="modalDownloadBtn"><i class="fa-solid fa-download"></i> Télécharger le PDF officiel</button>
+      <span style="font-size:12px; color:var(--text-muted);"><i class="ph-bold ph-info" style="color:var(--orange-text); margin-right:4px;"></i> Document PDF officiel SODEXAM vérifié</span>
+      <div class="doc-modal-footer-actions">
+        <a href="#" target="_blank" rel="noopener" class="doc-btn doc-btn-preview" id="modalOpenTabBtn">
+          <i class="ph-bold ph-arrow-square-out"></i> Ouvrir plein écran
+        </a>
+        <a href="#" download class="doc-btn doc-btn-download" id="modalDownloadBtn">
+          <i class="ph-bold ph-download-simple"></i> Télécharger le PDF
+        </a>
+      </div>
     </div>
   </div>
 </div>
 
 <!-- Toast notification -->
 <div class="doc-toast" id="docToast">
-  <i class="fa-solid fa-circle-check" style="color:var(--orange); font-size:18px;"></i>
+  <i class="ph-bold ph-check-circle" style="color:var(--orange-text); font-size:18px;"></i>
   <span id="docToastText">Téléchargement lancé avec succès.</span>
 </div>
 
@@ -1081,63 +1502,65 @@ body {
   <div class="container">
     <div class="footer-grid">
       <div>
-        <div style="margin-bottom:20px;">
+        <div style="margin-bottom:16px;">
           <a href="index.html" title="SODEXAM — Retour à l'accueil">
-            <img src="images/logo-sodexam.png" alt="SODEXAM" style="height: 48px; width: auto; display: block; filter: brightness(0) invert(1);">
+            <img src="images/logo-sodexam.webp" alt="SODEXAM" style="height: 46px; width: auto; display: block; filter: brightness(0) invert(1);">
           </a>
         </div>
-        <p style="line-height:1.7; margin-bottom:20px; color:#A8A29E; font-size:14px;">
+        <p style="line-height:1.7; margin-bottom:16px; color:var(--text-subtle); font-size:14px;">
           Société d'Exploitation et de Développement Aéroportuaire, Aéronautique et Météorologique de Côte d'Ivoire (Décret n°97-228 du 16 avril 1997). Établissement public garant de la sécurité aérienne et de la prévision météorologique nationale.
         </p>
-        <div style="display:flex; gap:12px; font-size:15px;">
-          <a href="https://www.facebook.com/sodexam.ci" target="_blank" rel="noopener" style="width:36px; height:36px; border-radius:50%; background:rgba(255,255,255,0.08); display:flex; align-items:center; justify-content:center; color:#CBD5E1; transition:all 0.2s;" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-          <a href="https://x.com/sodexam" target="_blank" rel="noopener" style="width:36px; height:36px; border-radius:50%; background:rgba(255,255,255,0.08); display:flex; align-items:center; justify-content:center; color:#CBD5E1; transition:all 0.2s;" title="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
-          <a href="https://www.linkedin.com/company/sodexam" target="_blank" rel="noopener" style="width:36px; height:36px; border-radius:50%; background:rgba(255,255,255,0.08); display:flex; align-items:center; justify-content:center; color:#CBD5E1; transition:all 0.2s;" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-          <a href="https://www.youtube.com/@sodexamci7057" target="_blank" rel="noopener" style="width:36px; height:36px; border-radius:50%; background:rgba(255,255,255,0.08); display:flex; align-items:center; justify-content:center; color:#CBD5E1; transition:all 0.2s;" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        <div style="display:flex; gap:12px; font-size:16px;">
+          <a href="https://www.facebook.com/sodexam.ci" target="_blank" rel="noopener" style="width:36px; height:36px; border-radius:50%; background:rgba(255,255,255,0.08); display:flex; align-items:center; justify-content:center; color:#CBD5E1; transition:all 0.2s;" title="Facebook"><i class="ph-bold ph-facebook-logo"></i></a>
+          <a href="https://x.com/sodexam" target="_blank" rel="noopener" style="width:36px; height:36px; border-radius:50%; background:rgba(255,255,255,0.08); display:flex; align-items:center; justify-content:center; color:#CBD5E1; transition:all 0.2s;" title="X (Twitter)"><i class="ph-bold ph-x-logo"></i></a>
+          <a href="https://www.linkedin.com/company/sodexam" target="_blank" rel="noopener" style="width:36px; height:36px; border-radius:50%; background:rgba(255,255,255,0.08); display:flex; align-items:center; justify-content:center; color:#CBD5E1; transition:all 0.2s;" title="LinkedIn"><i class="ph-bold ph-linkedin-logo"></i></a>
+          <a href="https://www.youtube.com/@sodexamci7057" target="_blank" rel="noopener" style="width:36px; height:36px; border-radius:50%; background:rgba(255,255,255,0.08); display:flex; align-items:center; justify-content:center; color:#CBD5E1; transition:all 0.2s;" title="YouTube"><i class="ph-bold ph-youtube-logo"></i></a>
         </div>
       </div>
 
       <div>
         <div class="footer-col-title">Navigation Institutionnelle</div>
         <ul class="footer-links">
-          <li><a href="index.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Accueil</a></li>
-          <li><a href="presentation.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Présentation &amp; Film SODEXAM</a></li>
-          <li><a href="mot-du-dg.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Mot du Directeur Général</a></li>
-          <li><a href="gouvernance.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Conseil d'Administration</a></li>
-          <li><a href="comite-direction.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Comité de Direction (CODIR)</a></li>
-          <li><a href="navigation-aeroports.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Aéroports de Côte d'Ivoire</a></li>
+          <li><a href="index.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Accueil</a></li>
+          <li><a href="presentation.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Présentation &amp; Film SODEXAM</a></li>
+          <li><a href="video-presentation.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Vidéo Officielle (30s)</a></li>
+          <li><a href="mot-du-dg.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Mot du Directeur Général</a></li>
+          <li><a href="gouvernance.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Conseil d'Administration</a></li>
+          <li><a href="comite-direction.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Comité de Direction (CODIR)</a></li>
+          <li><a href="navigation-aeroports.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Aéroports de Côte d'Ivoire</a></li>
         </ul>
       </div>
 
       <div>
         <div class="footer-col-title">Météorologie &amp; Médecine</div>
         <ul class="footer-links">
-          <li><a href="meteo.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Météo Prévisions &amp; Vigilance</a></li>
-          <li><a href="nos-stations.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Nos stations d'observation</a></li>
-          <li><a href="documentation.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Notre documentation officielle</a></li>
-          <li><a href="presentation-cerma.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Présentation du CERMA</a></li>
-          <li><a href="prestations-cerma.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Prestations médicales navigants</a></li>
-          <li><a href="documentation.html#iso9001"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Certification ISO 9001:2015</a></li>
+          <li><a href="meteo.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Météo Prévisions &amp; Vigilance</a></li>
+          <li><a href="nos-stations.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Nos stations d'observation</a></li>
+          <li><a href="documentation.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Notre documentation officielle</a></li>
+          <li><a href="presentation-cerma.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Présentation du CERMA</a></li>
+          <li><a href="prestations-cerma.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Prestations médicales navigants</a></li>
+          <li><a href="documentation.html#iso9001"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Certification ISO 9001:2015</a></li>
         </ul>
       </div>
 
       <div>
         <div class="footer-col-title">Actualités &amp; Contacts</div>
         <ul class="footer-links">
-          <li><a href="actualites.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Dernières Actualités</a></li>
-          <li><a href="magazine-aerien.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Magazine L'Aérien (Presse &amp; Vidéo)</a></li>
-          <li><a href="documentation.html#feux"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Bulletins Feux de Brousse</a></li>
-          <li><a href="documentation.html#decades"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Bulletins Décadaires Agrométéo</a></li>
-          <li><a href="contact.html"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Contact &amp; Service Presse</a></li>
-          <li><a href="contact.html#urgence"><i class="fa-solid fa-angle-right" style="font-size:10px; margin-right:6px;"></i> Urgences Aéronautiques SSLIA</a></li>
+          <li><a href="actualites.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Dernières Actualités</a></li>
+          <li><a href="magazine-aerien.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Magazine L'Aérien (Presse &amp; Vidéo)</a></li>
+          <li><a href="documentation.html#feux"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Bulletins Feux de Brousse</a></li>
+          <li><a href="documentation.html#decades"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Bulletins Décadaires Agrométéo</a></li>
+          <li><a href="contact.html"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Contact &amp; Service Presse</a></li>
+          <li><a href="contact.html#urgence"><i class="ph-bold ph-caret-right" style="font-size:12px; margin-right:4px;"></i> Urgences Aéronautiques SSLIA</a></li>
         </ul>
       </div>
     </div>
 
     <div class="footer-bottom">
       <div>&copy; 2026 SODEXAM — Tous droits réservés. République de Côte d'Ivoire.</div>
-      <div style="display:flex; gap:20px;">
+      <div style="display:flex; gap:16px; flex-wrap:wrap;">
         <a href="presentation.html">Mentions Légales</a>
+        <a href="admin/index.html" rel="nofollow">Espace administration</a>
         <a href="documentation.html">Réglementation &amp; Qualité</a>
         <a href="contact.html">Plan d'Accès</a>
       </div>
@@ -1147,420 +1570,470 @@ body {
 
 
 
-// Mobile drawer toggle
-const burgerToggle = document.getElementById('burgerToggle');
-const mobileDrawer = document.getElementById('mobileDrawer');
-const drawerClose = document.getElementById('drawerClose');
 
-if (burgerToggle && mobileDrawer) {
-  burgerToggle.addEventListener('click', () => {
-    mobileDrawer.classList.add('open');
-  });
-}
-if (drawerClose && mobileDrawer) {
-  drawerClose.addEventListener('click', () => {
-    mobileDrawer.classList.remove('open');
-  });
-}
 
 
 <script>
-// Base de données des documents SODEXAM
+// Base de données des 12 documents PDF officiels téléchargés depuis sodexam.com (stockés dans docs/)
 const sodexamDocuments = [
   {
-    id: "doc-feux-2024-02",
-    title: "Bulletin Spécial de Surveillance des Feux de Brousse — Saison Sèche 2023-2024",
-    cat: "feux",
-    badgeLabel: "Surveillance Feux",
+    id: "doc-feux-fev-2024",
+    title: "Bulletin de Vigilance Feux de Forêt & Brousse — 1ère Décade de Février 2024 (01 au 10 Fév.)",
+    domain: "feux",
+    type: "4pages",
+    badgeLabel: "Feux de Forêt",
     badgeClass: "badge-feux",
     year: "2024",
-    date: "15 Février 2024",
-    size: "4.8 Mo",
-    pages: 28,
-    ref: "DMN/BFF-2024-02",
-    desc: "Analyse spatio-temporelle des foyers de chaleur par imagerie satellitaire MODIS/VIIRS. Cartographie des zones à haut risque dans le Nord et le Centre (Savanes, Vallée du Bandama, Zanzan, Worodougou) et directives de prévention.",
-    summary: "Ce bulletin dresse le bilan d'alerte précoce pour la période de vulnérabilité accrue aux incendies de végétation. Il comprend la cartographie détaillée des indices de danger météorologique (Indice Forêt-Météo IFM), l'historique décennal des départs de feux et les recommandations opérationnelles destinées aux ministères techniques, aux collectivités territoriales et aux comités villageois de surveillance."
-  },
-  {
-    id: "doc-feux-2023-01",
-    title: "Rapport d'Évaluation des Feux de Brousse & Indices de Sécheresse",
-    cat: "feux",
-    badgeLabel: "Surveillance Feux",
-    badgeClass: "badge-feux",
-    year: "2023",
-    date: "10 Décembre 2023",
-    size: "3.2 Mo",
-    pages: 22,
-    ref: "DMN/BFF-2023-12",
-    desc: "Cartographie satellitaire des zones à risque d'embrasement spontané sous l'influence de l'harmattan dans les régions du Denguélé, Bafing et Poro.",
-    summary: "Rapport technique analysant la corrélation entre les flux d'Harmattan desséchant venus du Sahara et la recrudescence des départs de feux de brousse en Côte d'Ivoire septentrionale. Données satellitaires haute résolution et indices thermiques."
-  },
-  {
-    id: "doc-feux-guide",
-    title: "Guide Pratique d'Alerte & Prévention des Feux de Végétation",
-    cat: "feux",
-    badgeLabel: "Surveillance Feux",
-    badgeClass: "badge-feux",
-    year: "2023",
-    date: "05 Novembre 2023",
-    size: "2.1 Mo",
-    pages: 16,
-    ref: "DMN/GP-FEUX-01",
-    desc: "Manuel méthodologique d'interprétation des cartes d'alertes feux diffusées quotidiennement par le centre de veille météorologique de la SODEXAM.",
-    summary: "Outil pédagogique à l'usage des agents de vulgarisation agricole de l'ANADER, des forestiers des Eaux et Forêts et des sapeurs-pompiers militaires (GSPM) pour anticiper et circonscrire les départs d'incendies ruraux."
-  },
-  {
-    id: "doc-feux-historique",
-    title: "Atlas Historique de Vulnérabilité aux Feux de Brousse en Côte d'Ivoire (2010-2022)",
-    cat: "feux",
-    badgeLabel: "Surveillance Feux",
-    badgeClass: "badge-feux",
-    year: "2022",
-    date: "18 Août 2022",
-    size: "8.5 Mo",
-    pages: 64,
-    ref: "DMN/ATLAS-FB-1022",
-    desc: "Monographie climatologique rétrospective sur 12 ans identifiant les corridors d'inflammabilité et les couloirs de propagation des feux en zone de savane.",
-    summary: "Étude rétrospective approfondie combinant séries pluviométriques décennales, données thermiques et relevés d'humidité relative à 12h UTC pour modéliser le comportement pluriannuel du feu rural en Côte d'Ivoire."
-  },
-  {
-    id: "doc-agro-2024-oct",
-    title: "Bulletin Agrométéorologique Décadaire — 3ème Décade d'Octobre 2024",
-    cat: "agrometeo",
-    badgeLabel: "Décade Agrométéo",
-    badgeClass: "badge-agrometeo",
-    year: "2024",
-    date: "31 Octobre 2024",
-    size: "2.6 Mo",
-    pages: 14,
-    ref: "DMN/AGRO-DEC-2430",
-    desc: "Cumuls pluviométriques décadaires, bilan hydrique des sols agricoles, état d'avancement des récoltes de cacao, café, maïs et riz. Recommandations aux producteurs.",
-    summary: "Ce bulletin décadaire présente la synthèse nationale des précipitations enregistrées sur les 227 stations et postes pluviométriques du réseau SODEXAM. Il intègre le calcul de la Réserve Utile (RU) en eau du sol et les conseils phytosanitaires adaptés."
-  },
-  {
-    id: "doc-agro-2024-sep",
-    title: "Bulletin Agrométéorologique Décadaire — 2ème Décade de Septembre 2024",
-    cat: "agrometeo",
-    badgeLabel: "Décade Agrométéo",
-    badgeClass: "badge-agrometeo",
-    year: "2024",
-    date: "20 Septembre 2024",
-    size: "2.4 Mo",
-    pages: 14,
-    ref: "DMN/AGRO-DEC-2426",
-    desc: "Suivi des précipitations de la petite saison des pluies dans le Sud et le Centre. Évaluation des disponibilités en eau pour la floraison cacaoyère.",
-    summary: "Synthèse agrométéorologique régionale décrivant les anomalies de pluviométrie par rapport à la normale 1991-2020 et leurs incidences sur les grands bassins de production agro-industriels ivoiriens."
-  },
-  {
-    id: "doc-agro-2024-jul",
-    title: "Bulletin Agrométéorologique Décadaire — 1ère Décade de Juillet 2024",
-    cat: "agrometeo",
-    badgeLabel: "Décade Agrométéo",
-    badgeClass: "badge-agrometeo",
-    year: "2024",
-    date: "10 Juillet 2024",
-    size: "2.5 Mo",
-    pages: 14,
-    ref: "DMN/AGRO-DEC-2419",
-    desc: "Bilan du pic de la grande saison des pluies sur le littoral ivoirien. Impacts des inondations sur les cultures vivrières et maraîchères périurbaines.",
-    summary: "Revue détaillée des extrêmes pluviométriques mesurés sur Abidjan, San Pedro, Sassandra et Dabou, assortie des cartes de saturation des sols et des avis agronomiques de drainage."
-  },
-  {
-    id: "doc-agro-2023-bilan",
-    title: "Bilan Agrométéorologique Annuel de la Campagne Agricole 2023",
-    cat: "agrometeo",
-    badgeLabel: "Décade Agrométéo",
-    badgeClass: "badge-agrometeo",
-    year: "2023",
-    date: "28 Janvier 2024",
-    size: "6.1 Mo",
-    pages: 48,
-    ref: "DMN/AGRO-ANN-2023",
-    desc: "Analyse globale de l'incidence du régime des pluies sur la production vivrière et de rente en Côte d'Ivoire. Comparaison avec les normales climatologiques.",
-    summary: "Rapport de référence de la Direction de la Météorologie Nationale synthétisant 36 décades d'observations pluviométriques et thermiques sur l'ensemble des 31 régions ivoiriennes."
-  },
-  {
-    id: "doc-agro-guide-methodo",
-    title: "Méthodologie d'Élaboration des Bulletins Décadaires Agrométéorologiques",
-    cat: "agrometeo",
-    badgeLabel: "Décade Agrométéo",
-    badgeClass: "badge-agrometeo",
-    year: "2022",
-    date: "15 Juin 2022",
-    size: "3.7 Mo",
-    pages: 32,
-    ref: "DMN/METH-AGRO-01",
-    desc: "Cadre méthodologique conforme aux normes de l'Organisation Météorologique Mondiale (OMM) pour le traitement des données agro-climatiques.",
-    summary: "Protocole technique formalisant la collecte des données décadaires, l'interpolation spatiale par krigeage et l'étalonnage des modèles d'évapotranspiration potentielle (ETP Penman-Monteith)."
-  },
-  {
-    id: "doc-iso-9001-certif",
-    title: "Certificat de Management de la Qualité ISO 9001:2015 — AFAQ AFNOR",
-    cat: "iso",
-    badgeLabel: "Certification ISO",
-    badgeClass: "badge-iso",
-    year: "2024",
-    date: "12 Mars 2024",
-    size: "1.4 Mo",
+    date: "02 Février 2024",
+    size: "1,2 Mo",
     pages: 4,
-    ref: "AFNOR-QUAL-9001-2024",
-    desc: "Attestation officielle de renouvellement de la certification ISO 9001:2015 pour l'exploitation aéroportuaire, la météorologie aéronautique et le CERMA.",
-    summary: "Certificat délivré par le groupe AFNOR International attestant que le système de management de la qualité déployé par la SODEXAM est conforme à 100% aux exigences de la norme internationale ISO 9001:2015."
+    ref: "DMN/BVF-2024-02D1",
+    file: "docs/bulletin-feux-foret-fevrier-2024.pdf",
+    desc: "Cartographie nationale de vulnérabilité aux feux de végétation, suivi des foyers actifs et recommandations opérationnelles de prévention sur la période du 1er au 10 février 2024."
   },
   {
-    id: "doc-iso-politique-qualite",
-    title: "Déclaration de la Politique Qualité & Engagements de la Direction Générale",
-    cat: "iso",
-    badgeLabel: "Certification ISO",
-    badgeClass: "badge-iso",
+    id: "doc-feux-jan-2024",
+    title: "Bulletin de Vigilance Feux de Forêt & Brousse — 3ème Décade de Janvier 2024 (21 au 31 Jan.)",
+    domain: "feux",
+    type: "4pages",
+    badgeLabel: "Feux de Forêt",
+    badgeClass: "badge-feux",
     year: "2024",
-    date: "05 Janvier 2024",
-    size: "1.1 Mo",
-    pages: 6,
-    ref: "DG/DIR-QUAL-2024",
-    desc: "Feuille de route stratégique qualité : satisfaction client, conformité aux normes OACI et OMM, sécurité aéronautique et amélioration continue.",
-    summary: "Document d'orientation signé par le Directeur Général définissant les axes stratégiques du management de la qualité, les indicateurs d'efficacité opérationnelle et les engagements sociétaux de la SODEXAM."
+    date: "02 Février 2024",
+    size: "1,1 Mo",
+    pages: 4,
+    ref: "DMN/BVF-2024-01D3",
+    file: "docs/bulletin-feux-foret-janvier-2024.pdf",
+    desc: "Analyse de l'indice de danger météorologique (Harmattan, hygrométrie et vent sec) et zonage départemental des risques d'incendie sur la Côte d'Ivoire."
   },
   {
-    id: "doc-iso-manuel-qualite",
-    title: "Manuel du Système de Management Intégré Qualité-Sécurité-Environnement",
-    cat: "iso",
-    badgeLabel: "Certification ISO",
-    badgeClass: "badge-iso",
+    id: "doc-feux-nov-2023",
+    title: "Bulletin Décadaire Feux de Brousse — 2ème Décade de Novembre 2023",
+    domain: "feux",
+    type: "4pages",
+    badgeLabel: "Feux de Brousse",
+    badgeClass: "badge-feux",
     year: "2023",
-    date: "22 Septembre 2023",
-    size: "5.3 Mo",
-    pages: 56,
-    ref: "SMI/MAN-QUAL-V4",
-    desc: "Description exhaustive de l'architecture des processus, des responsabilités managériales et des procédures de veille réglementaire de la SODEXAM.",
-    summary: "Document cadre régissant le fonctionnement de tous les départements opérationnels (Aérodromes, Météorologie, CERMA, Direction Administrative et Financière) sous référentiel ISO 9001."
+    date: "20 Novembre 2023",
+    size: "1,2 Mo",
+    pages: 4,
+    ref: "DMN/BFB-2023-11D2",
+    file: "docs/bulletin-feux-brousse-novembre-2023.pdf",
+    desc: "Bilan satellitaire d'ouverture de la campagne de surveillance des feux de brousse en zones de savane et de transition forêt-savane."
   },
   {
-    id: "doc-presagg-2024",
-    title: "Prévisions Saisonnières PRESAGG 2024 — Caractéristiques Agro-Hydro-Climatiques",
-    cat: "climat",
-    badgeLabel: "Climat & PRESAGG",
+    id: "doc-climat-oct-2024",
+    title: "Bulletin Climatique Mensuel d'Octobre 2024 — Synthèse Officielle (4 Pages)",
+    domain: "climat",
+    type: "4pages",
+    badgeLabel: "Climatologie",
     badgeClass: "badge-climat",
     year: "2024",
-    date: "24 Avril 2024",
-    size: "4.5 Mo",
-    pages: 26,
-    ref: "DMN/PRESAGG-2024",
-    desc: "Consensus des prévisions saisonnières pour la zone soudano-sahélienne et le golfe de Guinée : dates de début et fin de saison, cumuls pluviométriques attendus.",
-    summary: "Publication issue des ateliers régionaux de prévision climatique associant l'ACMAD, le Centre AGRHYMET et la SODEXAM. Détermination des tendances pluviométriques et des durées probables des séquences sèches."
+    date: "26 Novembre 2024",
+    size: "324 Ko",
+    pages: 4,
+    ref: "DMN/BCM-2024-10",
+    file: "docs/bulletin-climatique-octobre-2024-synthese-4p.pdf",
+    desc: "Synthèse officielle en 4 pages de la pluviométrie, des températures moyennes et des anomalies climatiques observées sur les stations synoptiques ivoiriennes en octobre 2024."
   },
   {
-    id: "doc-presagg-2023",
-    title: "Bilan de la Saison des Pluies & Validation des Prévisions PRESAGG 2023",
-    cat: "climat",
-    badgeLabel: "Climat & PRESAGG",
+    id: "doc-vig-nat-juil-2026",
+    title: "Bulletin de Vigilance Météorologique National — Édition du 09 Juillet 2026",
+    domain: "vigilance",
+    type: "bulletin-vigilance",
+    badgeLabel: "Vigilance VIGICLIM",
+    badgeClass: "badge-vigilance",
+    year: "2026",
+    date: "09 Juillet 2026",
+    size: "740 Ko",
+    pages: 1,
+    ref: "DMN/VIG-NAT-20260709",
+    file: "docs/bulletin-vigilance-national-juillet-2026.pdf",
+    desc: "Carte nationale officielle de vigilance météorologique VIGICLIM par région avec niveaux d'alerte et consignes de sécurité civile."
+  },
+  {
+    id: "doc-vig-abj-juil-2026",
+    title: "Bulletin de Vigilance Météorologique du Grand-Abidjan — 09 Juillet 2026",
+    domain: "vigilance",
+    type: "bulletin-vigilance",
+    badgeLabel: "Vigilance Abidjan",
+    badgeClass: "badge-vigilance",
+    year: "2026",
+    date: "09 Juillet 2026",
+    size: "508 Ko",
+    pages: 1,
+    ref: "DMN/VIG-ABJ-20260709",
+    file: "docs/bulletin-vigilance-abidjan-juillet-2026.pdf",
+    desc: "Focus vigilance pluies intenses et risques de ruissellement urbain sur les communes du District Autonome d'Abidjan."
+  },
+  {
+    id: "doc-vig-nat-juin-2026",
+    title: "Bulletin de Vigilance Météorologique National — Édition du 22 Juin 2026",
+    domain: "vigilance",
+    type: "bulletin-vigilance",
+    badgeLabel: "Vigilance VIGICLIM",
+    badgeClass: "badge-vigilance",
+    year: "2026",
+    date: "22 Juin 2026",
+    size: "920 Ko",
+    pages: 2,
+    ref: "DMN/VIG-NAT-20260622",
+    file: "docs/bulletin-vigilance-national-juin-2026.pdf",
+    desc: "Suivi du pic de la grande saison des pluies sur le littoral et le sud forestier avec prévisions d'évolution à 48h."
+  },
+  {
+    id: "doc-vig-abj-juin-2026",
+    title: "Bulletin de Vigilance Météorologique du Grand-Abidjan — 22 Juin 2026",
+    domain: "vigilance",
+    type: "bulletin-vigilance",
+    badgeLabel: "Vigilance Abidjan",
+    badgeClass: "badge-vigilance",
+    year: "2026",
+    date: "22 Juin 2026",
+    size: "636 Ko",
+    pages: 1,
+    ref: "DMN/VIG-ABJ-20260622",
+    file: "docs/bulletin-vigilance-abidjan-juin-2026.pdf",
+    desc: "Alerte pluviométrique détaillée pour le Grand-Abidjan (Abobo, Cocody, Yopougon, Koumassi, Port-Bouët, Bingerville)."
+  },
+  {
+    id: "doc-note-chaleur-2024",
+    title: "Note à la Presse — Communiqué Officiel sur la Vague de Chaleur",
+    domain: "climat",
+    type: "note",
+    badgeLabel: "Note & Communiqué",
     badgeClass: "badge-climat",
-    year: "2023",
-    date: "14 Décembre 2023",
-    size: "3.9 Mo",
-    pages: 24,
-    ref: "DMN/PRESAGG-VERIF-23",
-    desc: "Confrontation entre les projections saisonnières annoncées et les observations in-situ mesurées par le réseau météorologique national ivoirien.",
-    summary: "Rapport d'évaluation scientifique de la justesse des modèles climatiques mondiaux (ECMWF, NOAA, Météo-France) appliqués au domaine tropical ivoirien au cours de l'année 2023."
+    year: "2024",
+    date: "04 Décembre 2024",
+    size: "168 Ko",
+    pages: 1,
+    ref: "DMN/NP-CHAL-2024-12",
+    file: "docs/note-presse-chaleur-2024.pdf",
+    desc: "Communiqué officiel de la SODEXAM sur la hausse des températures ressenties et mesures de précaution sanitaire recommandées."
   },
   {
-    id: "doc-climat-normales",
-    title: "Normales Climatologiques Officielles de Côte d'Ivoire (1991 - 2020)",
-    cat: "climat",
-    badgeLabel: "Climat & PRESAGG",
+    id: "doc-note-psp-2024",
+    title: "Note d'Information — Perspectives de la Petite Saison des Pluies 2024",
+    domain: "climat",
+    type: "note",
+    badgeLabel: "Climatologie",
     badgeClass: "badge-climat",
-    year: "2022",
-    date: "30 Mars 2022",
-    size: "9.2 Mo",
-    pages: 80,
-    ref: "DMN/NORM-CLIM-9120",
-    desc: "Recueil officiel des normales de température, précipitations, humidité, insolation et vent sur 30 ans pour toutes les stations synoptiques ivoiriennes.",
-    summary: "Ouvrage de référence météorologique conforme aux standards OMM-N° 1203, indispensable aux bureaux d'études, aménageurs du territoire, universités et investisseurs agricoles."
+    year: "2024",
+    date: "04 Septembre 2024",
+    size: "252 Ko",
+    pages: 1,
+    ref: "DMN/NI-PSP-2024-09",
+    file: "docs/note-petite-saison-pluies-2024.pdf",
+    desc: "Tendances pluviométriques attendues pour la petite saison des pluies 2024 et avis aux acteurs agricoles et collectivités."
   },
   {
-    id: "doc-reg-decret-97228",
-    title: "Décret N° 97-228 du 16 Avril 1997 portant création de la SODEXAM",
-    cat: "reglement",
-    badgeLabel: "Textes Fondateurs",
-    badgeClass: "badge-reglement",
-    year: "officiel",
-    date: "16 Avril 1997",
-    size: "1.8 Mo",
-    pages: 12,
-    ref: "JO-RCI-1997-228",
-    desc: "Texte législatif fondateur instituant la Société d'Exploitation et de Développement Aéroportuaire, Aéronautique et Météorologique sous forme de Société d'État.",
-    summary: "Journal Officiel de la République de Côte d'Ivoire portant statuts constitutifs, délimitation des missions d'utilité publique, gouvernance et attributions régaliennes déléguées par l'État à la SODEXAM."
+    id: "doc-sit-meteo-juin-2024",
+    title: "Point de Situation Météorologique Spécial — Jeudi 13 Juin 2024",
+    domain: "climat",
+    type: "note",
+    badgeLabel: "Situation Météo",
+    badgeClass: "badge-climat",
+    year: "2024",
+    date: "13 Juin 2024",
+    size: "196 Ko",
+    pages: 2,
+    ref: "DMN/SIT-20240613",
+    file: "docs/situation-meteo-juin-2024.pdf",
+    desc: "Relevés pluviométriques exceptionnels enregistrés sur le littoral ivoirien et analyse synoptique de l'épisode pluvieux intense."
   },
   {
-    id: "doc-reg-loi-aviation",
-    title: "Code de l'Aviation Civile de Côte d'Ivoire — Extraits SODEXAM",
-    cat: "reglement",
-    badgeLabel: "Réglementation",
-    badgeClass: "badge-reglement",
-    year: "officiel",
-    date: "20 Juillet 2018",
-    size: "3.4 Mo",
-    pages: 36,
-    ref: "ANAC/CAC-RCI-EXT",
-    desc: "Dispositions législatives et réglementaires fixant les obligations d'assistance météorologique aux vols, sécurité incendie SSLIA et gestion d'aérodromes.",
-    summary: "Recueil des articles régissant la coordination entre l'Autorité Nationale de l'Aviation Civile (ANAC), l'ASECNA et la SODEXAM pour la sécurité de l'espace aérien souverain ivoirien."
-  },
-  {
-    id: "doc-reg-rapport-activites",
-    title: "Rapport Annuel d'Activités & Bilan d'Exploitation SODEXAM 2023",
-    cat: "reglement",
-    badgeLabel: "Rapport Officiel",
-    badgeClass: "badge-reglement",
-    year: "2023",
-    date: "28 Mai 2024",
-    size: "7.1 Mo",
-    pages: 72,
-    ref: "DG/RAPPORT-ACT-2023",
-    desc: "Bilan opérationnel et financier complet : trafic aéroportuaire national, modernisations d'aérogares, investissements radar et synoptiques, bilan médical CERMA.",
-    summary: "Document institutionnel présenté au Conseil d'Administration et aux ministères de tutelle (Transports, Budget et Portefeuille de l'État), détaillant l'exécution des projets stratégiques d'infrastructure."
+    id: "doc-pol-env-sodexam",
+    title: "Politique Environnementale Officielle de la SODEXAM (Version Signée)",
+    domain: "env",
+    type: "politique",
+    badgeLabel: "Politique & Qualité",
+    badgeClass: "badge-env",
+    year: "2024",
+    date: "29 Juin 2024",
+    size: "264 Ko",
+    pages: 1,
+    ref: "DG/PE-SODEXAM-2023",
+    file: "docs/politique-environnementale-sodexam.pdf",
+    desc: "Engagement officiel signé de la Direction Générale en faveur de la gestion durable des plateformes aéroportuaires et de la conformité environnementale."
   }
 ];
+if (window.SodexamDemo) SodexamDemo.extendDocuments(sodexamDocuments);
 
-// État d'affichage
-let currentCatFilter = 'all';
-let currentYearFilter = 'all';
-let currentSearchTerm = '';
+// État du catalogue style ANAC
+let currentDomain = 'all';
+let currentType = 'all';
+let currentYear = 'all';
+let currentSearch = '';
+let currentViewMode = 'table';
+let currentPage = 1;
+const PAGE_SIZE = 8;
 
-// Rendu des cartes de documents
-function renderDocuments() {
-  const container = document.getElementById('docGridContainer');
-  const term = currentSearchTerm.toLowerCase().trim();
-  
-  const filtered = sodexamDocuments.filter(doc => {
-    const matchCat = (currentCatFilter === 'all' || doc.cat === currentCatFilter);
-    const matchYear = (currentYearFilter === 'all' || doc.year === currentYearFilter);
-    const matchSearch = (!term || 
+const domainLabels = {
+  all: 'Publications & Bulletins Officiels',
+  feux: 'Domaine : Feux de Brousse & Forêts',
+  vigilance: 'Domaine : Vigilance Météo 2026',
+  climat: 'Domaine : Climatologie & Saisons',
+  env: 'Domaine : Politique & Qualité'
+};
+
+function getFilteredDocs() {
+  const term = currentSearch.toLowerCase().trim();
+  return sodexamDocuments.filter(doc => {
+    const matchDomain = (currentDomain === 'all' || doc.domain === currentDomain);
+    const matchType = (currentType === 'all' || doc.type === currentType || (currentType === '4pages' && doc.pages === 4));
+    const matchYear = (currentYear === 'all' || doc.year === currentYear);
+    const matchSearch = (!term ||
       doc.title.toLowerCase().includes(term) ||
       doc.desc.toLowerCase().includes(term) ||
       doc.ref.toLowerCase().includes(term) ||
-      doc.badgeLabel.toLowerCase().includes(term)
+      doc.badgeLabel.toLowerCase().includes(term) ||
+      `${doc.pages} pages`.includes(term)
     );
-    return matchCat && matchYear && matchSearch;
+    return matchDomain && matchType && matchYear && matchSearch;
   });
+}
 
-  if (filtered.length === 0) {
+function renderCatalog() {
+  const container = document.getElementById('docCatalogContent');
+  const headingEl = document.getElementById('catalogHeading');
+  const countEl = document.getElementById('catalogResultCount');
+  const pagBar = document.getElementById('docPaginationBar');
+  const pagInfo = document.getElementById('docPaginationInfo');
+  const pagBtns = document.getElementById('docPaginationBtns');
+
+  const filtered = getFilteredDocs();
+  const total = filtered.length;
+  const totalPages = Math.max(1, Math.ceil(total / PAGE_SIZE));
+  if (currentPage > totalPages) currentPage = totalPages;
+
+  headingEl.textContent = currentType === '4pages'
+    ? 'Documents Officiels — Format 4 Pages (PDF)'
+    : (domainLabels[currentDomain] || domainLabels.all);
+  countEl.textContent = `${total} PDF`;
+
+  if (total === 0) {
     container.innerHTML = `
       <div class="doc-empty-state">
-        <i class="fa-regular fa-folder-open"></i>
-        <div class="doc-empty-title">Aucun document ne correspond à votre recherche</div>
-        <div class="doc-empty-sub">Essayez de modifier vos mots-clés ou réinitialisez les filtres par catégorie.</div>
+        <i class="ph-bold ph-folder-open"></i>
+        <div class="doc-empty-title">Aucun document PDF ne correspond à vos critères</div>
+        <div class="doc-empty-sub">Modifiez votre recherche ou réinitialisez les filtres Domaines / Types de documents.</div>
       </div>
     `;
+    pagBar.style.display = 'none';
     return;
   }
 
-  container.innerHTML = filtered.map(doc => `
-    <article class="doc-card" data-id="${doc.id}">
-      <span class="doc-card-badge ${doc.badgeClass}">
-        <i class="fa-solid fa-tag"></i> ${doc.badgeLabel}
-      </span>
-      <h3 class="doc-card-title">${doc.title}</h3>
-      <p class="doc-card-desc">${doc.desc}</p>
-      
-      <div class="doc-card-meta">
-        <span class="doc-meta-item"><i class="fa-regular fa-calendar"></i> ${doc.date}</span>
-        <span class="doc-meta-item"><i class="fa-regular fa-file-pdf"></i> ${doc.size}</span>
-        <span class="doc-meta-item"><i class="fa-solid fa-barcode"></i> ${doc.ref}</span>
-      </div>
+  const startIdx = (currentPage - 1) * PAGE_SIZE;
+  const pageItems = filtered.slice(startIdx, startIdx + PAGE_SIZE);
 
-      <div class="doc-card-actions">
-        <button class="doc-btn doc-btn-preview" onclick="openDocPreview('${doc.id}')">
-          <i class="fa-regular fa-eye"></i> Aperçu
-        </button>
-        <button class="doc-btn doc-btn-download" onclick="triggerDownload('${doc.title}')">
-          <i class="fa-solid fa-download"></i> PDF
-        </button>
+  if (currentViewMode === 'table') {
+    container.innerHTML = `
+      <div class="anac-table-wrap">
+        <table class="anac-doc-table" aria-label="Liste officielle des documents PDF SODEXAM">
+          <thead>
+            <tr>
+              <th>Document &amp; Référence</th>
+              <th>Domaine</th>
+              <th>Format</th>
+              <th>Date</th>
+              <th style="text-align:right;">Actions</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${pageItems.map(doc => `
+              <tr>
+                <td>
+                  <div class="anac-doc-cell">
+                    <div class="anac-pdf-icon" aria-hidden="true">
+                      <i class="ph-bold ph-file-pdf"></i>
+                      <span>PDF</span>
+                    </div>
+                    <div>
+                      <button type="button" class="anac-doc-title-link" onclick="openPdfViewer('${doc.id}')">${doc.title}</button>
+                      <div class="anac-doc-sub">${doc.desc}</div>
+                      <span class="anac-ref-code"><i class="ph-bold ph-barcode" style="margin-right:4px;"></i>${doc.ref}</span>
+                    </div>
+                  </div>
+                </td>
+                <td>
+                  <span class="doc-card-badge ${doc.badgeClass}">${doc.badgeLabel}</span>
+                </td>
+                <td>
+                  <span class="anac-pages-pill ${doc.pages === 4 ? 'is-4p' : ''}">
+                    <i class="ph-bold ph-file-text"></i> ${doc.pages} ${doc.pages > 1 ? 'pages' : 'page'}
+                  </span>
+                  <span class="anac-size-sub">${doc.size}</span>
+                </td>
+                <td style="white-space:nowrap; font-weight:600; color:var(--text-muted);">${doc.date}</td>
+                <td>
+                  <div class="anac-actions-cell">
+                    <button type="button" class="doc-btn doc-btn-preview" onclick="openPdfViewer('${doc.id}')" title="Consulter ce PDF directement">
+                      <i class="ph-bold ph-eye"></i> Consulter
+                    </button>
+                    <a href="${doc.file}" download class="doc-btn doc-btn-download" onclick="notifyDownload('${doc.ref}')" title="Télécharger le fichier PDF">
+                      <i class="ph-bold ph-download-simple"></i> PDF
+                    </a>
+                  </div>
+                </td>
+              </tr>
+            `).join('')}
+          </tbody>
+        </table>
       </div>
-    </article>
-  `).join('');
+    `;
+  } else {
+    container.innerHTML = `
+      <div class="doc-grid">
+        ${pageItems.map(doc => `
+          <article class="doc-card" data-id="${doc.id}">
+            <div style="display:flex; align-items:center; justify-content:space-between; gap:8px;">
+              <span class="doc-card-badge ${doc.badgeClass}">${doc.badgeLabel}</span>
+              <span class="anac-pages-pill ${doc.pages === 4 ? 'is-4p' : ''}">${doc.pages} ${doc.pages > 1 ? 'pages' : 'page'}</span>
+            </div>
+            <h3 class="doc-card-title">${doc.title}</h3>
+            <p class="doc-card-desc">${doc.desc}</p>
+            <div class="doc-card-meta">
+              <span><i class="ph-bold ph-calendar-blank"></i> ${doc.date}</span>
+              <span><i class="ph-bold ph-file-pdf" style="color:#DC2626;"></i> ${doc.size}</span>
+              <span><i class="ph-bold ph-barcode"></i> ${doc.ref}</span>
+            </div>
+            <div class="doc-card-actions">
+              <button type="button" class="doc-btn doc-btn-preview" onclick="openPdfViewer('${doc.id}')">
+                <i class="ph-bold ph-eye"></i> Consulter
+              </button>
+              <a href="${doc.file}" download class="doc-btn doc-btn-download" onclick="notifyDownload('${doc.ref}')">
+                <i class="ph-bold ph-download-simple"></i> Télécharger
+              </a>
+            </div>
+          </article>
+        `).join('')}
+      </div>
+    `;
+  }
+
+  // Pagination ANAC
+  pagBar.style.display = 'flex';
+  const endIdx = Math.min(startIdx + PAGE_SIZE, total);
+  pagInfo.textContent = `Affichage de ${startIdx + 1} à ${endIdx} sur ${total} documents officiels (PDF)`;
+
+  let btnsHtml = `<button type="button" class="anac-page-btn" ${currentPage === 1 ? 'disabled' : ''} onclick="goToPage(${currentPage - 1})"><i class="ph-bold ph-caret-left"></i></button>`;
+  for (let p = 1; p <= totalPages; p++) {
+    btnsHtml += `<button type="button" class="anac-page-btn ${p === currentPage ? 'active' : ''}" onclick="goToPage(${p})">${p}</button>`;
+  }
+  btnsHtml += `<button type="button" class="anac-page-btn" ${currentPage === totalPages ? 'disabled' : ''} onclick="goToPage(${currentPage + 1})"><i class="ph-bold ph-caret-right"></i></button>`;
+  pagBtns.innerHTML = btnsHtml;
 }
 
-// Gestion des filtres
-document.querySelectorAll('.doc-filter-btn').forEach(btn => {
+function goToPage(page) {
+  currentPage = page;
+  renderCatalog();
+  document.getElementById('typedoc')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+function setViewMode(mode) {
+  currentViewMode = mode;
+  document.getElementById('viewTableBtn')?.classList.toggle('active', mode === 'table');
+  document.getElementById('viewGridBtn')?.classList.toggle('active', mode === 'grid');
+  renderCatalog();
+}
+
+// Filtres Sidebar Domaines & Types
+document.querySelectorAll('#domainFilterList .anac-side-btn').forEach(btn => {
   btn.addEventListener('click', () => {
-    document.querySelectorAll('.doc-filter-btn').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('#domainFilterList .anac-side-btn').forEach(b => b.classList.remove('active'));
     btn.classList.add('active');
-    currentCatFilter = btn.dataset.cat;
-    renderDocuments();
+    currentDomain = btn.dataset.domain;
+    currentPage = 1;
+    renderCatalog();
+  });
+});
+
+document.querySelectorAll('#typeFilterList .anac-side-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('#typeFilterList .anac-side-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    currentType = btn.dataset.type;
+    currentPage = 1;
+    renderCatalog();
   });
 });
 
 document.getElementById('docYearFilter').addEventListener('change', (e) => {
-  currentYearFilter = e.target.value;
-  renderDocuments();
+  currentYear = e.target.value;
+  currentPage = 1;
+  renderCatalog();
 });
 
 document.getElementById('docSearchInput').addEventListener('input', (e) => {
-  currentSearchTerm = e.target.value;
-  renderDocuments();
+  currentSearch = e.target.value;
+  currentPage = 1;
+  renderCatalog();
 });
 
-// Modal Aperçu
-function openDocPreview(docId) {
+// Lecteur PDF intégré en modale
+function openPdfViewer(docId) {
   const doc = sodexamDocuments.find(d => d.id === docId);
   if (!doc) return;
 
   document.getElementById('modalTitle').textContent = doc.title;
-  document.getElementById('modalBody').innerHTML = `
-    <div style="display:flex; align-items:center; gap:10px; margin-bottom:16px;">
-      <span class="doc-card-badge ${doc.badgeClass}">${doc.badgeLabel}</span>
-      <span style="font-size:12px; color:var(--text-muted);"><i class="fa-regular fa-clock"></i> Publié le ${doc.date}</span>
-      <span style="font-size:12px; color:var(--text-muted);"><i class="fa-solid fa-barcode"></i> Réf : ${doc.ref}</span>
-    </div>
-    <div style="background:var(--bg-page); border:1px solid var(--border); border-radius:8px; padding:16px; margin-bottom:18px;">
-      <h4 style="font-size:14px; font-weight:700; margin-bottom:8px; color:var(--text-main);"><i class="fa-solid fa-align-left" style="color:var(--orange);"></i> Résumé officiel & Notice technique :</h4>
-      <p style="font-size:13.5px; color:var(--text-muted); line-height:1.6;">${doc.summary}</p>
-    </div>
-    <div style="display:grid; grid-template-columns:repeat(3, 1fr); gap:12px; text-align:center;">
-      <div style="background:var(--surface); border:1px solid var(--border); padding:12px; border-radius:8px;">
-        <div style="font-size:11px; color:var(--text-muted);">Format</div>
-        <div style="font-size:14px; font-weight:700; color:var(--text-main);"><i class="fa-solid fa-file-pdf" style="color:#DC2626;"></i> PDF Numérique</div>
-      </div>
-      <div style="background:var(--surface); border:1px solid var(--border); padding:12px; border-radius:8px;">
-        <div style="font-size:11px; color:var(--text-muted);">Pagination</div>
-        <div style="font-size:14px; font-weight:700; color:var(--text-main);">${doc.pages} pages</div>
-      </div>
-      <div style="background:var(--surface); border:1px solid var(--border); padding:12px; border-radius:8px;">
-        <div style="font-size:11px; color:var(--text-muted);">Poids archive</div>
-        <div style="font-size:14px; font-weight:700; color:var(--text-main);">${doc.size}</div>
-      </div>
-    </div>
+  document.getElementById('modalMeta').innerHTML = `
+    <span><i class="ph-bold ph-barcode"></i> ${doc.ref}</span>
+    <span><i class="ph-bold ph-file-text"></i> ${doc.pages} ${doc.pages > 1 ? 'pages' : 'page'}</span>
+    <span><i class="ph-bold ph-hard-drive"></i> ${doc.size}</span>
+    <span><i class="ph-bold ph-calendar-blank"></i> ${doc.date}</span>
   `;
 
-  document.getElementById('modalDownloadBtn').onclick = () => {
-    triggerDownload(doc.title);
-  };
+  document.getElementById('modalBody').innerHTML = `
+    <iframe class="pdf-iframe-viewer" src="${doc.file}#view=FitH" title="${doc.title}"></iframe>
+  `;
+
+  const openTabBtn = document.getElementById('modalOpenTabBtn');
+  const dlBtn = document.getElementById('modalDownloadBtn');
+  openTabBtn.href = doc.file;
+  dlBtn.href = doc.file;
+  dlBtn.onclick = () => notifyDownload(doc.ref);
 
   document.getElementById('docModalOverlay').classList.add('active');
+  document.body.style.overflow = 'hidden';
 }
 
 function closeModal() {
   document.getElementById('docModalOverlay').classList.remove('active');
+  document.getElementById('modalBody').innerHTML = '';
+  document.body.style.overflow = '';
 }
 document.getElementById('modalCloseBtn').addEventListener('click', closeModal);
-document.getElementById('modalCloseActionBtn').addEventListener('click', closeModal);
 document.getElementById('docModalOverlay').addEventListener('click', (e) => {
   if (e.target.id === 'docModalOverlay') closeModal();
 });
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') closeModal();
+});
 
-// Notification Toast de téléchargement
-function triggerDownload(docTitle) {
+function notifyDownload(ref) {
   const toast = document.getElementById('docToast');
   const text = document.getElementById('docToastText');
-  text.textContent = `Téléchargement de : "${docTitle.substring(0, 42)}..." lancé.`;
+  text.textContent = `Téléchargement du PDF officiel (${ref}) lancé.`;
   toast.classList.add('visible');
-  setTimeout(() => {
-    toast.classList.remove('visible');
-  }, 4000);
+  setTimeout(() => toast.classList.remove('visible'), 3500);
 }
 
-// Initialisation
-renderDocuments();
+// Gestion des ancres URL (#feux, #iso9001, #typedoc)
+(function initFromHash() {
+  const h = (window.location.hash || '').toLowerCase();
+  if (h === '#feux') {
+    const btn = document.querySelector('#domainFilterList .anac-side-btn[data-domain="feux"]');
+    if (btn) btn.click();
+    return;
+  }
+  if (h === '#iso9001') {
+    const btn = document.querySelector('#domainFilterList .anac-side-btn[data-domain="env"]');
+    if (btn) btn.click();
+    return;
+  }
+  renderCatalog();
+})();
 </script>
+<script src="assets/uniform-site.js"></script>
 </body>
 </html>
